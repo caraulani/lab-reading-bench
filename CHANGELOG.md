@@ -3,6 +3,7 @@
 ## 0.6.0 (8 Dec 2026)
 - Small and local models (exploratory): Qwen 4 35B-A3B, Gemma 4 31B and 26B-A4B, gpt-oss 20B and Inkling 2 Mini on the seed-5 text reports, plus phone photos for the vision models. Every reply is in `cache/`.
 - `readers/openrouter.mts`: `API_BASE` runs any OpenAI-compatible endpoint, such as a local Ollama. Local runs need no key, skip the balance check and keep their replies in `cache/local_<model>`.
+- `RESULTS-SHA256SUMS-v0.6.0.txt` lists the SHA-256 of every results file in this release, timestamped with OpenTimestamps (`.ots`), so anyone can check later that no score was changed after it was published.
 - LFM3 1.7B, Granite 4.2 8B and Qwen 3.8 27B are held back (see the README); their API replies are not included.
 
 ## Unreleased (corpus-v1 branch, 25 Nov 2026)
