@@ -1,0 +1,1 @@
+{"takenISO":"2026-07-08","rows":[{"slug":"hba1c","value":5.5,"unit":"%

@@ -1,0 +1,32 @@
+{
+ "requested": "thinkingmachines/inkling-2-mini",
+ "prompt": "preregistered",
+ "id": "gen-1796744907-x2LCQeuHQeIw7PEJbHiH",
+ "model": "thinkingmachines/inkling-2-mini",
+ "provider": "NextBit",
+ "created": 1796744907,
+ "usage": {
+  "prompt_tokens": 1368,
+  "completion_tokens": 1539,
+  "total_tokens": 2907,
+  "cost": 0.0005643,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0005643,
+   "upstream_inference_prompt_cost": 0.0001026,
+   "upstream_inference_completions_cost": 0.0004617
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 968,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "saved": "2026-12-08T15:48:33.710Z"
+}

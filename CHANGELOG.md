@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.6.0 (8 Dec 2026)
+- Small and local models (exploratory): Qwen 4 35B-A3B, Gemma 4 31B and 26B-A4B, gpt-oss 20B and Inkling 2 Mini on the seed-5 text reports, plus phone photos for the vision models. Every reply is in `cache/`.
+- `readers/openrouter.mts`: `API_BASE` runs any OpenAI-compatible endpoint, such as a local Ollama. Local runs need no key, skip the balance check and keep their replies in `cache/local_<model>`.
+- LFM3 1.7B, Granite 4.2 8B and Qwen 3.8 27B are held back (see the README); their API replies are not included.
+
 ## Unreleased (corpus-v1 branch, 25 Nov 2026)
 - `corpus/`: lab-report-corpus 1.0.0, a document-AI and OCR dataset built on the generator (its own CHANGELOG in
   `corpus/CHANGELOG.md`). `run.mts --corpus` scores a corpus split; `readers/lifefrom-local.mts` and

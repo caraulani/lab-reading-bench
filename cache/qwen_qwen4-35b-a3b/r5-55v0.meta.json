@@ -1,0 +1,32 @@
+{
+ "requested": "qwen/qwen4-35b-a3b",
+ "prompt": "preregistered",
+ "id": "gen-1796744809-MG8kBzLutrdk5aG3ITFO",
+ "model": "qwen/qwen4-35b-a3b",
+ "provider": "Venice",
+ "created": 1796744809,
+ "usage": {
+  "prompt_tokens": 1836,
+  "completion_tokens": 1499,
+  "total_tokens": 3335,
+  "cost": 0.00052314,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00052314,
+   "upstream_inference_prompt_cost": 0.00007344,
+   "upstream_inference_completions_cost": 0.0004497
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 534,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "saved": "2026-12-08T15:46:53.338Z"
+}

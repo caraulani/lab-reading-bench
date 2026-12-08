@@ -1,0 +1,68 @@
+```json
+{
+  "takenISO": "2026-09-21",
+  "rows": [
+    {
+      "slug": "total-cholesterol",
+      "value": 154.88,
+      "unit": "mg/dL",
+      "low": null,
+      "high": 202.7,
+      "flag": null
+    },
+    {
+      "slug": "ldl-cholesterol",
+      "value": 62.06,
+      "unit": "mg/dL",
+      "low": null,
+      "high": 100.64,
+      "flag": null
+    },
+    {
+      "slug": "hdl-cholesterol",
+      "value": 54.16,
+      "unit": "mg/dL",
+      "low": 39.9,
+      "high": null,
+      "flag": null
+    },
+    {
+      "slug": "triglycerides",
+      "value": 137.88,
+      "unit": "mg/dL",
+      "low": null,
+      "high": 149.31,
+      "flag": null
+    },
+    {
+      "slug": "tsh",
+      "value": 1.85,
+      "unit": "mIU/L",
+      "low": 0.4,
+      "high": 4.0,
+      "flag": null
+    },
+    {
+      "slug": "free-t4",
+      "value": 1.57,
+      "unit": "ng/dL",
+      "low": 0.72,
+      "high": 1.64,
+      "flag": null
+    },
+    {
+      "slug": "free-t3",
+      "value": 0.42,
+      "unit": "pg/mL",
+      "low": 0.24,
+      "high": 0.45,
+      "flag": null
+    }
+  ]
+}
+```
+
+**Note on conversions used:**
+*   *Cholesterol (Total, LDL, HDL, Triglycerides): mmol/L to mg/dL (multiplied by 38.67 or 38.7 depending on standard, used 38.7 for mg/dL conversion).*
+*   *Free T4: pmol/L to ng/dL (divided by 13.7).*
+*   *Free T3: pmol/L to pg/mL (divided by 7.8).*

@@ -1,0 +1,23 @@
+```json
+{
+  "takenISO": null,
+  "rows": [
+    {
+      "slug": "serum-iron",
+      "value": 5.6,
+      "unit": "mcg/dL",
+      "low": null,
+      "high": null,
+      "flag": null
+    },
+    {
+      "slug": "ferritin",
+      "value": 182,
+      "unit": "ng/mL",
+      "low": 30,
+      "high": 300,
+      "flag": null
+    }
+  ]
+}
+```

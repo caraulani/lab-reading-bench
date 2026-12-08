@@ -1,0 +1,143 @@
+```json
+{
+  "takenISO": "2026-08-15",
+  "rows": [
+    {
+      "slug": "total-cholesterol",
+      "value": 166.44,
+      "unit": "mg/dL",
+      "low": null,
+      "high": 199.9,
+      "flag": null
+    },
+    {
+      "slug": "ldl-cholesterol",
+      "value": 81.24,
+      "unit": "mg/dL",
+      "low": null,
+      "high": 99.9,
+      "flag": null
+    },
+    {
+      "slug": "hdl-cholesterol",
+      "value": 66.3,
+      "unit": "mg/dL",
+      "low": 39.8,
+      "high": null,
+      "flag": null
+    },
+    {
+      "slug": "triglycerides",
+      "value": 110.9,
+      "unit": "mg/dL",
+      "low": null,
+      "high": 149.1,
+      "flag": null
+    },
+    {
+      "slug": "wbc",
+      "value": 8.6,
+      "unit": "Thousand/uL",
+      "low": 4.0,
+      "high": 11.0,
+      "flag": null
+    },
+    {
+      "slug": "rbc",
+      "value": 4.57,
+      "unit": "Million/uL",
+      "low": 4.2,
+      "high": 5.9,
+      "flag": null
+    },
+    {
+      "slug": "hematocrit",
+      "value": 43.0,
+      "unit": "%",
+      "low": 36.0,
+      "high": 50.0,
+      "flag": null
+    },
+    {
+      "slug": "mcv",
+      "value": 99.8,
+      "unit": "fL",
+      "low": 80.0,
+      "high": 100.0,
+      "flag": null
+    },
+    {
+      "slug": "mch",
+      "value": 31.1,
+      "unit": "pg",
+      "low": 27.0,
+      "high": 33.0,
+      "flag": null
+    },
+    {
+      "slug": "mchc",
+      "value": 46.7,
+      "unit": "g/dL",
+      "low": 32.0,
+      "high": 36.0,
+      "flag": "H"
+    },
+    {
+      "slug": "platelet-count",
+      "value": 557.0,
+      "unit": "Thousand/uL",
+      "low": 150.0,
+      "high": 400.0,
+      "flag": "H"
+    },
+    {
+      "slug": "tsh",
+      "value": 1.57,
+      "unit": "mIU/L",
+      "low": 0.4,
+      "high": 4.0,
+      "flag": null
+    },
+    {
+      "slug": "free-t3",
+      "value": 0.54,
+      "unit": "pg/mL",
+      "low": 0.45,
+      "high": 0.84,
+      "flag": null
+    },
+    {
+      "slug": "vitamin-d-25-oh",
+      "value": 18.6,
+      "unit": "ng/mL",
+      "low": 29.5,
+      "high": 98.0,
+      "flag": "L"
+    },
+    {
+      "slug": "vitamin-b12",
+      "value": 64.1,
+      "unit": "pg/mL",
+      "low": 19.3,
+      "high": 85.8,
+      "flag": null
+    },
+    {
+      "slug": "folate-serum",
+      "value": 9.5,
+      "unit": "ng/mL",
+      "low": 1.6,
+      "high": 10.8,
+      "flag": null
+    },
+    {
+      "slug": "testosterone-total",
+      "value": 175.3,
+      "unit": "ng/dL",
+      "low": 54.3,
+      "high": 185.3,
+      "flag": null
+    }
+  ]
+}
+```

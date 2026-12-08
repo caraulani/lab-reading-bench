@@ -1,0 +1,1 @@
+{"takenISO":"2026-04-21","rows":[{"slug":"total-bilirubin","value":0.99,"unit":"mg/dL","low":0.18,"high":1.23,"flag":null},{"slug":"ast","value":14,"unit":"U/L","low":10,"high":40,"flag":null},{"slug":"ggt","value":14,"unit":"U/L","low":8,"high":61,"flag":null},{"slug":"alt","value":4,"unit":"U/L","low

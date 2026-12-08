@@ -1,0 +1,32 @@
+{
+ "requested": "openai/gpt-oss-20b",
+ "prompt": "preregistered",
+ "id": "gen-1796744618-1ZKXzfHpV7m6LXWadTng",
+ "model": "openai/gpt-oss-20b",
+ "provider": "Parasail",
+ "created": 1796744618,
+ "usage": {
+  "prompt_tokens": 1663,
+  "completion_tokens": 3182,
+  "total_tokens": 4845,
+  "cost": 0.00052655,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 64,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00052655,
+   "upstream_inference_prompt_cost": 0.00004925,
+   "upstream_inference_completions_cost": 0.0004773
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2344,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "saved": "2026-12-08T15:44:05.296Z"
+}

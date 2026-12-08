@@ -1,0 +1,32 @@
+{
+ "requested": "qwen/qwen4-35b-a3b",
+ "prompt": "preregistered",
+ "id": "gen-1796744547-LplXwAmj5V1mZxxviPPP",
+ "model": "qwen/qwen4-35b-a3b",
+ "provider": "Morph",
+ "created": 1796744547,
+ "usage": {
+  "prompt_tokens": 1431,
+  "completion_tokens": 917,
+  "total_tokens": 2348,
+  "cost": 0.00041598,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00041598,
+   "upstream_inference_prompt_cost": 0.00008586,
+   "upstream_inference_completions_cost": 0.00033012
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 332,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "saved": "2026-12-08T15:42:36.481Z"
+}

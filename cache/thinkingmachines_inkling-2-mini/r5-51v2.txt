@@ -1,0 +1,1 @@
+{"takenISO": "2026-12-09", "rows": [{"slug": "total-bilirubin", "value": 0.41, "unit": "mg/dL", "low": 0.18, "high": 1.23, "flag": null}, {"slug": "alt", "value": 4, "unit

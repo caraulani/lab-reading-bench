@@ -1,0 +1,14 @@
+```json
+{"takenISO": "2026-06-17", "rows": [{"slug": "total-bilirubin", "value": 1.05, "unit": "mg/dL", "low": 0.18, "high": 1.23, "flag": null}, {"slug": "alt", "value": 34, "unit": "U/L", "low": 7, "high": 56, "flag": null}, {"slug": "alp", "value": 32, "unit": "U/L", "low": 44, "high": 147, "flag": "L"}, {"slug": "ggt", "value": 93, "unit": "U/L", "low": 8, "high": 61, "flag": "H"}, {"slug": "total-cholesterol", "value": 190.1, "unit": "mg/dL", "low": null, "high": 202.5, "flag": null}, {"slug": "ldl-cholesterol", "value": 73.1, "unit": "mg/dL", "low": null, "high": 100.5, "flag": null}, {"slug": "hdl-cholesterol", "value": 42.0, "unit": "mg/dL", "low": 40.1, "high": null, "flag": null}, {"slug": "triglycerides", "value": 143.5, "unit": "mg/dL", "low": null, "high": 148.5, "flag": null}, {"slug": "vitamin-d-25-oh", "value": 93.7, "unit": "ng/mL", "low": 29.5, "high": 98.1, "flag": null}, {"slug": "vitamin-b12", "value": 1885.1, "unit": "pg/mL", "low": 57.5, "high": 2574.4, "flag": null}, {"slug": "folate-serum", "value": 4.0, "unit": "ng/mL", "low": 1.67, "high": 10.8, "flag": null}, {"slug": "testosterone-total", "value": 443.1, "unit": "ng/dL", "low": 276.4, "high": 941.2, "flag": null}]}
+```
+
+**Note on conversions performed:**
+- **Bilirubin:** 17 µmol/L $\rightarrow$ 1.05 mg/dL (using factor 16.1)
+- **Cholesterol (Total):** 4.9 mmol/L $\rightarrow$ 190.1 mg/dL (using factor 38.67)
+- **LDL:** 1.9 mmol/L $\rightarrow$ 73.1 mg/dL (using factor 38.67)
+- **HDL:** 1.09 mmol/L $\rightarrow$ 42.0 mg/dL (using factor 38.67)
+- **Triglycerides:** 1.63 mmol/L $\rightarrow$ 143.5 mg/dL (using factor 88.0)
+- **Vitamin D:** 240 nmol/L $\rightarrow$ 93.7 ng/mL (using factor 0.389)
+- **Vitamin B12:** 481 pmol/L $\rightarrow$ 1885.1 pg/mL (using factor 3.92)
+- **Folate:** 17 nmol/L $\rightarrow$ 4.0 ng/mL (using factor 0.235)
+- **Testosterone:** 15.1 nmol/L $\rightarrow$ 443.1 ng/dL (using factor 29.34)

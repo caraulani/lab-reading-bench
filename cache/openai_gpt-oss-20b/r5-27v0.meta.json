@@ -1,0 +1,32 @@
+{
+ "requested": "openai/gpt-oss-20b",
+ "prompt": "preregistered",
+ "id": "gen-1796744941-PhvPHP0gUKRES9Z9enCJ",
+ "model": "openai/gpt-oss-20b",
+ "provider": "Amazon Bedrock",
+ "created": 1796744941,
+ "usage": {
+  "prompt_tokens": 1379,
+  "completion_tokens": 1249,
+  "total_tokens": 2628,
+  "cost": 0.00047123,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00047123,
+   "upstream_inference_prompt_cost": 0.00009653,
+   "upstream_inference_completions_cost": 0.0003747
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 528,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "saved": "2026-12-08T15:49:04.039Z"
+}

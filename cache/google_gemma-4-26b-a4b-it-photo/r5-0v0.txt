@@ -1,0 +1,22 @@
+```json
+{"takenISO": "2026-06-06", "rows": [{"slug": "total-bilirubin", "value": 0.4, "unit": "mg/dL", "low": 0.2, "high": 1.2, "flag": "L"}, {"slug": "alp", "value": 23, "unit": "U/L", "low": 44, "high": 147, "flag": "L"}, {"slug": "ferritin", "value": 134, "unit": "mcg/dL", "low": 50, "high": 170, "flag": null}, {"slug": "free-t3", "value": 48, "unit": "%", "low": 20, "high": 50, "flag": null}, {"slug": "alt", "value": 3.0, "unit": "pg/mL", "low": 2.3, "high": 4.2, "flag": null}, {"slug": "ggt", "value": 47, "unit": "U/L", "low": 7, "high": 56, "flag": null}, {"slug": "tsh", "value": 25, "unit": "U/L", "low": 8, "high": 61, "flag": null}, {"slug": "free-t4", "value": 260, "unit": "ng/dL", "low": 30, "high": 300, "flag": null}, {"slug": "egfr", "value": 0.22, "unit": "mL/min/1.73m2", "low": 0.4, "high": 4.0, "flag": "L"}]}
+```
+
+**Note on extraction errors in source text:** The provided lab report contains significant data misalignment/mismatching between "Test Name" and "Result/Reference Range" columns (e.g., "Free T3" is listed with a result of "3.0" but the columns shift, and "TSH" is listed with a result of "0.22 L" which aligns with the "egfr" slug logic in the prompt's context). I have mapped the values to the most logical slugs based on the provided list and the numerical values provided, though the source text itself appears to be corrupted or misaligned. 
+
+*Correction based on visual alignment:*
+- BILIRUBIN, TOTAL: 0.4 (L)
+- ALKALINE PHOSPHATASE: 23 (L)
+- Iron: 134
+- % SATURATION: 48
+- Free T3: 3.0
+- ALT (SGPT): 47
+- GGT: 25
+- FERRITIN: 260
+- TSH: 0.22 (L)
+
+*Re-mapping to JSON based on corrected alignment:*
+
+```json
+{"takenISO": "2026-06-06", "rows": [{"slug": "total-bilirubin", "value": 0.4, "unit": "mg/dL", "low": 0.2, "high": 1.2, "flag": "L"}, {"slug": "alp", "value": 23, "unit": "U/L", "low": 44, "high": 147, "flag": "L"}, {"slug": "serum-iron", "value": 134, "unit": "mcg/dL", "low": 50, "high": 170, "flag": null}, {"slug": "transferrin-saturation", "value": 48, "unit": "%", "low": 20, "high": 50, "flag": null}, {"slug": "free-t3", "value": 3.0, "unit": "pg/mL", "low": 2.3, "high": 4.2, "flag": null}, {"slug": "alt", "value": 47, "unit": "U/L", "low": 7, "high": 56, "flag": null}, {"slug": "ggt", "value": 25, "unit": "U/L", "low": 8, "high": 61, "flag": null}, {"slug": "ferritin", "value": 260, "unit": "ng/mL", "low": 30, "high": 300, "flag": null}, {"slug": "tsh", "value": 0.22, "unit": "mIU/L", "low": 0.4, "high": 4.0, "flag": "L"}]}
+```

@@ -28,7 +28,11 @@ import { ANALYTES, type Report } from "../generate.mts";
 import type { Parsed } from "../run.mts";
 import { parseReply } from "./parse-reply.mts";
 
-const KEY = process.env.OPENROUTER_API_KEY;
+// API_BASE (8 Dec 2026): any OpenAI-compatible endpoint, e.g. http://localhost:11434/v1 for a model run on the machine with
+// Ollama. Local runs need no key, skip the balance check and cost nothing; their cache directory starts with "local_".
+const API_BASE = (process.env.API_BASE ?? "https://openrouter.ai/api/v1").replace(/\/$/, "");
+const LOCAL = !API_BASE.startsWith("https://openrouter.ai");
+const KEY = process.env.OPENROUTER_API_KEY ?? (LOCAL ? "local" : undefined);
 const MODEL = process.env.MODEL;
 const BUDGET = Number(process.env.BUDGET_USD ?? "1");
 const MIN_BALANCE = Number(process.env.MIN_BALANCE_USD ?? "5");
@@ -41,7 +45,7 @@ let spent = 0, calls = 0, stopped = "";
 process.on("exit", () => console.error(`[${MODEL}${IMAGE ? ` ${IMAGE}` : ""}] ${calls} calls, $${spent.toFixed(3)}${stopped ? ` (stopped: ${stopped})` : ""}`));
 
 const ROOT = join(import.meta.dirname, "..");
-const CACHE = join(ROOT, "cache", MODEL.replace(/\//g, "_") + (IMAGE ? `-${IMAGE}` : "") + (PRINTED ? "-printed" : "") + (TAG ? `-${TAG}` : ""));
+const CACHE = join(ROOT, "cache", (LOCAL ? "local_" : "") + MODEL.replace(/[\/:]/g, "_") + (IMAGE ? `-${IMAGE}` : "") + (PRINTED ? "-printed" : "") + (TAG ? `-${TAG}` : ""));
 mkdirSync(CACHE, { recursive: true });
 
 const CATALOG = ANALYTES.map((a) => `${a.slug}: ${a.names.US[a.names.US.length - 1]} (report in ${a.unit})`).join("\n");
@@ -81,6 +85,7 @@ const textOf = (r: Report) => (r.kind === "lines" ? r.lines!.join("\n") : r.kind
 
 // the account's balance, checked every 20 calls: the eval stops before it can starve anything else using the account
 async function balanceOk(): Promise<boolean> {
+  if (LOCAL) return true;
   try {
     const j = (await (await fetch("https://openrouter.ai/api/v1/credits", { headers: { Authorization: `Bearer ${KEY}` } })).json()) as { data?: { total_credits: number; total_usage: number } };
     if (!j.data) return true;
@@ -100,8 +105,8 @@ async function call(r: Report & { files?: string[] }): Promise<{ text: string; m
       ? [{ type: "text", text: pages.length > 1 ? `The lab report (${pages.length} pages, in order):` : "The lab report:" }, ...pages.map((f) => ({ type: "image_url", image_url: { url: dataUrl(f) } }))]
       : [{ type: "text", text: "The lab report:" }, { type: "image_url", image_url: { url: imageUrl(r.id) } }]
     : textOf(r);
-  const res = await fetch("https://openrouter.ai/api/v1/chat/completions", {
-    method: "POST", signal: AbortSignal.timeout(240_000),
+  const res = await fetch(`${API_BASE}/chat/completions`, {
+    method: "POST", signal: AbortSignal.timeout(Number(process.env.TIMEOUT_MS ?? (LOCAL ? 900_000 : 240_000))),
     headers: { Authorization: `Bearer ${KEY}`, "Content-Type": "application/json", "X-Title": "lab-reading-bench" },
     body: JSON.stringify({ model: MODEL, temperature: 0, max_tokens: Number(process.env.MAX_TOKENS ?? 8000), usage: { include: true }, messages: [{ role: "system", content: PRINTED ? SYSTEM_PRINTED : SYSTEM }, { role: "user", content: user }] }),
   });

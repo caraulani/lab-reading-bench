@@ -1,0 +1,32 @@
+{
+ "requested": "google/gemma-4-31b-it",
+ "prompt": "preregistered",
+ "id": "gen-1796744765-aA3wJ40YOpWhqSh1pJbU",
+ "model": "google/gemma-4-31b-it",
+ "provider": "Chutes",
+ "created": 1796744765,
+ "usage": {
+  "prompt_tokens": 1524,
+  "completion_tokens": 1022,
+  "total_tokens": 2546,
+  "cost": 0.000362848,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 995,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000362848,
+   "upstream_inference_prompt_cost": 0.000060336,
+   "upstream_inference_completions_cost": 0.000302512
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "saved": "2026-12-08T15:46:34.660Z"
+}

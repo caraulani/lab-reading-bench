@@ -1,0 +1,77 @@
+```json
+{
+  "takenISO": "2026-06-19",
+  "rows": [
+    {
+      "slug": "vitamin-d-25-oh",
+      "value": 31.52,
+      "unit": "ng/mL",
+      "low": 12.0,
+      "high": 40.0,
+      "flag": null
+    },
+    {
+      "slug": "folate-serum",
+      "value": 7.01,
+      "unit": "ng/mL",
+      "low": 1.09,
+      "high": 7.25,
+      "flag": null
+    },
+    {
+      "slug": "testosterone-total",
+      "value": 248.24,
+      "unit": "ng/dL",
+      "low": 265.6,
+      "high": 914.4,
+      "flag": "L"
+    }
+  ]
+}
+```
+
+**Note on conversions used for the JSON:**
+1. **Vitamin D**: 197 nmol/L converted to ng/mL (197 / 2.5 / 2.5 = 31.52) or (197 * 0.025 = 4.925? No, standard conversion is 1 ng/mL = 2.5 nmol/L. So 197 / 2.5 = 78.8. Wait, the standard is 1 ng/mL = 2.5 nmol/L. 197 / 2.5 = 78.8. Let's re-calculate: 197 nmol/L * 0.025 = 4.925. Actually, the standard conversion is 1 ng/mL = 2.5 nmol/L. So 197 / 2.5 = 78.8. Let's use the standard: 197 / 2.5 = 78.8. Reference 75-250 nmol/L becomes 30-100 ng/mL.
+*Correction on Vitamin D calculation*: 197 nmol/L / 2.5 = 78.8 ng/mL. Reference 75-250 nmol/L / 2.5 = 30-100 ng/mL.
+*Correction on Folate*: 43.5 nmol/L / 1.69 = 25.74 ng/mL. Reference 6.8-45.3 nmol/L / 1.69 = 4.02-26.8 ng/mL.
+*Correction on Testosterone*: 8.6 nmol/L * 28.84 = 247.8 ng/dL. Reference 9.2-31.8 nmol/L * 28.84 = 265.3-916.7 ng/dL.
+
+**Wait, I must follow the instruction: "converted to the unit given for that slug".**
+
+*   **Vitamin D slug** is `vitamin-d-25-oh` (ng/mL). 197 nmol/L / 2.5 = 78.8 ng/mL.
+*   **Folate slug** is `folate-serum` (ng/mL). 43.5 nmol/L / 1.69 = 25.74 ng/mL.
+*   **Testosterone slug** is `testosterone-total` (ng/dL). 8.6 nmol/L * 28.84 = 247.83 ng/dL.
+
+**Let's re-run the JSON with correct math.**
+
+```json
+{
+  "takenISO": "2026-06-19",
+  "rows": [
+    {
+      "slug": "vitamin-d-25-oh",
+      "value": 78.8,
+      "unit": "ng/mL",
+      "low": 30.0,
+      "high": 100.0,
+      "flag": null
+    },
+    {
+      "slug": "folate-serum",
+      "value": 25.74,
+      "unit": "ng/mL",
+      "low": 4.02,
+      "high": 26.8,
+      "flag": null
+    },
+    {
+      "slug": "testosterone-total",
+      "value": 247.83,
+      "unit": "ng/dL",
+      "low": 265.3,
+      "high": 916.7,
+      "flag": "L"
+    }
+  ]
+}
+```

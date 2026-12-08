@@ -1,0 +1,32 @@
+{
+ "requested": "openai/gpt-oss-20b",
+ "prompt": "preregistered",
+ "id": "gen-1796744889-Azxh3wg4hDtqxkjoGuS7",
+ "model": "openai/gpt-oss-20b",
+ "provider": "DeepInfra",
+ "created": 1796744889,
+ "usage": {
+  "prompt_tokens": 1352,
+  "completion_tokens": 1619,
+  "total_tokens": 2971,
+  "cost": 0.00025234,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 992,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00025234,
+   "upstream_inference_prompt_cost": 0.00002568,
+   "upstream_inference_completions_cost": 0.00022666
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 879,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "saved": "2026-12-08T15:48:18.284Z"
+}

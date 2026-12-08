@@ -1,0 +1,32 @@
+{
+ "requested": "google/gemma-4-26b-a4b-it",
+ "prompt": "preregistered",
+ "id": "gen-1796744867-UDlZi7f4KZFST5ukhq7i",
+ "model": "google/gemma-4-26b-a4b-it",
+ "provider": "AkashML",
+ "created": 1796744867,
+ "usage": {
+  "prompt_tokens": 2612,
+  "completion_tokens": 917,
+  "total_tokens": 3529,
+  "cost": 0.00040292,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00040292,
+   "upstream_inference_prompt_cost": 0.00018284,
+   "upstream_inference_completions_cost": 0.00022008
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "saved": "2026-12-08T15:47:54.042Z"
+}

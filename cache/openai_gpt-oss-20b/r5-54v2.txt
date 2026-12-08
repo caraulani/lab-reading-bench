@@ -1,0 +1,1 @@
+{"takenISO": null, "rows": [{"slug": "serum-iron", "value": 0.0055845, "unit": "mg/dL", "low": 0.0502605, "high": 0.1698828, "flag": null}, {"slug": "ferritin", "value": 182, "unit": "ng/mL", "low": 30, "high": 300, "flag": null}]}

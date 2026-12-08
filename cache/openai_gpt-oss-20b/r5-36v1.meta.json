@@ -1,0 +1,32 @@
+{
+ "requested": "openai/gpt-oss-20b",
+ "prompt": "preregistered",
+ "id": "gen-1796745068-JGkevrj0BfvyJlA0sD5R",
+ "model": "openai/gpt-oss-20b",
+ "provider": "AkashML",
+ "created": 1796745068,
+ "usage": {
+  "prompt_tokens": 1410,
+  "completion_tokens": 1004,
+  "total_tokens": 2414,
+  "cost": 0.0001071,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 960,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0001071,
+   "upstream_inference_prompt_cost": 0.00001674,
+   "upstream_inference_completions_cost": 0.00009036
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 627,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "saved": "2026-12-08T15:51:24.854Z"
+}

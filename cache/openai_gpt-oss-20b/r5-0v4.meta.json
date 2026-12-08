@@ -1,0 +1,32 @@
+{
+ "requested": "openai/gpt-oss-20b",
+ "prompt": "preregistered",
+ "id": "gen-1796744531-AXV7WL4CvXQk5y2MV5ZM",
+ "model": "openai/gpt-oss-20b",
+ "provider": "Darkbloom",
+ "created": 1796744531,
+ "usage": {
+  "prompt_tokens": 1254,
+  "completion_tokens": 1079,
+  "total_tokens": 2333,
+  "cost": 0.000113033,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000113033,
+   "upstream_inference_prompt_cost": 0.000021318,
+   "upstream_inference_completions_cost": 0.000091715
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 793,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "saved": "2026-12-08T15:42:25.053Z"
+}

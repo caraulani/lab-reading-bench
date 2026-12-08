@@ -79,6 +79,24 @@ Gemini 3.8 Flash's preregistered caps stopped it before it finished: 7 of 150 te
 
 Not tested: frontier models (GPT-5.6 Sol and Terra, Claude Opus).
 
+## Small and local models (exploratory, 8 Dec 2026)
+
+Not part of the preregistration. The same seed-5 reports and settings as step 2: 300 text reports, 4,950 values and 60 critical results. Models were run through OpenRouter. Runs on a Mac through Ollama, at 4-bit, are added as they finish (`API_BASE=http://localhost:11434/v1` in `readers/openrouter.mts`). The live table, one page per model and the chart are at [lifefrom.ai/benchmarks](https://lifefrom.ai/benchmarks).
+
+| Model | Correct | Wrong | Missed | Critical caught |
+|---|---|---|---|---|
+| Qwen 4 35B-A3B (Alibaba) | 99.0% | 49 | 1 | 60/60 |
+| Gemma 4 31B (Google) | 92.7% | 346 | 15 | 60/60 |
+| Gemma 4 26B-A4B (Google) | 91.8% | 329 | 76 | 60/60 |
+| gpt-oss 20B (OpenAI) | 90.4% | 183 | 294 | 53/60 |
+| Inkling 2 Mini (Thinking Machines) | 76.3% | 1 | 1170 | 43/60 |
+
+- Wrong values were again almost all unit conversions: 345 of 345 for Gemma 4 31B, 298 of 301 for Gemma 4 26B-A4B, and 47 of 48 for Qwen 4 35B-A3B.
+- Inkling 2 Mini made one wrong value but returned no usable answer for 53 of the 300 reports. As preregistered, an empty reply counts every value on that report as missed.
+- Held back:
+  - LFM3 1.7B and Granite 4.2 8B returned empty replies on almost every report through the API provider (LFM3 on all 300, Granite on 249), which points to the provider rather than the model. Both are being rerun on a Mac before any result is reported.
+  - Qwen 3.8 27B hit its $2 budget after 245 calls and is incomplete.
+
 ## Statistics
 Two kinds of interval are used, and they answer different questions.
 

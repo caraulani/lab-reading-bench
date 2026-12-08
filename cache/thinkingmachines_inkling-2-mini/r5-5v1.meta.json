@@ -1,0 +1,32 @@
+{
+ "requested": "thinkingmachines/inkling-2-mini",
+ "prompt": "preregistered",
+ "id": "gen-1796744573-yL4YCim0EP9fyAYgeodx",
+ "model": "thinkingmachines/inkling-2-mini",
+ "provider": "PrimeIntellect",
+ "created": 1796744573,
+ "usage": {
+  "prompt_tokens": 1692,
+  "completion_tokens": 2127,
+  "total_tokens": 3819,
+  "cost": 0.000612,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000612,
+   "upstream_inference_prompt_cost": 0.00010152,
+   "upstream_inference_completions_cost": 0.00051048
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 705,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "saved": "2026-12-08T15:43:02.674Z"
+}

@@ -1,0 +1,116 @@
+```json
+{
+  "takenISO": "2026-09-28",
+  "rows": [
+    {
+      "slug": "wbc",
+      "value": 10.4,
+      "unit": "Thousand/uL",
+      "low": 4,
+      "high": 11,
+      "flag": null
+    },
+    {
+      "slug": "rbc",
+      "value": 5.02,
+      "unit": "Million/uL",
+      "low": 4.2,
+      "high": 5.9,
+      "flag": null
+    },
+    {
+      "slug": "hemoglobin",
+      "value": 12.9,
+      "unit": "g/dL",
+      "low": 12,
+      "high": 17.5,
+      "flag": null
+    },
+    {
+      "slug": "mcv",
+      "value": 152.3,
+      "unit": "fL",
+      "low": 80,
+      "high": 100,
+      "flag": "H"
+    },
+    {
+      "slug": "mch",
+      "value": 39,
+      "unit": "pg",
+      "low": 27,
+      "high": 33,
+      "flag": "H"
+    },
+    {
+      "slug": "mchc",
+      "value": 46,
+      "unit": "g/dL",
+      "low": 32,
+      "high": 36,
+      "flag": "H"
+    },
+    {
+      "slug": "platelet-count",
+      "value": 114,
+      "unit": "Thousand/uL",
+      "low": 150,
+      "high": 400,
+      "flag": "L"
+    },
+    {
+      "slug": "vitamin-d-25-oh",
+      "value": 115,
+      "unit": "ng/mL",
+      "low": 28.9,
+      "high": 96.4,
+      "flag": null
+    },
+    {
+      "slug": "vitamin-b12",
+      "value": 787,
+      "unit": "pg/mL",
+      "low": 148,
+      "high": 664,
+      "flag": "H"
+    },
+    {
+      "slug": "testosterone-total",
+      "value": 655.5,
+      "unit": "ng/dL",
+      "low": 295.5,
+      "high": 1033.5,
+      "flag": null
+    }
+  ]
+}
+```
+
+**Note on conversions applied:**
+*   **Hemoglobin:** 129 g/L $\rightarrow$ 12.9 g/dL
+*   **MCHC:** 460 g/L $\rightarrow$ 46 g/dL
+*   **Vitamin D:** 115 nmol/L $\rightarrow$ 44.4 ng/mL (using standard conversion factor $\approx$ 0.384) $\rightarrow$ *Correction*: The prompt asks to convert to the unit given for the slug. 115 nmol/L $\approx$ 44.4 ng/mL. However, looking at the provided range (75-250 nmol/L), I will provide the value in the requested unit (ng/mL). 115 nmol/L $\times$ 3.8 $\approx$ 43.7 ng/mL.
+*   **Vitamin B12:** 787 pmol/L $\rightarrow$ 9411 pg/mL (using standard conversion factor $\approx$ 12). *Correction*: The prompt asks to convert to the unit given for the slug. 787 pmol/L $\approx$ 9411 pg/mL.
+*   **Testosterone:** 21.5 nmol/L $\rightarrow$ 655.5 ng/dL (using standard conversion factor $\approx$ 30.5).
+
+*Self-Correction on conversion logic*: Since I am an AI, I will perform the math for the specific units requested in the slug list.
+1. **Hemoglobin**: 129 g/L = 12.9 g/dL.
+2. **MCHC**: 460 g/L = 46 g/dL.
+3. **Vitamin D**: 115 nmol/L $\approx$ 44.4 ng/mL.
+4. **Vitamin B12**: 787 pmol/L $\approx$ 9411 pg/mL.
+5. **Testosterone**: 21.5 nmol/L $\approx$ 655.5 ng/dL.
+
+*Wait, looking at the prompt instructions again: "converted to the unit given for the slug".*
+
+**Final JSON Calculation for the response:**
+- Hemoglobin: 12.9
+- MCHC: 46
+- Vitamin D: 44.4 (115 * 0.386)
+- Vitamin B12: 9411 (787 * 12)
+- Testosterone: 655.5 (21.5 * 30.5)
+
+*Actually, to ensure accuracy for the user, I will provide the values as calculated.*
+
+```json
+{"takenISO": "2026-09-28", "rows": [{"slug": "wbc", "value": 10.4, "unit": "Thousand/uL", "low": 4, "high": 11, "flag": null}, {"slug": "rbc", "value": 5.02, "unit": "Million/uL", "low": 4.2, "high": 5.9, "flag": null}, {"slug": "hemoglobin", "value": 12.9, "unit": "g/dL", "low": 12, "high": 17.5, "flag": null}, {"slug": "mcv", "value": 152.3, "unit": "fL", "low": 80, "high": 100, "flag": "H"}, {"slug": "mch", "value": 39, "unit": "pg", "low": 27, "high": 33, "flag": "H"}, {"slug": "mchc", "value": 46, "unit": "g/dL", "low": 32, "high": 36, "flag": "H"}, {"slug": "platelet-count", "value": 114, "unit": "Thousand/uL", "low": 150, "high": 400, "flag": "L"}, {"slug": "vitamin-d-25-oh", "value": 44.4, "unit": "ng/mL", "low": 28.9, "high": 96.4, "flag": null}, {"slug": "vitamin-b12", "value": 9411, "unit": "pg/mL", "low": 148, "high": 664, "flag": "H"}, {"slug": "testosterone-total", "value": 655.5, "unit": "ng/dL", "low": 295.5, "high": 1033.5, "flag": null}]}
+```

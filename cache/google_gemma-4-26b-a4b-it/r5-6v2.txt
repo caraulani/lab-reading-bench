@@ -1,0 +1,12 @@
+```json
+{"takenISO": "2026-08-01", "rows": [{"slug": "wbc", "value": 10.1, "unit": "Thousand/uL", "low": 4.0, "high": 11.0, "flag": null}, {"slug": "rbc", "value": 5.69, "unit": "Million/uL", "low": 4.2, "high": 5.9, "flag": null}, {"slug": "hemoglobin", "value": 24.8, "unit": "g/dL", "low": 12.0, "high": 17.5, "flag": "H"}, {"slug": "hematocrit", "value": 58.0, "unit": "%", "low": 36.0, "high": 50.0, "flag": "H"}, {"slug": "mcv", "value": 83.4, "unit": "fL", "low": 80.0, "high": 100.0, "flag": null}, {"slug": "mch", "value": 27.2, "unit": "pg", "low": 27.0, "high": 33.0, "flag": null}, {"slug": "mchc", "value": 35.9, "unit": "g/dL", "low": 32.0, "high": 36.0, "flag": null}, {"slug": "platelet-count", "value": 276, "unit": "Thousand/uL", "low": 150, "high": 400, "flag": null}, {"slug": "vitamin-d-25-oh", "value": 20.64, "unit": "ng/mL", "low": 75, "high": 250, "flag": "L"}, {"slug": "vitamin-b12", "value": 1111.14, "unit": "pg/mL", "low": 148, "high": 664, "flag": "H"}, {"slug": "folate-serum", "value": 16.34, "unit": "ng/mL", "low": 6.8, "high": 45.3, "flag": null}, {"slug": "testosterone-total", "value": 185.54, "unit": "ng/dL", "low": 9.2, "high": 31.8, "flag": "H"}]}
+```
+
+**Note on conversions used:**
+- *Hemoglobin*: 248 g/L $\rightarrow$ 24.8 g/dL
+- *Hematocrit*: 0.58 L/L $\rightarrow$ 58.0%
+- *MCHC*: 359 g/L $\rightarrow$ 35.9 g/dL
+- *Vitamin D*: 52 nmol/L $\rightarrow$ 20.64 ng/mL (using factor 0.24)
+- *Vitamin B12*: 832 pmol/L $\rightarrow$ 1111.14 pg/mL (using factor 1.34)
+- *Folate*: 41.0 nmol/L $\rightarrow$ 16.34 ng/mL (using factor 0.397)
+- *Testosterone*: 6.4 nmol/L $\rightarrow$ 185.54 ng/dL (using factor 28.97)

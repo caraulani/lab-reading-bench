@@ -1,0 +1,32 @@
+{
+ "requested": "thinkingmachines/inkling-2-mini",
+ "prompt": "preregistered",
+ "id": "gen-1796745020-xLujVIs4QR157KjhzGVK",
+ "model": "thinkingmachines/inkling-2-mini",
+ "provider": "Io Net",
+ "created": 1796745020,
+ "usage": {
+  "prompt_tokens": 1418,
+  "completion_tokens": 7924,
+  "total_tokens": 9342,
+  "cost": 0.0034509092,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1024,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0034509092,
+   "upstream_inference_prompt_cost": 0.0000633992,
+   "upstream_inference_completions_cost": 0.00338751
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 7133,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "saved": "2026-12-08T15:50:44.757Z"
+}

@@ -1,0 +1,32 @@
+{
+ "requested": "openai/gpt-oss-20b",
+ "prompt": "preregistered",
+ "id": "gen-1796744640-tDkxsPPGOqrFsGXauINL",
+ "model": "openai/gpt-oss-20b",
+ "provider": "Groq",
+ "created": 1796744640,
+ "usage": {
+  "prompt_tokens": 1375,
+  "completion_tokens": 5878,
+  "total_tokens": 7253,
+  "cost": 0.00234983,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00234983,
+   "upstream_inference_prompt_cost": 0.00023375,
+   "upstream_inference_completions_cost": 0.00211608
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5322,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "saved": "2026-12-08T15:44:06.944Z"
+}
