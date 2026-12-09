@@ -1,0 +1,137 @@
+```json
+{
+  "takenISO": "2026-06-07",
+  "rows": [
+    {
+      "slug": "alt",
+      "value": 54,
+      "unit": "U/L",
+      "low": 7,
+      "high": 56
+    },
+    {
+      "slug": "alp",
+      "value": 68,
+      "unit": "U/L",
+      "low": 44,
+      "high": 147
+    },
+    {
+      "slug": "ggt",
+      "value": 32,
+      "unit": "U/L",
+      "low": 8,
+      "high": 61
+    },
+    {
+      "slug": "total-cholesterol",
+      "value": 192.3,
+      "unit": "mg/dL",
+      "high": 205.3
+    },
+    {
+      "slug": "ldl-cholesterol",
+      "value": 123.7,
+      "unit": "mg/dL",
+      "high": 101.8
+    },
+    {
+      "slug": "hdl-cholesterol",
+      "value": 48.3,
+      "unit": "mg/dL",
+      "low": 39.8
+    },
+    {
+      "slug": "wbc",
+      "value": 4.8,
+      "unit": "Thousand/uL",
+      "low": 4.0,
+      "high": 11.0
+    },
+    {
+      "slug": "rbc",
+      "value": 5.86,
+      "unit": "Million/uL",
+      "low": 4.2,
+      "high": 5.9
+    },
+    {
+      "slug": "hemoglobin",
+      "value": 12.5,
+      "unit": "g/dL",
+      "low": 12.0,
+      "high": 17.5
+    },
+    {
+      "slug": "hematocrit",
+      "value": 46,
+      "unit": "%",
+      "low": 36,
+      "high": 50
+    },
+    {
+      "slug": "mch",
+      "value": 31.1,
+      "unit": "pg",
+      "low": 27.0,
+      "high": 33.0
+    },
+    {
+      "slug": "mchc",
+      "value": 32.2,
+      "unit": "g/dL",
+      "low": 32.0,
+      "high": 36.0
+    },
+    {
+      "slug": "serum-iron",
+      "value": 150.0,
+      "unit": "mcg/dL",
+      "low": 42.8,
+      "high": 118.7
+    },
+    {
+      "slug": "ferritin",
+      "value": 256,
+      "unit": "ng/mL",
+      "low": 30,
+      "high": 300
+    },
+    {
+      "slug": "transferrin-saturation",
+      "value": 37,
+      "unit": "%",
+      "low": 20,
+      "high": 50
+    },
+    {
+      "slug": "vitamin-d-25-oh",
+      "value": 30.3,
+      "unit": "ng/mL",
+      "low": 15.0,
+      "high": 60.0
+    },
+    {
+      "slug": "vitamin-b12",
+      "value": 11.8,
+      "unit": "pg/mL",
+      "low": 5.8,
+      "high": 26.0
+    },
+    {
+      "slug": "folate-serum",
+      "value": 11.8,
+      "unit": "ng/mL",
+      "low": 2.6,
+      "high": 17.7
+    },
+    {
+      "slug": "testosterone-total",
+      "value": 11.1,
+      "unit": "ng/dL",
+      "low": 3.7,
+      "high": 31.8
+    }
+  ]
+}
+```

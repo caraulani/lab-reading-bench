@@ -1,0 +1,16 @@
+{
+ "requested": "gemma4:12b",
+ "prompt": "preregistered",
+ "id": "chatcmpl-163",
+ "model": "gemma4:12b",
+ "created": 1796792627,
+ "usage": {
+  "prompt_tokens": 2105,
+  "prompt_tokens_details": {
+   "cached_tokens": 1002
+  },
+  "completion_tokens": 468,
+  "total_tokens": 2573
+ },
+ "saved": "2026-12-09T05:03:47.239Z"
+}

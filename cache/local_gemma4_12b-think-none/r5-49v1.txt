@@ -1,0 +1,118 @@
+```json
+{
+  "takenISO": "2026-06-04",
+  "rows": [
+    {
+      "slug": "glucose-fasting",
+      "value": 111.1,
+      "unit": "mg/dL",
+      "low": 74.2,
+      "high": 110.5,
+      "flag": null
+    },
+    {
+      "slug": "creatinine-serum",
+      "value": 1.34,
+      "unit": "mg/dL",
+      "low": 0.58,
+      "high": 1.15,
+      "flag": "H"
+    },
+    {
+      "slug": "uric-acid",
+      "value": 5.35,
+      "unit": "mg/dL",
+      "low": 7.45,
+      "high": 11.7,
+      "flag": "L"
+    },
+    {
+      "slug": "sodium-serum",
+      "value": 143,
+      "unit": "mmol/L",
+      "low": 135,
+      "high": 145,
+      "flag": null
+    },
+    {
+      "slug": "potassium-serum",
+      "value": 2.7,
+      "unit": "mmol/L",
+      "low": 3.5,
+      "high": 5.1,
+      "flag": "L"
+    },
+    {
+      "slug": "chloride-serum",
+      "value": 121,
+      "unit": "mmol/L",
+      "low": 98,
+      "high": 107,
+      "flag": "H"
+    },
+    {
+      "slug": "calcium-total",
+      "value": 50.8,
+      "unit": "mg/dL",
+      "low": 50.2,
+      "high": 65.2,
+      "flag": null
+    },
+    {
+      "slug": "phosphorus-serum",
+      "value": 1.32,
+      "unit": "mg/dL",
+      "low": 0.81,
+      "high": 1.45,
+      "flag": null
+    },
+    {
+      "slug": "total-protein",
+      "value": 7.5,
+      "unit": "g/dL",
+      "low": 6.0,
+      "high": 8.3,
+      "flag": null
+    },
+    {
+      "slug": "albumin-serum",
+      "value": 3.8,
+      "unit": "g/dL",
+      "low": 3.5,
+      "high": 5.0,
+      "flag": null
+    },
+    {
+      "slug": "hs-crp",
+      "value": 4.1,
+      "unit": "mg/L",
+      "high": 3,
+      "flag": "H"
+    },
+    {
+      "slug": "serum-iron",
+      "value": 0.15,
+      "unit": "mg/dL",
+      "low": 0.09,
+      "high": 0.30,
+      "flag": null
+    },
+    {
+      "slug": "ferritin",
+      "value": 256,
+      "unit": "ng/mL",
+      "low": 30,
+      "high": 300,
+      "flag": null
+    },
+    {
+      "slug": "transferrin-saturation",
+      "value": 46,
+      "unit": "%",
+      "low": 20,
+      "high": 50,
+      "flag": null
+    }
+  ]
+}
+```

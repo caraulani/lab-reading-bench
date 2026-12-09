@@ -1,0 +1,135 @@
+```json
+{
+  "takenISO": "2026-02-20",
+  "rows": [
+    {
+      "slug": "total-bilirubin",
+      "value": 0.54,
+      "unit": "mg/dL",
+      "low": 0.15,
+      "high": 1.2,
+      "flag": null
+    },
+    {
+      "slug": "alt",
+      "value": 16,
+      "unit": "U/L",
+      "low": 7,
+      "high": 56,
+      "flag": null
+    },
+    {
+      "slug": "alp",
+      "value": 97,
+      "unit": "U/L",
+      "low": 44,
+      "high": 147,
+      "flag": null
+    },
+    {
+      "slug": "ggt",
+      "value": 7,
+      "unit": "U/L",
+      "low": 8,
+      "high": 61,
+      "flag": "L"
+    },
+    {
+      "slug": "wbc",
+      "value": 19.0,
+      "unit": "Thousand/uL",
+      "low": 4.0,
+      "high": 11.0,
+      "flag": "H"
+    },
+    {
+      "slug": "hemoglobin",
+      "value": 12.0,
+      "unit": "g/dL",
+      "low": 12.0,
+      "high": 17.5,
+      "flag": "H"
+    },
+    {
+      "slug": "hematocrit",
+      "value": 0.50,
+      "unit": "%",
+      "low": 0.36,
+      "high": 0.50,
+      "flag": null
+    },
+    {
+      "slug": "mcv",
+      "value": 145.6,
+      "unit": "fL",
+      "low": 80.0,
+      "high": 100.0,
+      "flag": "H"
+    },
+    {
+      "slug": "mchc",
+      "value": 345.0,
+      "unit": "g/dL",
+      "low": 320,
+      "high": 360,
+      "flag": null
+    },
+    {
+      "slug": "platelet-count",
+      "value": 394,
+      "unit": "Thousand/uL",
+      "low": 150,
+      "high": 400,
+      "flag": null
+    },
+    {
+      "slug": "tsh",
+      "value": 0.29,
+      "unit": "mIU/L",
+      "low": 0.4,
+      "high": 4.0,
+      "flag": "L"
+    },
+    {
+      "slug": "free-t4",
+      "value": 16.5,
+      "unit": "pmol/l",
+      "low": 10.3,
+      "high": 23.2,
+      "flag": null
+    },
+    {
+      "slug": "free-t3",
+      "value": 7.4,
+      "unit": "pmol/l",
+      "low": 3.5,
+      "high": 6.5,
+      "flag": "H"
+    },
+    {
+      "slug": "vitamin-d-25-oh",
+      "value": 210,
+      "unit": "nmol/l",
+      "low": 75,
+      "high": 250,
+      "flag": "H"
+    },
+    {
+      "slug": "vitamin-b12",
+      "value": 591,
+      "unit": "pmol/l",
+      "low": 148,
+      "high": 664,
+      "flag": null
+    },
+    {
+      "slug": "testosterone-total",
+      "value": 17.2,
+      "unit": "nmol/l",
+      "low": 9.2,
+      "high": 31.8,
+      "flag": null
+    }
+  ]
+}
+```

@@ -1,0 +1,143 @@
+```json
+{
+  "takenISO": "2026-03-14",
+  "rows": [
+    {
+      "slug": "glucose-fasting",
+      "value": 90.0,
+      "unit": "mg/dL",
+      "low": 73.4,
+      "high": 118.1,
+      "flag": null
+    },
+    {
+      "slug": "hba1c",
+      "value": 6.5,
+      "unit": "%",
+      "low": 5.0,
+      "high": 8.5,
+      "flag": null
+    },
+    {
+      "slug": "blood-urea-nitrogen",
+      "value": 21,
+      "unit": "mg/dL",
+      "low": 7,
+      "high": 25,
+      "flag": null
+    },
+    {
+      "slug": "egfr",
+      "value": 63,
+      "unit": "mL/min/1.73m2",
+      "low": 60,
+      "high": null,
+      "flag": null
+    },
+    {
+      "slug": "uric-acid",
+      "value": 18.0,
+      "unit": "mg/dL",
+      "low": 7.4,
+      "high": 20.4,
+      "flag": null
+    },
+    {
+      "slug": "sodium-serum",
+      "value": 133,
+      "unit": "mmol/L",
+      "low": 135,
+      "high": 145,
+      "flag": "L"
+    },
+    {
+      "slug": "potassium-serum",
+      "value": 2.8,
+      "unit": "mmol/L",
+      "low": 3.5,
+      "high": 5.1,
+      "flag": "L"
+    },
+    {
+      "slug": "calcium-total",
+      "value": 10.0,
+      "unit": "mg/dL",
+      "low": 8.5,
+      "high": 10.5,
+      "flag": null
+    },
+    {
+      "slug": "total-protein",
+      "value": 5.4,
+      "unit": "g/dL",
+      "low": 6.0,
+      "high": 8.3,
+      "flag": "L"
+    },
+    {
+      "slug": "hs-crp",
+      "value": 4.0,
+      "unit": "mg/L",
+      "low": null,
+      "high": 3.0,
+      "flag": "H"
+    },
+    {
+      "slug": "ldl-cholesterol",
+      "value": 50.8,
+      "unit": "mg/dL",
+      "low": null,
+      "high": 66.0,
+      "flag": null
+    },
+    {
+      "slug": "hdl-cholesterol",
+      "value": 31.8,
+      "unit": "mg/dL",
+      "low": 25.2,
+      "high": null,
+      "flag": null
+    },
+    {
+      "slug": "triglycerides",
+      "value": 45.9,
+      "unit": "mg/dL",
+      "low": null,
+      "high": 59.1,
+      "flag": null
+    },
+    {
+      "slug": "hemoglobin",
+      "value": 10.0,
+      "unit": "g/dL",
+      "low": 8.0,
+      "high": 11.5,
+      "flag": null
+    },
+    {
+      "slug": "hematocrit",
+      "value": 36.0,
+      "unit": "%",
+      "low": 27.0,
+      "high": 45.0,
+      "flag": null
+    },
+    {
+      "slug": "mch",
+      "value": 44.9,
+      "unit": "pg",
+      "low": 27.0,
+      "high": 33.0,
+      "flag": "H"
+    },
+    {
+      "slug": "platelet-count",
+      "value": 75,
+      "unit": "Thousand/uL",
+      "low": 150,
+      "high": 400,
+      "flag": "L"
+    }
+  ]
+}
+```

@@ -1,0 +1,335 @@
+```json
+{
+  "takenISO": "2026-10-02",
+  "rows": [
+    {
+      "slug": "glucose-fasting",
+      "value": 2.16,
+      "unit": "mg/dL",
+      "low": 1.71,
+      "high": 2.45,
+      "flag": null
+    },
+    {
+      "slug": "hba1c",
+      "value": 6.5,
+      "unit": "%",
+      "low": 5.6,
+      "high": 7.0,
+      "flag": null
+    },
+    {
+      "slug": "creatinine-serum",
+      "value": 1.19,
+      "unit": "mg/dL",
+      "low": 0.53,
+      "high": 1.15,
+      "flag": "H"
+    },
+    {
+      "slug": "blood-urea-nitrogen",
+      "value": 14,
+      "unit": "mg/dL",
+      "low": 7,
+      "high": 25,
+      "flag": null
+    },
+    {
+      "slug": "egfr",
+      "value": 86,
+      "unit": "mL/min/1.73m2",
+      "low": 60,
+      "high": null,
+      "flag": null
+    },
+    {
+      "slug": "uric-acid",
+      "value": 1.92,
+      "unit": "mg/dL",
+      "low": 0.72,
+      "high": 1.97,
+      "flag": null
+    },
+    {
+      "slug": "sodium-serum",
+      "value": 197,
+      "unit": "mmol/L",
+      "low": 135,
+      "high": 145,
+      "flag": "H"
+    },
+    {
+      "slug": "potassium-serum",
+      "value": 3.4,
+      "unit": "mmol/L",
+      "low": 3.5,
+      "high": 5.1,
+      "flag": "L"
+    },
+    {
+      "slug": "calcium-total",
+      "value": 2.22,
+      "unit": "mg/dL",
+      "low": 2.15,
+      "high": 2.57,
+      "flag": null
+    },
+    {
+      "slug": "magnesium-serum",
+      "value": 0.91,
+      "unit": "mg/dL",
+      "low": 0.7,
+      "high": 0.99,
+      "flag": null
+    },
+    {
+      "slug": "phosphorus-serum",
+      "value": 0.65,
+      "unit": "mg/dL",
+      "low": 0.81,
+      "high": 1.45,
+      "flag": "L"
+    },
+    {
+      "slug": "total-protein",
+      "value": 7.1,
+      "unit": "g/dL",
+      "low": 6.0,
+      "high": 8.3,
+      "flag": null
+    },
+    {
+      "slug": "albumin-serum",
+      "value": 4.8,
+      "unit": "g/dL",
+      "low": 3.5,
+      "high": 5.0,
+      "flag": null
+    },
+    {
+      "slug": "hs-crp",
+      "value": 4.6,
+      "unit": "mg/L",
+      "low": null,
+      "high": 3.0,
+      "flag": "H"
+    },
+    {
+      "slug": "total-bilirubin",
+      "value": 0.12,
+      "unit": "mg/dL",
+      "low": 0.03,
+      "high": 0.21,
+      "flag": null
+    },
+    {
+      "slug": "alt",
+      "value": 18,
+      "unit": "U/L",
+      "low": 7,
+      "high": 56,
+      "flag": null
+    },
+    {
+      "slug": "ast",
+      "value": 63,
+      "unit": "U/L",
+      "low": 10,
+      "high": 40,
+      "flag": "H"
+    },
+    {
+      "slug": "alp",
+      "value": 145,
+      "unit": "U/L",
+      "low": 44,
+      "high": 147,
+      "flag": null
+    },
+    {
+      "slug": "ggt",
+      "value": 42,
+      "unit": "U/L",
+      "low": 8,
+      "high": 61,
+      "flag": null
+    },
+    {
+      "slug": "total-cholesterol",
+      "value": 130.4,
+      "unit": "mg/dL",
+      "low": null,
+      "high": 112.1,
+      "flag": null
+    },
+    {
+      "slug": "ldl-cholesterol",
+      "value": 100.4,
+      "unit": "mg/dL",
+      "low": null,
+      "high": 101.6,
+      "flag": null
+    },
+    {
+      "slug": "hdl-cholesterol",
+      "value": 50.2,
+      "unit": "mg/dL",
+      "low": 40.1,
+      "high": null,
+      "flag": null
+    },
+    {
+      "slug": "triglycerides",
+      "value": 63.1,
+      "unit": "mg/dL",
+      "low": null,
+      "high": 70.8,
+      "flag": null
+    },
+    {
+      "slug": "wbc",
+      "value": 35.5,
+      "unit": "Thousand/uL",
+      "low": 4.0,
+      "high": 11.0,
+      "flag": "H"
+    },
+    {
+      "slug": "rbc",
+      "value": 4.41,
+      "unit": "Million/uL",
+      "low": 4.2,
+      "high": 5.9,
+      "flag": null
+    },
+    {
+      "slug": "hemoglobin",
+      "value": 12.5,
+      "unit": "g/dL",
+      "low": 13.0,
+      "high": null,
+      "flag": null
+    },
+    {
+      "slug": "hematocrit",
+      "value": 34.0,
+      "unit": "%",
+      "low": 36.0,
+      "high": 50.0,
+      "flag": "L"
+    },
+    {
+      "slug": "mcv",
+      "value": 80.8,
+      "unit": "fL",
+      "low": 80.0,
+      "high": 100.0,
+      "flag": null
+    },
+    {
+      "slug": "mch",
+      "value": 30.8,
+      "unit": "pg",
+      "low": 27.0,
+      "high": 33.0,
+      "flag": null
+    },
+    {
+      "slug": "mchc",
+      "value": 35.7,
+      "unit": "g/dL",
+      "low": 32.0,
+      "high": 36.0,
+      "flag": null
+    },
+    {
+      "slug": "platelet-count",
+      "value": 175,
+      "unit": "Thousand/uL",
+      "low": 150,
+      "high": 400,
+      "flag": null
+    },
+    {
+      "slug": "serum-iron",
+      "value": 1.1,
+      "unit": "mg/dL",
+      "low": 0.9,
+      "high": 3.0,
+      "flag": null
+    },
+    {
+      "slug": "ferritin",
+      "value": 138,
+      "unit": "ng/mL",
+      "low": 30,
+      "high": 300,
+      "flag": null
+    },
+    {
+      "slug": "transferrin-saturation",
+      "value": 47,
+      "unit": "%",
+      "low": 20,
+      "high": 50,
+      "flag": null
+    },
+    {
+      "slug": "tsh",
+      "value": 4.54,
+      "unit": "mIU/L",
+      "low": 0.4,
+      "high": 4.0,
+      "flag": "H"
+    },
+    {
+      "slug": "free-t4",
+      "value": 1.94,
+      "unit": "ng/dL",
+      "low": 1.03,
+      "high": 2.32,
+      "flag": null
+    },
+    {
+      "slug": "free-t3",
+      "value": 0.37,
+      "unit": "pg/mL",
+      "low": 0.35,
+      "high": 0.65,
+      "flag": null
+    },
+    {
+      "slug": "vitamin-d-25-oh",
+      "value": 11.7,
+      "unit": "ng/mL",
+      "low": 3.75,
+      "high": 15.8,
+      "flag": null
+    },
+    {
+      "slug": "vitamin-b12",
+      "value": 10.1,
+      "unit": "pg/mL",
+      "low": 5.0,
+      "high": 11.0,
+      "flag": null
+    },
+    {
+      "slug": "folate-serum",
+      "value": 1.0,
+      "unit": "ng/mL",
+      "low": 0.4,
+      "high": 1.8,
+      "flag": null
+    },
+    {
+      "slug": "testosterone-total",
+      "value": 1.05,
+      "unit": "ng/dL",
+      "low": 0.92,
+      "high": 31.8,
+      "flag": null
+    }
+  ]
+}
+```

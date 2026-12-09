@@ -1,0 +1,87 @@
+```json
+{
+  "takenISO": "2026-07-17",
+  "rows": [
+    {
+      "slug": "total-cholesterol",
+      "value": 110.1,
+      "unit": "mg/dL",
+      "low": null,
+      "high": 126.2,
+      "flag": null
+    },
+    {
+      "slug": "ldl-cholesterol",
+      "value": 43.9,
+      "unit": "mg/dL",
+      "low": null,
+      "high": 25.9,
+      "flag": "H"
+    },
+    {
+      "slug": "hdl-cholesterol",
+      "value": 37.2,
+      "unit": "mg/dL",
+      "low": 15.9,
+      "high": null,
+      "flag": null
+    },
+    {
+      "slug": "tsh",
+      "value": 0.22,
+      "unit": "mIU/L",
+      "low": 0.4,
+      "high": 4.0,
+      "flag": "L"
+    },
+    {
+      "slug": "free-t4",
+      "value": 17.2,
+      "unit": "ng/dL",
+      "low": 10.3,
+      "high": 23.2,
+      "flag": null
+    },
+    {
+      "slug": "free-t3",
+      "value": 5.8,
+      "unit": "pg/mL",
+      "low": 3.5,
+      "high": 6.5,
+      "flag": null
+    },
+    {
+      "slug": "vitamin-d-25-oh",
+      "value": 130,
+      "unit": "ng/mL",
+      "low": 75,
+      "high": 250,
+      "flag": null
+    },
+    {
+      "slug": "vitamin-b12",
+      "value": 506,
+      "unit": "pg/mL",
+      "low": 148,
+      "high": 664,
+      "flag": null
+    },
+    {
+      "slug": "folate-serum",
+      "value": 5.4,
+      "unit": "ng/mL",
+      "low": 6.8,
+      "high": 45.3,
+      "flag": "L"
+    },
+    {
+      "slug": "testosterone-total",
+      "value": 47.4,
+      "unit": "ng/dL",
+      "low": 9.2,
+      "high": 31.8,
+      "flag": "H"
+    }
+  ]
+}
+```

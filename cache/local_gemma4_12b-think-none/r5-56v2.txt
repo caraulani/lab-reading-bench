@@ -1,0 +1,121 @@
+```json
+{
+  "takenISO": "2026-08-03",
+  "rows": [
+    {
+      "slug": "total-bilirubin",
+      "value": 0.6,
+      "unit": "mg/dL",
+      "low": 0.3,
+      "high": 1.26,
+      "flag": null
+    },
+    {
+      "slug": "alt",
+      "value": 6,
+      "unit": "U/L",
+      "low": 7,
+      "high": 56,
+      "flag": "L"
+    },
+    {
+      "slug": "ast",
+      "value": 19,
+      "unit": "U/L",
+      "low": 10,
+      "high": 40,
+      "flag": null
+    },
+    {
+      "slug": "alp",
+      "value": 49,
+      "unit": "U/L",
+      "low": 44,
+      "high": 147,
+      "flag": null
+    },
+    {
+      "slug": "ggt",
+      "value": 60,
+      "unit": "U/L",
+      "low": 8,
+      "high": 61,
+      "flag": null
+    },
+    {
+      "slug": "total-cholesterol",
+      "value": 183.7,
+      "unit": "mg/dL",
+      "high": 205.3,
+      "flag": null
+    },
+    {
+      "slug": "ldl-cholesterol",
+      "value": 93.2,
+      "unit": "mg/dL",
+      "high": 101.6,
+      "flag": null
+    },
+    {
+      "slug": "hdl-cholesterol",
+      "value": 25.2,
+      "unit": "mg/dL",
+      "low": 40.5,
+      "flag": "L"
+    },
+    {
+      "slug": "triglycerides",
+      "value": 49.1,
+      "unit": "mg/dL",
+      "high": 66.7,
+      "flag": null
+    },
+    {
+      "slug": "tsh",
+      "value": 2.55,
+      "unit": "mIU/L",
+      "low": 0.4,
+      "high": 4.0,
+      "flag": null
+    },
+    {
+      "slug": "free-t4",
+      "value": 12.7,
+      "unit": "ng/dL",
+      "high": 7.8,
+      "flag": "H"
+    },
+    {
+      "slug": "vitamin-d-25-oh",
+      "value": 58.1,
+      "unit": "ng/mL",
+      "low": 29.5,
+      "high": 98.1,
+      "flag": null
+    },
+    {
+      "slug": "vitamin-b12",
+      "value": 21.8,
+      "unit": "pg/mL",
+      "low": 5.8,
+      "high": 25.9,
+      "flag": null
+    },
+    {
+      "slug": "folate-serum",
+      "value": 2.2,
+      "unit": "ng/mL",
+      "low": 0.8,
+      "high": 17.7,
+      "flag": null
+    },
+    {
+      "slug": "testosterone-total",
+      "value": 17.3,
+      "unit": "ng/dL",
+      "high": 12.7,
+      "flag": "H"
+    }
+  ]
+}
+```

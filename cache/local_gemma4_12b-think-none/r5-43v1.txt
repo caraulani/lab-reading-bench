@@ -1,0 +1,167 @@
+```json
+{
+  "takenISO": "2026-05-26",
+  "rows": [
+    {
+      "slug": "glucose-fasting",
+      "value": 100.08,
+      "unit": "mg/dL",
+      "low": 140.3,
+      "high": 198.0,
+      "flag": null
+    },
+    {
+      "slug": "hba1c",
+      "value": 6.5,
+      "unit": "%",
+      "low": 8.3,
+      "high": 15.4,
+      "flag": null
+    },
+    {
+      "slug": "creatinine-serum",
+      "value": 1.71,
+      "unit": "mg/dL",
+      "low": 1.32,
+      "high": 3.47,
+      "flag": null
+    },
+    {
+      "slug": "blood-urea-nitrogen",
+      "value": 28,
+      "unit": "mg/dL",
+      "low": 7,
+      "high": 25,
+      "flag": "H"
+    },
+    {
+      "slug": "egfr",
+      "value": 73,
+      "unit": "mL/min/1.73m2",
+      "low": 60,
+      "high": null,
+      "flag": null
+    },
+    {
+      "slug": "uric-acid",
+      "value": 19.3,
+      "unit": "mg/dL",
+      "low": 7.1,
+      "high": 19.8,
+      "flag": null
+    },
+    {
+      "slug": "sodium-serum",
+      "value": 133,
+      "unit": "mmol/L",
+      "low": 135,
+      "high": 145,
+      "flag": "L"
+    },
+    {
+      "slug": "potassium-serum",
+      "value": 4.8,
+      "unit": "mmol/L",
+      "low": 3.5,
+      "high": 5.1,
+      "flag": null
+    },
+    {
+      "slug": "chloride-serum",
+      "value": 149,
+      "unit": "mmol/L",
+      "low": 98,
+      "high": 107,
+      "flag": "H"
+    },
+    {
+      "slug": "calcium-total",
+      "value": 10.0,
+      "unit": "mg/dL",
+      "low": 8.3,
+      "high": 10.0,
+      "flag": null
+    },
+    {
+      "slug": "magnesium-serum",
+      "value": 2.0,
+      "unit": "mg/dL",
+      "low": 1.75,
+      "high": 1.22,
+      "flag": null
+    },
+    {
+      "slug": "phosphorus-serum",
+      "value": 2.0,
+      "unit": "mg/dL",
+      "low": 1.62,
+      "high": 3.6,
+      "flag": null
+    },
+    {
+      "slug": "total-protein",
+      "value": 11.9,
+      "unit": "g/dL",
+      "low": 6.0,
+      "high": 8.3,
+      "flag": "H"
+    },
+    {
+      "slug": "albumin-serum",
+      "value": 3.1,
+      "unit": "g/dL",
+      "low": 3.5,
+      "high": 5.0,
+      "flag": "L"
+    },
+    {
+      "slug": "alt",
+      "value": 4,
+      "unit": "U/L",
+      "low": 7,
+      "high": 56,
+      "flag": "L"
+    },
+    {
+      "slug": "ast",
+      "value": 55,
+      "unit": "U/L",
+      "low": 10,
+      "high": 40,
+      "flag": "H"
+    },
+    {
+      "slug": "alp",
+      "value": 134,
+      "unit": "U/L",
+      "low": 44,
+      "high": 147,
+      "flag": null
+    },
+    {
+      "slug": "ggt",
+      "value": 46,
+      "unit": "U/L",
+      "low": 8,
+      "high": 61,
+      "flag": null
+    },
+    {
+      "slug": "ferritin",
+      "value": 93,
+      "unit": "ng/mL",
+      "low": 30,
+      "high": 300,
+      "flag": null
+    },
+    {
+      "slug": "transferrin-saturation",
+      "value": 17,
+      "unit": "%",
+      "low": 20,
+      "high": 50,
+      "flag": "L"
+    }
+  ]
+}
+```
