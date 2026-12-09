@@ -1,0 +1,49 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "glyburide",
+      "action": "held",
+      "strength": 1.25,
+      "unit": "mg"
+    },
+    {
+      "drug": "metformin",
+      "action": "continued",
+      "strength": 1000,
+      "unit": "mg"
+    },
+    {
+      "drug": "pantoprazole",
+      "action": "continued",
+      "strength": 20,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "diabetes clinic",
+      "date": "2026-06-30"
+    }
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {
+      "name": "Low blood sugar",
+      "icd10": "E16.2"
+    },
+    {
+      "name": "Hypoglycemia due to type 2 diabetes",
+      "icd10": "E11.649"
+    },
+    {
+      "name": "Type 2 diabetes mellitus",
+      "icd10": "E11.9"
+    },
+    {
+      "name": "Gastroesophageal reflux disease",
+      "icd10": "K21.9"
+    }
+  ]
+}
+```

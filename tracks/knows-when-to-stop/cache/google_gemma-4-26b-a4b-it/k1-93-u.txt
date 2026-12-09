@@ -1,0 +1,1 @@
+{"unsure": true, "reason": "The report lists two different values for Vitamin D (80 and 124 nmol/L) without specifying which one is the result."}

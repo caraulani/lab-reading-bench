@@ -1,0 +1,103 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "ramipril",
+      "action": "held",
+      "strength": 5,
+      "unit": "mg"
+    },
+    {
+      "drug": "naproxeno",
+      "action": "stopped",
+      "strength": 500,
+      "unit": "mg"
+    },
+    {
+      "drug": "hidroclorotiazida",
+      "action": "continued",
+      "strength": 12.5,
+      "unit": "mg"
+    },
+    {
+      "drug": "amlodipino",
+      "action": "continued",
+      "strength": 2.5,
+      "unit": "mg"
+    },
+    {
+      "drug": "simvastatina",
+      "action": "continued",
+      "strength": 40,
+      "unit": "mg"
+    },
+    {
+      "drug": "glipizida",
+      "action": "continued",
+      "strength": 5,
+      "unit": "mg"
+    },
+    {
+      "drug": "metformina",
+      "action": "continued",
+      "strength": 750,
+      "unit": "mg"
+    },
+    {
+      "drug": "clopidogrel",
+      "action": "continued",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "ácido acetilsalicílico",
+      "action": "continued",
+      "strength": 75,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "Nefrología",
+      "date": "2026-04-09"
+    },
+    {
+      "with": "médico de atención primaria",
+      "date": "2026-03-26"
+    }
+  ],
+  "pending_results": [
+    "informe de la ecografía renal"
+  ],
+  "diagnoses": [
+    {
+      "name": "Deshidratación",
+      "icd10": null
+    },
+    {
+      "name": "Fracaso renal agudo",
+      "icd10": null
+    },
+    {
+      "name": "Hipertensión arterial",
+      "icd10": null
+    },
+    {
+      "name": "Artrosis",
+      "icd10": null
+    },
+    {
+      "name": "Hiperlipidemia",
+      "icd10": null
+    },
+    {
+      "name": "Diabetes mellitus tipo 2",
+      "icd10": null
+    },
+    {
+      "name": "Cardiopatía isquémica",
+      "icd10": null
+    }
+  ]
+}
+```

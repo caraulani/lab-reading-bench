@@ -1,0 +1,3 @@
+{"drug": "clopidogrel", "strength": 300, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "daily", "duration": 14, "dose": 2, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "lorazepam", "strength": 1, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "prn", "duration": null, "dose": 2, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "albuterol", "strength": 2, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "q8h prn", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}

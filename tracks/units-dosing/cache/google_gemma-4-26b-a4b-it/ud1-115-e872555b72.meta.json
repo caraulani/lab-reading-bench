@@ -1,0 +1,33 @@
+{
+ "requested": "google/gemma-4-26b-a4b-it",
+ "prompt_sha256": "ba9d4fda143af834348bfd6110cbc528453e6c6dedf57ac410c8035225e7e6ad",
+ "item": "Label excerpt (Digoxin Injection, USP 250 mcg/mL (Hikma, repackaged by Henry Schein); DailyMed setid 98d2ad5b-9ffa-4456-9a01-567636c3a4d2):\n\"Alternatively, the maintenance dose may be estimated by the following formula (peak body stores lost each day through elimination): Total Maintenance Dose = Loading Dose (i.e., Peak Body Stores) x % Daily Loss/100(% Daily Loss = 14 + Creatinine clearance/5)\"\n\nPatient: loading dose given was 500 micrograms; creatinine clearance 55 ml/min.\nWhat is the estimated daily maintenance dose in mg?",
+ "id": "gen-1796800043-p3CpiG0vjSLKQuMok5IH",
+ "model": "google/gemma-4-26b-a4b-it",
+ "provider": "Darkbloom",
+ "created": 1796800043,
+ "usage": {
+  "prompt_tokens": 352,
+  "completion_tokens": 22,
+  "total_tokens": 374,
+  "cost": 0.0000192753,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0000192753,
+   "upstream_inference_prompt_cost": 0.0000156816,
+   "upstream_inference_completions_cost": 0.0000035937
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "saved": "2026-12-09T07:07:24.423Z"
+}

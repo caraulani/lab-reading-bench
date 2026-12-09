@@ -1,0 +1,1 @@
+{"unsure": true, "reason": "report lists two different Trigliceride results (201,0 and 249,9 mg/dL)"}

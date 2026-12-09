@@ -1,0 +1,55 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "glipizide",
+      "action": "held",
+      "strength": null,
+      "unit": null
+    },
+    {
+      "drug": "sertraline",
+      "action": "continued",
+      "strength": 150,
+      "unit": "mg"
+    },
+    {
+      "drug": "allopurinol",
+      "action": "continued",
+      "strength": 100,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "Diabetes clinic",
+      "date": "2026-06-13"
+    },
+    {
+      "with": "GP",
+      "date": "2026-06-26"
+    }
+  ],
+  "pending_results": [
+    "HbA1c"
+  ],
+  "diagnoses": [
+    {
+      "name": "Hypoglycaemia in type 2 diabetes",
+      "icd10": null
+    },
+    {
+      "name": "Type 2 diabetes",
+      "icd10": null
+    },
+    {
+      "name": "Depression",
+      "icd10": null
+    },
+    {
+      "name": "Gout",
+      "icd10": null
+    }
+  ]
+}
+```

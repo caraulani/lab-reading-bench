@@ -1,0 +1,1 @@
+{"unsure": true, "reason": "Ácido fólico value is truncated/incomplete on the report"}

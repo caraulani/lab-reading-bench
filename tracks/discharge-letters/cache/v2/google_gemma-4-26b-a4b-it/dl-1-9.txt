@@ -1,0 +1,149 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "metoprolol tartrate",
+      "action": "started",
+      "strength": 50,
+      "unit": "mg"
+    },
+    {
+      "drug": "atorvastatin",
+      "action": "started",
+      "strength": 40,
+      "unit": "mg"
+    },
+    {
+      "drug": "aspirin",
+      "action": "continued",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "clopidogrel",
+      "action": "continued",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "sertraline",
+      "action": "continued",
+      "strength": 150,
+      "unit": "mg"
+    },
+    {
+      "drug": "spironolactone",
+      "action": "continued",
+      "strength": 50,
+      "unit": "mg"
+    },
+    {
+      "drug": "furosemide",
+      "action": "continued",
+      "strength": 40,
+      "unit": "mg"
+    },
+    {
+      "drug": "allopurinol",
+      "action": "continued",
+      "strength": 300,
+      "unit": "mg"
+    },
+    {
+      "drug": "levothyroxine",
+      "action": "continued",
+      "strength": 125,
+      "unit": "mcg"
+    },
+    {
+      "drug": "potassium chloride",
+      "action": "continued",
+      "strength": 20,
+      "unit": "mEq"
+    },
+    {
+      "drug": "clonidine",
+      "action": "continued",
+      "strength": 0.2,
+      "unit": "mg"
+    },
+    {
+      "drug": "omeprazole",
+      "action": "continued",
+      "strength": 10,
+      "unit": "mg"
+    },
+    {
+      "drug": "ibuprofen",
+      "action": "continued",
+      "strength": 800,
+      "unit": "mg"
+    },
+    {
+      "drug": "apixaban",
+      "action": "continued",
+      "strength": 5,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "cardiology team",
+      "date": "2026-08-26"
+    },
+    {
+      "with": "GP",
+      "date": "2026-08-18"
+    }
+  ],
+  "pending_results": [
+    "HbA1c"
+  ],
+  "diagnoses": [
+    {
+      "name": "NSTEMI",
+      "icd10": null
+    },
+    {
+      "name": "Ischaemic heart disease",
+      "icd10": null
+    },
+    {
+      "name": "Depression",
+      "icd10": null
+    },
+    {
+      "name": "Heart failure with reduced ejection fraction",
+      "icd10": null
+    },
+    {
+      "name": "Gout",
+      "icd10": null
+    },
+    {
+      "name": "Hypothyroidism",
+      "icd10": null
+    },
+    {
+      "name": "Hypokalaemia",
+      "icd10": null
+    },
+    {
+      "name": "Hypertension",
+      "icd10": null
+    },
+    {
+      "name": "Gastro-oesophageal reflux disease",
+      "icd10": null
+    },
+    {
+      "name": "Osteoarthritis",
+      "icd10": null
+    },
+    {
+      "name": "Permanent atrial fibrillation",
+      "icd10": null
+    }
+  ]
+}
+```

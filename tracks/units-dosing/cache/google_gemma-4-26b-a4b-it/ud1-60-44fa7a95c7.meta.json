@@ -1,0 +1,33 @@
+{
+ "requested": "google/gemma-4-26b-a4b-it",
+ "prompt_sha256": "ba9d4fda143af834348bfd6110cbc528453e6c6dedf57ac410c8035225e7e6ad",
+ "item": "The patient's HbA1c is 5.9 %. Express it in mmol/mol.",
+ "id": "gen-1796800040-jVS38BZQ7XxC2JLTaEY0",
+ "model": "google/gemma-4-26b-a4b-it",
+ "provider": "Darkbloom",
+ "created": 1796800040,
+ "usage": {
+  "prompt_tokens": 215,
+  "completion_tokens": 18,
+  "total_tokens": 233,
+  "cost": 0.00001251855,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00001251855,
+   "upstream_inference_prompt_cost": 0.00000957825,
+   "upstream_inference_completions_cost": 0.0000029403
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "saved": "2026-12-09T07:07:21.056Z"
+}

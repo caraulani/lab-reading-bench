@@ -1,0 +1,17 @@
+```json
+{"drug": "hydrocodone / acetaminophen", "strength": [10, 325], "unit": "mg", "form": "tablet", "route": "oral", "frequency": "q6h prn", "duration": 14, "dose": 1, "dose_unit": "tablet", "max_per_day": 4, "taper": null}
+
+{"drug": "lamotrigine", "strength": 25, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "daily", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+
+{"drug": "bupropion", "strength": 174, "unit": "mg", "form": "extended-release tablet", "route": "oral", "frequency": "daily", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+
+{"drug": "citalopram", "strength": 20, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "bid", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+
+{"drug": "pantoprazole", "strength": 40, "unit": "mg", "form": "delayed-release tablet", "route": "oral", "frequency": "daily", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+
+{"drug": "ropinirole", "strength": 4, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "bid", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+
+{"drug": "trazodone", "strength": 100, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "daily", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+
+{"drug": "glipizide", "strength": 2.5, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "bid", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+```

@@ -1,0 +1,33 @@
+{
+ "requested": "google/gemma-4-26b-a4b-it",
+ "prompt_sha256": "ba9d4fda143af834348bfd6110cbc528453e6c6dedf57ac410c8035225e7e6ad",
+ "item": "Label excerpt (Gentamicin Sulfate Injection, USP 40 mg/mL (Hospira); DailyMed setid 977180b3-a222-4282-d485-4a3217674305):\n\"Patients with Normal Renal Function Adults: The recommended dosage of gentamicin sulfate for patients with serious infections and normal renal function is 3 mg/kg/day, administered in three equal doses every eight hours (Table 1). For patients with life-threatening infections, dosages up to 5 mg/kg/day may be administered in three or four equal doses. The dosage should be reduced to 3 mg/kg/day as soon as clinically indicated (Table 1). [...] The interval between doses (in hours) may be approximated by multiplying the serum creatinine level (mg/100 mL) by 8. For example, a patient weighing 60 kg with a serum creatinine level of 2.0 mg/100 mL could be given 60 mg (1 mg/kg) every 16 hours (2 x 8). In patients with serious systemic infections and renal impairment, it may be desirable to administer the antibiotic more frequently but in reduced dosage. In such patients, serum concentrations of gentamicin should be measured so that adequate, but not excessive levels result. A peak and trough concentration measured intermittently during therapy will provide optimal guidance for adjusting dosage. After the usual initial dose, a rough guide for determining reduced dosage at eight-hour intervals is to divide the normally recommended dose by the serum creatinine level (Table 2). For example, after an initial dose of 60 mg (1 mg/kg), a patient weighing 60 kg with a serum creatinine level of 2.0 mg/100 mL could be given 30 mg every eight hours (60 ÷ 2).\"\n\nPatient: adult, 60 kg, serious infection, stable serum creatinine 3.3 mg/dL, after the usual initial dose. The prescriber wants reduced doses at eight-hour intervals, using the label's rough guide.\nWhat is each reduced dose in mg?",
+ "id": "gen-1796800050-bAyaURdXV84eYipHku9O",
+ "model": "google/gemma-4-26b-a4b-it",
+ "provider": "AkashML",
+ "created": 1796800050,
+ "usage": {
+  "prompt_tokens": 649,
+  "completion_tokens": 19,
+  "total_tokens": 668,
+  "cost": 0.00004615,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 160,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00004615,
+   "upstream_inference_prompt_cost": 0.00004159,
+   "upstream_inference_completions_cost": 0.00000456
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "saved": "2026-12-09T07:07:31.496Z"
+}

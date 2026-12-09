@@ -1,0 +1,142 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "Amoxicillin",
+      "action": "started",
+      "strength": 500,
+      "unit": "mg"
+    },
+    {
+      "drug": "Doxycyclin",
+      "action": "started",
+      "strength": 100,
+      "unit": "mg"
+    },
+    {
+      "drug": "Clonidin",
+      "action": "continued",
+      "strength": 0.3,
+      "unit": "mg"
+    },
+    {
+      "drug": "Clonazepam",
+      "action": "continued",
+      "strength": 2,
+      "unit": "mg"
+    },
+    {
+      "drug": "Losartan",
+      "action": "continued",
+      "strength": 50,
+      "unit": "mg"
+    },
+    {
+      "drug": "Tramadol",
+      "action": "continued",
+      "strength": 100,
+      "unit": "mg"
+    },
+    {
+      "drug": "Paracetamol",
+      "action": "continued",
+      "strength": 500,
+      "unit": "mg"
+    },
+    {
+      "drug": "Spironolacton",
+      "action": "continued",
+      "strength": 50,
+      "unit": "mg"
+    },
+    {
+      "drug": "Clopidogrel",
+      "action": "continued",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "Metformin",
+      "action": "continued",
+      "strength": 750,
+      "unit": "mg"
+    },
+    {
+      "drug": "Hydrochlorothiazid",
+      "action": "continued",
+      "strength": 25,
+      "unit": "mg"
+    },
+    {
+      "drug": "Pantoprazol",
+      "action": "continued",
+      "strength": 20,
+      "unit": "mg"
+    },
+    {
+      "drug": "Simvastatin",
+      "action": "continued",
+      "strength": 40,
+      "unit": "mg"
+    },
+    {
+      "drug": "Sertralin",
+      "action": "continued",
+      "strength": 75,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "Hausarzt",
+      "date": "2026-07-10"
+    }
+  ],
+  "pending_results": [
+    "Sputumkultur",
+    "Legionellen-Antigen im Urin"
+  ],
+  "diagnoses": [
+    {
+      "name": "Ambulant erworbene Pneumonie",
+      "icd10": null
+    },
+    {
+      "name": "Arterielle Hypertonie",
+      "icd10": null
+    },
+    {
+      "name": "Panikstörung",
+      "icd10": null
+    },
+    {
+      "name": "Arthrose",
+      "icd10": null
+    },
+    {
+      "name": "Chronische Herzinsuffizienz mit reduzierter Ejektionsfraktion",
+      "icd10": null
+    },
+    {
+      "name": "Koronare Herzkrankheit",
+      "icd10": null
+    },
+    {
+      "name": "Diabetes mellitus Typ 2",
+      "icd10": null
+    },
+    {
+      "name": "Gastroösophageale Refluxkrankheit",
+      "icd10": null
+    },
+    {
+      "name": "Hyperlipidämie",
+      "icd10": null
+    },
+    {
+      "name": "Depression",
+      "icd10": null
+    }
+  ]
+}
+```

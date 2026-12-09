@@ -1,0 +1,6 @@
+{"drug": "lorazepam", "strength": 0.5, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "bid", "duration": null, "dose": 0.5, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "spironolactone", "strength": 5, "unit": "mg/mL", "form": "oral suspension", "route": "oral", "frequency": "daily", "duration": null, "dose": 10, "dose_unit": "mL", "max_per_day": null, "taper": null}
+{"drug": "pantoprazole", "strength": 40, "unit": "mg", "form": "delayed-release tablet", "route": "oral", "frequency": "bid", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "prednisone", "strength": 5, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "daily", "duration": 22, "dose": 10, "dose_unit": "tablet", "max_per_day": null, "taper": {"first_mg": 50, "last_mg": 5}}
+{"drug": "furosemide", "strength": 80, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "daily", "duration": null, "dose": 2, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "cephalexin", "strength": 500, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "tid", "duration": 5, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}

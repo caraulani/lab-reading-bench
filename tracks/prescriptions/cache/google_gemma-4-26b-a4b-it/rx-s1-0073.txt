@@ -1,0 +1,5 @@
+{"drug": "atorvastatin", "strength": 80, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "qhs", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "medroxyprogesterone acetate", "strength": 2.5, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "bid", "duration": null, "dose": 2, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "fluticasone", "strength": 0.0275, "unit": "mg/actuation", "form": "nasal spray", "route": "nasal", "frequency": "bid", "duration": null, "dose": 1, "dose_unit": "spray", "max_per_day": null, "taper": null}
+{"drug": "prednisone", "strength": 1, "unit": "mg/mL", "form": "oral solution", "route": "oral", "frequency": "daily", "duration": 5, "dose": 10, "dose_unit": "mL", "max_per_day": null, "taper": null}
+{"drug": "fluoxetine", "strength": 10, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "daily", "duration": 30, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}

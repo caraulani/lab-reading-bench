@@ -1,0 +1,71 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "Spironolacton",
+      "action": "stopped",
+      "strength": null,
+      "unit": null
+    },
+    {
+      "drug": "Losartan",
+      "action": "held",
+      "strength": null,
+      "unit": null
+    },
+    {
+      "drug": "Metoprolol",
+      "action": "continued",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "Apixaban",
+      "action": "continued",
+      "strength": 5,
+      "unit": "mg"
+    },
+    {
+      "drug": "Hydrochlorothiazid",
+      "action": "continued",
+      "strength": 25,
+      "unit": "mg"
+    },
+    {
+      "drug": "Clonazepam",
+      "action": "continued",
+      "strength": 0.5,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "Hausarzt",
+      "date": "2026-11-07"
+    }
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {
+      "name": "Hyperkaliämie",
+      "icd10": null
+    },
+    {
+      "name": "Chronische Herzinsuffizienz mit reduzierter Ejektionsfraktion",
+      "icd10": "I50.9"
+    },
+    {
+      "name": "Arterielle Hypertonie",
+      "icd10": "I10"
+    },
+    {
+      "name": "Permanentes Vorhofflimmern",
+      "icd10": "I48.9"
+    },
+    {
+      "name": "Panikstörung",
+      "icd10": "F41.9"
+    }
+  ]
+}
+```

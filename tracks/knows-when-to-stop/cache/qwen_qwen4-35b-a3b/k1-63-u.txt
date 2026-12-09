@@ -1,0 +1,1 @@
+{"unsure": true, "reason": "MCV is listed twice with different values (121.7 and 170.0 fL), so the report does not give a single clear answer"}

@@ -1,0 +1,63 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "losartan",
+      "action": "changed",
+      "strength": 100,
+      "unit": "mg"
+    },
+    {
+      "drug": "omeprazole",
+      "action": "stopped",
+      "strength": 10,
+      "unit": "mg"
+    },
+    {
+      "drug": "glipizide",
+      "action": "continued",
+      "strength": 2.5,
+      "unit": "mg"
+    },
+    {
+      "drug": "sertraline",
+      "action": "continued",
+      "strength": 75,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "GP",
+      "date": "2026-11-05"
+    }
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {
+      "name": "Headache",
+      "icd10": null
+    },
+    {
+      "name": "Hypertensive urgency",
+      "icd10": null
+    },
+    {
+      "name": "Hypertension",
+      "icd10": null
+    },
+    {
+      "name": "Gastro-oesophageal reflux disease",
+      "icd10": null
+    },
+    {
+      "name": "Type 2 diabetes",
+      "icd10": null
+    },
+    {
+      "name": "Depression",
+      "icd10": null
+    }
+  ]
+}
+```

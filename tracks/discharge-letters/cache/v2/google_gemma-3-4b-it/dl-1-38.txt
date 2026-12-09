@@ -1,0 +1,211 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "cefalexina",
+      "action": "started",
+      "strength": 500,
+      "unit": "mg"
+    },
+    {
+      "drug": "clonidina",
+      "action": "continued",
+      "strength": 0.3,
+      "unit": "mg"
+    },
+    {
+      "drug": "clonazepam",
+      "action": "continued",
+      "strength": 1,
+      "unit": "mg"
+    },
+    {
+      "drug": "ramipril",
+      "action": "continued",
+      "strength": 2.5,
+      "unit": "mg"
+    },
+    {
+      "drug": "alopurinol",
+      "action": "continued",
+      "strength": 200,
+      "unit": "mg"
+    },
+    {
+      "drug": "trazodona",
+      "action": "continued",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "atorvastatina",
+      "action": "continued",
+      "strength": 20,
+      "unit": "mg"
+    },
+    {
+      "drug": "carvedilol",
+      "action": "continued",
+      "strength": 25,
+      "unit": "mg"
+    },
+    {
+      "drug": "furosemida",
+      "action": "continued",
+      "strength": 40,
+      "unit": "mg"
+    },
+    {
+      "drug": "tamsulosina",
+      "action": "continued",
+      "strength": 0.4,
+      "unit": "mg"
+    },
+    {
+      "drug": "levotiroxina",
+      "action": "continued",
+      "strength": 125,
+      "unit": "mcg"
+    },
+    {
+      "drug": "apixabán",
+      "action": "continued",
+      "strength": 5,
+      "unit": "mg"
+    },
+    {
+      "drug": "digoxina",
+      "action": "continued",
+      "strength": 0.125,
+      "unit": "mg"
+    },
+    {
+      "drug": "clonidina",
+      "action": "stopped",
+      "strength": 0.3,
+      "unit": "mg"
+    },
+    {
+      "drug": "clonazepam",
+      "action": "stopped",
+      "strength": 1,
+      "unit": "mg"
+    },
+    {
+      "drug": "ramipril",
+      "action": "stopped",
+      "strength": 2.5,
+      "unit": "mg"
+    },
+    {
+      "drug": "alopurinol",
+      "action": "stopped",
+      "strength": 200,
+      "unit": "mg"
+    },
+    {
+      "drug": "trazodona",
+      "action": "stopped",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "atorvastatina",
+      "action": "stopped",
+      "strength": 20,
+      "unit": "mg"
+    },
+    {
+      "drug": "carvedilol",
+      "action": "stopped",
+      "strength": 25,
+      "unit": "mg"
+    },
+    {
+      "drug": "furosemida",
+      "action": "stopped",
+      "strength": 40,
+      "unit": "mg"
+    },
+    {
+      "drug": "tamsulosina",
+      "action": "stopped",
+      "strength": 0.4,
+      "unit": "mg"
+    },
+    {
+      "drug": "levotiroxina",
+      "action": "stopped",
+      "strength": 125,
+      "unit": "mcg"
+    },
+    {
+      "drug": "apixabán",
+      "action": "stopped",
+      "strength": 5,
+      "unit": "mg"
+    },
+    {
+      "drug": "digoxina",
+      "action": "stopped",
+      "strength": 0.125,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "Atención Primaria",
+      "date": "2026-02-28"
+    }
+  ],
+  "pending_results": [
+    "uroculturo"
+  ],
+  "diagnoses": [
+    {
+      "name": "Infección del tracto urinario",
+      "icd10": "N39.0"
+    },
+    {
+      "name": "Hipertensión arterial",
+      "icd10": "I10"
+    },
+    {
+      "name": "Trastorno de pánico",
+      "icd10": "F41.9"
+    },
+    {
+      "name": "Hipopotasemia",
+      "icd10": "E78.0"
+    },
+    {
+      "name": "Gota",
+      "icd10": "M79.0"
+    },
+    {
+      "name": "Depresión",
+      "icd10": "F32.9"
+    },
+    {
+      "name": "Hiperlipidemia",
+      "icd10": "E78.5"
+    },
+    {
+      "name": "Insuficiencia cardíaca crónica con fracción de eyección reducida",
+      "icd10": "I50.9"
+    },
+    {
+      "name": "Hiperplasia benigna de próstata",
+      "icd10": "N30.0"
+    },
+    {
+      "name": "Hipotiroidismo",
+      "icd10": "E03.9"
+    },
+    {
+      "name": "Fibrilación auricular permanente",
+      "icd10": "I47.9"
+    }
+  ]
+}
+```

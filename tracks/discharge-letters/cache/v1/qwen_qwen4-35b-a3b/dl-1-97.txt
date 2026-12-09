@@ -1,0 +1,29 @@
+```json
+{
+  "medication_changes": [
+    {"drug": "cefalexin", "action": "started", "strength": 500, "unit": "mg"},
+    {"drug": "nitrofurantoin", "action": "started", "strength": 100, "unit": "mg"},
+    {"drug": "simvastatin", "action": "continued", "strength": 20, "unit": "mg"},
+    {"drug": "carvedilol", "action": "continued", "strength": 12.5, "unit": "mg"},
+    {"drug": "allopurinol", "action": "continued", "strength": 200, "unit": "mg"},
+    {"drug": "amlodipine", "action": "continued", "strength": 5, "unit": "mg"},
+    {"drug": "lisinopril", "action": "continued", "strength": 30, "unit": "mg"},
+    {"drug": "levothyroxine", "action": "continued", "strength": 100, "unit": "mcg"}
+  ],
+  "follow_ups": [
+    {"with": "GP", "date": "2026-03-01"}
+  ],
+  "pending_results": [
+    "MSU (midstream urine) culture result"
+  ],
+  "diagnoses": [
+    {"name": "Fever (presenting complaint)", "icd10": null},
+    {"name": "Urinary tract infection", "icd10": null},
+    {"name": "Hyperlipidaemia", "icd10": null},
+    {"name": "Heart failure with reduced ejection fraction", "icd10": null},
+    {"name": "Gout", "icd10": null},
+    {"name": "Hypertension", "icd10": null},
+    {"name": "Hypothyroidism", "icd10": null}
+  ]
+}
+```

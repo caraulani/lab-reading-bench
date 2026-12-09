@@ -1,0 +1,3 @@
+```json
+{"value": 2.25, "unit": "mmol / L"}
+```

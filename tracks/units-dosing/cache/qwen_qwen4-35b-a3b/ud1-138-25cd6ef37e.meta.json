@@ -1,0 +1,33 @@
+{
+ "requested": "qwen/qwen4-35b-a3b",
+ "prompt_sha256": "ba9d4fda143af834348bfd6110cbc528453e6c6dedf57ac410c8035225e7e6ad",
+ "item": "Label excerpt (Amiodarone Hydrochloride Injection (Slate Run); DailyMed setid 3a53668c-adda-44c2-a743-e79e467437e3):\n\"Table 1: AMIODARONE DOSE RECOMMENDATIONS: FIRST 24 HOURS Loading Infusions FirstRapid: 150 mg over the FIRST 10 minutes (15 mg/min). Add 3 mL of amiodarone (150 mg) to 100 mL D 5W (concentration = 1.5 mg/mL). Infuse 100 mL over 10 minutes. Followed bySlow: 360 mg over the NEXT 6 hours (1 mg/min). Add 18 mL of amiodarone (900 mg) to 500 mL D 5W (concentration = 1.8 mg/mL). Infuse 200 mL at a rate of 0.556 mL/min. Maintenance Infusion 540 mg over the REMAINING 18 hours (0.5 mg/min). Decrease the rate of the slow loading infusion to 0.278 mL/min. After the first 24 hours, continue the maintenance infusion rate of 0.5 mg/min (720 mg per 24 hours) utilizing a concentration of 1 mg/mL to 6 mg/mL\"\n\nDuring the first 24 hours, the maintenance infusion runs from the slow-loading bag for the whole of its 18 hours.\nHow many mL of that bag are infused during those 18 hours?",
+ "id": "gen-1796800056-tlQaYXNFwBZAnK6zt2lU",
+ "model": "qwen/qwen4-35b-a3b",
+ "provider": "Makora",
+ "created": 1796800056,
+ "usage": {
+  "prompt_tokens": 560,
+  "completion_tokens": 363,
+  "total_tokens": 923,
+  "cost": 0.00016065,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00016065,
+   "upstream_inference_prompt_cost": 0.0000336,
+   "upstream_inference_completions_cost": 0.00012705
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 346,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "saved": "2026-12-09T07:07:38.762Z"
+}

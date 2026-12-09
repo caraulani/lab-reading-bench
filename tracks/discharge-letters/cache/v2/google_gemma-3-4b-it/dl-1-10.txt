@@ -1,0 +1,47 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "cephalexin",
+      "action": "started",
+      "strength": 500,
+      "unit": "mg"
+    },
+    {
+      "drug": "trazodone",
+      "action": "continued",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "allopurinol",
+      "action": "continued",
+      "strength": 100,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "primary care physician",
+      "date": "2026-12-25"
+    }
+  ],
+  "pending_results": [
+    "blood cultures"
+  ],
+  "diagnoses": [
+    {
+      "name": "Cellulitis of the right lower leg",
+      "icd10": "A50.9"
+    },
+    {
+      "name": "Depression",
+      "icd10": "F32.9"
+    },
+    {
+      "name": "Chronic gout",
+      "icd10": "M25.90"
+    }
+  ]
+}
+```

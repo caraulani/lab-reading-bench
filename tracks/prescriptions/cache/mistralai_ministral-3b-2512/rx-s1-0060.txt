@@ -1,0 +1,13 @@
+```json
+{"drug": "hydroxyzine", "strength": 50, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "tid", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+
+{"drug": "levothyroxine", "strength": 0.2, "unit": "mg", "form": "capsule", "route": "oral", "frequency": "daily", "duration": null, "dose": 1, "dose_unit": "capsule", "max_per_day": null, "taper": null}
+
+{"drug": "omeprazole", "strength": 20, "unit": "mg", "form": "orally disintegrating tablet", "route": "oral", "frequency": "daily", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+
+{"drug": "cephalexin", "strength": 500, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "q12h", "duration": 10, "dose": 1, "dose_unit": "tablet", "max_per_day": 2, "taper": null}
+
+{"drug": "celecoxib", "strength": 50, "unit": "mg", "form": "capsule", "route": "oral", "frequency": "bid", "duration": null, "dose": 1, "dose_unit": "capsule", "max_per_day": 2, "taper": null}
+
+{"drug": "naproxen", "strength": 375, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "prn", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+```

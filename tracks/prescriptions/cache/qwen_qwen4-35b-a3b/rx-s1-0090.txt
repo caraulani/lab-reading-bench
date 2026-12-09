@@ -1,0 +1,3 @@
+{"drug": "naproxen", "strength": 375, "unit": "mg", "form": "extended-release tablet", "route": "oral", "frequency": "q4h prn", "duration": null, "dose": 2, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "escitalopram", "strength": 1, "unit": "mg/mL", "form": "oral solution", "route": "oral", "frequency": "bid", "duration": null, "dose": 10, "dose_unit": "mL", "max_per_day": null, "taper": null}
+{"drug": "ondansetron", "strength": 16, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "q4h prn", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}

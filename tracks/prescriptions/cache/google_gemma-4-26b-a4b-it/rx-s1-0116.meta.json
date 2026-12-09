@@ -1,0 +1,32 @@
+{
+ "requested": "google/gemma-4-26b-a4b-it",
+ "prompt": "v2",
+ "id": "gen-1796802564-14BJgr2egVITx74HmfWW",
+ "model": "google/gemma-4-26b-a4b-it",
+ "provider": "Darkbloom",
+ "created": 1796802564,
+ "usage": {
+  "prompt_tokens": 1013,
+  "completion_tokens": 232,
+  "total_tokens": 1245,
+  "cost": 0.00008302635,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00008302635,
+   "upstream_inference_prompt_cost": 0.00004512915,
+   "upstream_inference_completions_cost": 0.0000378972
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "saved": "2026-12-09T07:49:26.342Z"
+}

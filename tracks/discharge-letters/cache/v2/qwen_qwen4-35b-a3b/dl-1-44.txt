@@ -1,0 +1,28 @@
+{
+  "medication_changes": [
+    {"drug": "doxycycline", "action": "started", "strength": 100, "unit": "mg"},
+    {"drug": "amoxicillin", "action": "started", "strength": 500, "unit": "mg"},
+    {"drug": "cloNIDine", "action": "continued", "strength": 0.2, "unit": "mg"},
+    {"drug": "clonazePAM", "action": "continued", "strength": 1, "unit": "mg"},
+    {"drug": "traZODone", "action": "continued", "strength": 75, "unit": "mg"},
+    {"drug": "potassium chloride", "action": "continued", "strength": 20, "unit": "mEq"},
+    {"drug": "omeprazole", "action": "continued", "strength": 10, "unit": "mg"},
+    {"drug": "naproxen", "action": "continued", "strength": 375, "unit": "mg"}
+  ],
+  "follow_ups": [
+    {"with": "Primary care provider", "date": "2026-03-12"}
+  ],
+  "pending_results": [
+    "Blood cultures"
+  ],
+  "diagnoses": [
+    {"name": "Fever", "icd10": "R50.9"},
+    {"name": "Community-acquired pneumonia", "icd10": "J18.9"},
+    {"name": "Hypertension", "icd10": "I10"},
+    {"name": "Panic disorder", "icd10": "F41.0"},
+    {"name": "Depression", "icd10": "F32.A"},
+    {"name": "Hypokalemia", "icd10": "E87.6"},
+    {"name": "Gastroesophageal reflux disease", "icd10": "K21.9"},
+    {"name": "Osteoarthritis", "icd10": "M19.90"}
+  ]
+}

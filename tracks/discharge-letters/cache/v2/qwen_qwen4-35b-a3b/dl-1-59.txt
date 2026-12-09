@@ -1,0 +1,41 @@
+```json
+{
+  "medication_changes": [
+    {"drug": "losartan", "action": "held", "strength": 50, "unit": "mg"},
+    {"drug": "spironolactone", "action": "changed", "strength": 25, "unit": "mg"},
+    {"drug": "cloNIDine", "action": "continued", "strength": 0.3, "unit": "mg"},
+    {"drug": "clonazePAM", "action": "continued", "strength": 1, "unit": "mg"},
+    {"drug": "levothyroxine", "action": "continued", "strength": 100, "unit": "mcg"},
+    {"drug": "naproxen", "action": "continued", "strength": 375, "unit": "mg"},
+    {"drug": "traMADol", "action": "continued", "strength": 50, "unit": "mg"},
+    {"drug": "acetaminophen", "action": "continued", "strength": 325, "unit": "mg"},
+    {"drug": "atorvastatin", "action": "continued", "strength": 80, "unit": "mg"},
+    {"drug": "aspirin", "action": "continued", "strength": 81, "unit": "mg"},
+    {"drug": "warfarin", "action": "stopped", "strength": 5, "unit": "mg"},
+    {"drug": "omeprazole", "action": "continued", "strength": 20, "unit": "mg"},
+    {"drug": "potassium chloride", "action": "continued", "strength": 20, "unit": "mEq"},
+    {"drug": "tamsulosin", "action": "continued", "strength": 0.4, "unit": "mg"},
+    {"drug": "allopurinol", "action": "continued", "strength": 100, "unit": "mg"}
+  ],
+  "follow_ups": [
+    {"with": "primary care physician", "date": "2026-09-09"}
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {"name": "Weakness", "icd10": null},
+    {"name": "Hyperkalemia", "icd10": null},
+    {"name": "Hypertension", "icd10": null},
+    {"name": "Chronic systolic heart failure", "icd10": null},
+    {"name": "Panic disorder", "icd10": null},
+    {"name": "Hypothyroidism", "icd10": null},
+    {"name": "Osteoarthritis", "icd10": null},
+    {"name": "Hyperlipidemia", "icd10": null},
+    {"name": "Coronary artery disease", "icd10": null},
+    {"name": "Chronic atrial fibrillation", "icd10": null},
+    {"name": "Gastroesophageal reflux disease", "icd10": null},
+    {"name": "Hypokalemia", "icd10": null},
+    {"name": "Benign prostatic hyperplasia", "icd10": null},
+    {"name": "Chronic gout", "icd10": null}
+  ]
+}
+```

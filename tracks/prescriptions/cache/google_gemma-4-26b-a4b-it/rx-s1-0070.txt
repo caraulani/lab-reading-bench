@@ -1,0 +1,3 @@
+{"drug": "lisinopril", "strength": 20, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "qhs", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "glipizide", "strength": 6, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "daily", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "clavulanate / amoxicillin", "strength": [125, 500], "unit": "mg", "form": "tablet", "route": "oral", "frequency": "bid", "duration": 10, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}

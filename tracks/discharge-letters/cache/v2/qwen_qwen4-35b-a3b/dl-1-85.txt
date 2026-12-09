@@ -1,0 +1,36 @@
+{
+  "medication_changes": [
+    {"drug": "Levothyroxin", "action": "continued", "strength": 100, "unit": "mcg"},
+    {"drug": "Warfarin", "action": "continued", "strength": 3, "unit": "mg"},
+    {"drug": "Acetylsalicylsäure", "action": "continued", "strength": 75, "unit": "mg"},
+    {"drug": "Glipizid", "action": "continued", "strength": 2.5, "unit": "mg"},
+    {"drug": "Carvedilol", "action": "continued", "strength": 12.5, "unit": "mg"},
+    {"drug": "Furosemid", "action": "continued", "strength": 80, "unit": "mg"},
+    {"drug": "Clonazepam", "action": "continued", "strength": 1, "unit": "mg"},
+    {"drug": "Paracetamol", "action": "continued", "strength": 325, "unit": "mg"},
+    {"drug": "Tramadol", "action": "continued", "strength": 100, "unit": "mg"},
+    {"drug": "Naproxen", "action": "continued", "strength": 250, "unit": "mg"},
+    {"drug": "Hydrochlorothiazid", "action": "continued", "strength": 12.5, "unit": "mg"},
+    {"drug": "Atorvastatin", "action": "changed", "strength": 40, "unit": "mg"},
+    {"drug": "Clopidogrel", "action": "started", "strength": 75, "unit": "mg"}
+  ],
+  "follow_ups": [
+    {"with": "Kardiologische Ambulanz", "date": "2026-02-10"},
+    {"with": "Hausarzt", "date": "2026-03-03"}
+  ],
+  "pending_results": [
+    "HbA1c"
+  ],
+  "diagnoses": [
+    {"name": "Chest pain (presenting complaint)", "icd10": null},
+    {"name": "Non-ST-elevation myocardial infarction (NSTEMI)", "icd10": null},
+    {"name": "Hypothyroidism", "icd10": null},
+    {"name": "Permanent atrial fibrillation", "icd10": null},
+    {"name": "Coronary artery disease", "icd10": null},
+    {"name": "Type 2 diabetes mellitus", "icd10": null},
+    {"name": "Chronic heart failure with reduced ejection fraction", "icd10": null},
+    {"name": "Panic disorder", "icd10": null},
+    {"name": "Osteoarthritis", "icd10": null},
+    {"name": "Arterial hypertension", "icd10": null}
+  ]
+}

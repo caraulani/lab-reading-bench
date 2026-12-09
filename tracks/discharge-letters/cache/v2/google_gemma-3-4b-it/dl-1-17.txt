@@ -1,0 +1,69 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "HCTZ",
+      "action": "held",
+      "strength": null,
+      "unit": null
+    },
+    {
+      "drug": "colchicine",
+      "action": "started",
+      "strength": 0.6,
+      "unit": "mg"
+    },
+    {
+      "drug": "HCTZ",
+      "action": "stopped",
+      "strength": null,
+      "unit": null
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "Rheumatology",
+      "date": "05/10/2026"
+    },
+    {
+      "with": "PCP",
+      "date": "2026-05-13"
+    }
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {
+      "name": "Acute gout flare",
+      "icd10": "M17.9"
+    },
+    {
+      "name": "Hypertension",
+      "icd10": "I10"
+    },
+    {
+      "name": "Anxiety disorder",
+      "icd10": "F41.9"
+    },
+    {
+      "name": "Osteoarthritis",
+      "icd10": "M17.9"
+    },
+    {
+      "name": "Depression",
+      "icd10": "F32.9"
+    },
+    {
+      "name": "Hyperlipidemia",
+      "icd10": "E78.5"
+    },
+    {
+      "name": "Chronic systolic heart failure",
+      "icd10": "I50.9"
+    },
+    {
+      "name": "Type 2 diabetes mellitus",
+      "icd10": "E11.9"
+    }
+  ]
+}
+```

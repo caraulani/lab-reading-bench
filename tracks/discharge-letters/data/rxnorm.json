@@ -1,0 +1,1998 @@
+{
+ "source": "NLM RxNav REST API: /REST/drugs.json (SCD products), /REST/rxcui.json (ingredient), /REST/rxcui/<id>/related.json?tty=BN (brand names), /REST/approximateTerm.json (German and Spanish names; 'exact' = RxNav holds that name as a synonym of the ingredient, 'resolves' = its best match is the ingredient)",
+ "url": "https://rxnav.nlm.nih.gov/REST/",
+ "fetched": "2026-12-09",
+ "drugs": {
+  "amlodipine": [
+   {
+    "rxcui": "308136",
+    "name": "amlodipine 2.5 MG Oral Tablet",
+    "strength": 2.5,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "197361",
+    "name": "amlodipine 5 MG Oral Tablet",
+    "strength": 5,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "308135",
+    "name": "amlodipine 10 MG Oral Tablet",
+    "strength": 10,
+    "unit": "MG"
+   }
+  ],
+  "lisinopril": [
+   {
+    "rxcui": "311353",
+    "name": "lisinopril 2.5 MG Oral Tablet",
+    "strength": 2.5,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "311354",
+    "name": "lisinopril 5 MG Oral Tablet",
+    "strength": 5,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "314076",
+    "name": "lisinopril 10 MG Oral Tablet",
+    "strength": 10,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "314077",
+    "name": "lisinopril 20 MG Oral Tablet",
+    "strength": 20,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "205326",
+    "name": "lisinopril 30 MG Oral Tablet",
+    "strength": 30,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "197884",
+    "name": "lisinopril 40 MG Oral Tablet",
+    "strength": 40,
+    "unit": "MG"
+   }
+  ],
+  "ramipril": [
+   {
+    "rxcui": "845488",
+    "name": "ramipril 1.25 MG Oral Capsule",
+    "strength": 1.25,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "198188",
+    "name": "ramipril 2.5 MG Oral Capsule",
+    "strength": 2.5,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "198189",
+    "name": "ramipril 5 MG Oral Capsule",
+    "strength": 5,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "261962",
+    "name": "ramipril 10 MG Oral Capsule",
+    "strength": 10,
+    "unit": "MG"
+   }
+  ],
+  "losartan": [
+   {
+    "rxcui": "979485",
+    "name": "losartan potassium 25 MG Oral Tablet",
+    "strength": 25,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "979492",
+    "name": "losartan potassium 50 MG Oral Tablet",
+    "strength": 50,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "979480",
+    "name": "losartan potassium 100 MG Oral Tablet",
+    "strength": 100,
+    "unit": "MG"
+   }
+  ],
+  "hydrochlorothiazide": [
+   {
+    "rxcui": "199903",
+    "name": "hydrochlorothiazide 12.5 MG Oral Capsule",
+    "strength": 12.5,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "429503",
+    "name": "hydrochlorothiazide 12.5 MG Oral Tablet",
+    "strength": 12.5,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "310798",
+    "name": "hydrochlorothiazide 25 MG Oral Tablet",
+    "strength": 25,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "197770",
+    "name": "hydrochlorothiazide 50 MG Oral Tablet",
+    "strength": 50,
+    "unit": "MG"
+   }
+  ],
+  "metoprolol": [
+   {
+    "rxcui": "2723025",
+    "name": "metoprolol tartrate 12.5 MG Oral Tablet",
+    "strength": 12.5,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "866924",
+    "name": "metoprolol tartrate 25 MG Oral Tablet",
+    "strength": 25,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "1606347",
+    "name": "metoprolol tartrate 37.5 MG Oral Tablet",
+    "strength": 37.5,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "866514",
+    "name": "metoprolol tartrate 50 MG Oral Tablet",
+    "strength": 50,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "1606349",
+    "name": "metoprolol tartrate 75 MG Oral Tablet",
+    "strength": 75,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "866511",
+    "name": "metoprolol tartrate 100 MG Oral Tablet",
+    "strength": 100,
+    "unit": "MG"
+   }
+  ],
+  "carvedilol": [
+   {
+    "rxcui": "686924",
+    "name": "carvedilol 3.125 MG Oral Tablet",
+    "strength": 3.125,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "200031",
+    "name": "carvedilol 6.25 MG Oral Tablet",
+    "strength": 6.25,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "200032",
+    "name": "carvedilol 12.5 MG Oral Tablet",
+    "strength": 12.5,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "200033",
+    "name": "carvedilol 25 MG Oral Tablet",
+    "strength": 25,
+    "unit": "MG"
+   }
+  ],
+  "furosemide": [
+   {
+    "rxcui": "630032",
+    "name": "furosemide 12.5 MG Oral Tablet",
+    "strength": 12.5,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "310429",
+    "name": "furosemide 20 MG Oral Tablet",
+    "strength": 20,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "313988",
+    "name": "furosemide 40 MG Oral Tablet",
+    "strength": 40,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "248657",
+    "name": "furosemide 50 MG Oral Tablet",
+    "strength": 50,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "197732",
+    "name": "furosemide 80 MG Oral Tablet",
+    "strength": 80,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "199610",
+    "name": "furosemide 500 MG Oral Tablet",
+    "strength": 500,
+    "unit": "MG"
+   }
+  ],
+  "spironolactone": [
+   {
+    "rxcui": "313096",
+    "name": "spironolactone 25 MG Oral Tablet",
+    "strength": 25,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "198223",
+    "name": "spironolactone 50 MG Oral Tablet",
+    "strength": 50,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "198222",
+    "name": "spironolactone 100 MG Oral Tablet",
+    "strength": 100,
+    "unit": "MG"
+   }
+  ],
+  "digoxin": [
+   {
+    "rxcui": "245273",
+    "name": "digoxin 0.0625 MG Oral Tablet",
+    "strength": 0.0625,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "197604",
+    "name": "digoxin 0.125 MG Oral Tablet",
+    "strength": 0.125,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "197606",
+    "name": "digoxin 0.25 MG Oral Tablet",
+    "strength": 0.25,
+    "unit": "MG"
+   }
+  ],
+  "apixaban": [
+   {
+    "rxcui": "1364435",
+    "name": "apixaban 2.5 MG Oral Tablet",
+    "strength": 2.5,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "1364445",
+    "name": "apixaban 5 MG Oral Tablet",
+    "strength": 5,
+    "unit": "MG"
+   }
+  ],
+  "warfarin": [
+   {
+    "rxcui": "855350",
+    "name": "warfarin sodium 0.5 MG Oral Tablet",
+    "strength": 0.5,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "855288",
+    "name": "warfarin sodium 1 MG Oral Tablet",
+    "strength": 1,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "855302",
+    "name": "warfarin sodium 2 MG Oral Tablet",
+    "strength": 2,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "855312",
+    "name": "warfarin sodium 2.5 MG Oral Tablet",
+    "strength": 2.5,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "855318",
+    "name": "warfarin sodium 3 MG Oral Tablet",
+    "strength": 3,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "855324",
+    "name": "warfarin sodium 4 MG Oral Tablet",
+    "strength": 4,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "855332",
+    "name": "warfarin sodium 5 MG Oral Tablet",
+    "strength": 5,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "855338",
+    "name": "warfarin sodium 6 MG Oral Tablet",
+    "strength": 6,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "855344",
+    "name": "warfarin sodium 7.5 MG Oral Tablet",
+    "strength": 7.5,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "855296",
+    "name": "warfarin sodium 10 MG Oral Tablet",
+    "strength": 10,
+    "unit": "MG"
+   }
+  ],
+  "aspirin": [
+   {
+    "rxcui": "103954",
+    "name": "aspirin 75 MG Delayed Release Oral Tablet",
+    "strength": 75,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "104474",
+    "name": "aspirin 75 MG Oral Tablet",
+    "strength": 75,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "243670",
+    "name": "aspirin 81 MG Oral Tablet",
+    "strength": 81,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "308416",
+    "name": "aspirin 81 MG Delayed Release Oral Tablet",
+    "strength": 81,
+    "unit": "MG"
+   }
+  ],
+  "clopidogrel": [
+   {
+    "rxcui": "309362",
+    "name": "clopidogrel 75 MG Oral Tablet",
+    "strength": 75,
+    "unit": "MG"
+   }
+  ],
+  "atorvastatin": [
+   {
+    "rxcui": "617312",
+    "name": "atorvastatin 10 MG Oral Tablet",
+    "strength": 10,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "617310",
+    "name": "atorvastatin 20 MG Oral Tablet",
+    "strength": 20,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "617311",
+    "name": "atorvastatin 40 MG Oral Tablet",
+    "strength": 40,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "259255",
+    "name": "atorvastatin 80 MG Oral Tablet",
+    "strength": 80,
+    "unit": "MG"
+   }
+  ],
+  "simvastatin": [
+   {
+    "rxcui": "312962",
+    "name": "simvastatin 5 MG Oral Tablet",
+    "strength": 5,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "314231",
+    "name": "simvastatin 10 MG Oral Tablet",
+    "strength": 10,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "312961",
+    "name": "simvastatin 20 MG Oral Tablet",
+    "strength": 20,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "198211",
+    "name": "simvastatin 40 MG Oral Tablet",
+    "strength": 40,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "200345",
+    "name": "simvastatin 80 MG Oral Tablet",
+    "strength": 80,
+    "unit": "MG"
+   }
+  ],
+  "metformin": [
+   {
+    "rxcui": "861007",
+    "name": "metformin hydrochloride 500 MG Oral Tablet",
+    "strength": 500,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "861021",
+    "name": "metformin hydrochloride 625 MG Oral Tablet",
+    "strength": 625,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "2703582",
+    "name": "metformin hydrochloride 750 MG Oral Tablet",
+    "strength": 750,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "861010",
+    "name": "metformin hydrochloride 850 MG Oral Tablet",
+    "strength": 850,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "861004",
+    "name": "metformin hydrochloride 1000 MG Oral Tablet",
+    "strength": 1000,
+    "unit": "MG"
+   }
+  ],
+  "glipizide": [
+   {
+    "rxcui": "379804",
+    "name": "glipizide 2.5 MG Oral Tablet",
+    "strength": 2.5,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "310490",
+    "name": "glipizide 5 MG Oral Tablet",
+    "strength": 5,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "310488",
+    "name": "glipizide 10 MG Oral Tablet",
+    "strength": 10,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "2737151",
+    "name": "glipizide 15 MG Oral Tablet",
+    "strength": 15,
+    "unit": "MG"
+   }
+  ],
+  "glyburide": [
+   {
+    "rxcui": "197737",
+    "name": "glyburide 1.25 MG Oral Tablet",
+    "strength": 1.25,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "314000",
+    "name": "glyburide 1.5 MG Oral Tablet",
+    "strength": 1.5,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "430103",
+    "name": "glyburide 1.75 MG Oral Tablet",
+    "strength": 1.75,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "310534",
+    "name": "glyburide 2.5 MG Oral Tablet",
+    "strength": 2.5,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "310536",
+    "name": "glyburide 3 MG Oral Tablet",
+    "strength": 3,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "430102",
+    "name": "glyburide 3.5 MG Oral Tablet",
+    "strength": 3.5,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "252960",
+    "name": "glyburide 4.5 MG Oral Tablet",
+    "strength": 4.5,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "310537",
+    "name": "glyburide 5 MG Oral Tablet",
+    "strength": 5,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "310539",
+    "name": "glyburide 6 MG Oral Tablet",
+    "strength": 6,
+    "unit": "MG"
+   }
+  ],
+  "levothyroxine": [
+   {
+    "rxcui": "966280",
+    "name": "levothyroxine sodium 0.0125 MG Oral Tablet",
+    "strength": 0.0125,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "966220",
+    "name": "levothyroxine sodium 0.025 MG Oral Tablet",
+    "strength": 0.025,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "966221",
+    "name": "levothyroxine sodium 0.05 MG Oral Tablet",
+    "strength": 0.05,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "966222",
+    "name": "levothyroxine sodium 0.075 MG Oral Tablet",
+    "strength": 0.075,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "966253",
+    "name": "levothyroxine sodium 0.088 MG Oral Tablet",
+    "strength": 0.088,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "892246",
+    "name": "levothyroxine sodium 0.1 MG Oral Tablet",
+    "strength": 0.1,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "966248",
+    "name": "levothyroxine sodium 0.112 MG Oral Tablet",
+    "strength": 0.112,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "966224",
+    "name": "levothyroxine sodium 0.125 MG Oral Tablet",
+    "strength": 0.125,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "966270",
+    "name": "levothyroxine sodium 0.137 MG Oral Tablet",
+    "strength": 0.137,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "966225",
+    "name": "levothyroxine sodium 0.15 MG Oral Tablet",
+    "strength": 0.15,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "966249",
+    "name": "levothyroxine sodium 0.175 MG Oral Tablet",
+    "strength": 0.175,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "892251",
+    "name": "levothyroxine sodium 0.2 MG Oral Tablet",
+    "strength": 0.2,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "892255",
+    "name": "levothyroxine sodium 0.3 MG Oral Tablet",
+    "strength": 0.3,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "892259",
+    "name": "levothyroxine sodium 0.4 MG Oral Tablet",
+    "strength": 0.4,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "892263",
+    "name": "levothyroxine sodium 0.5 MG Oral Tablet",
+    "strength": 0.5,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "892267",
+    "name": "levothyroxine sodium 0.6 MG Oral Tablet",
+    "strength": 0.6,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "892271",
+    "name": "levothyroxine sodium 0.7 MG Oral Tablet",
+    "strength": 0.7,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "892275",
+    "name": "levothyroxine sodium 0.8 MG Oral Tablet",
+    "strength": 0.8,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "892279",
+    "name": "levothyroxine sodium 1 MG Oral Tablet",
+    "strength": 1,
+    "unit": "MG"
+   }
+  ],
+  "omeprazole": [
+   {
+    "rxcui": "199119",
+    "name": "omeprazole 10 MG Delayed Release Oral Capsule",
+    "strength": 10,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "198051",
+    "name": "omeprazole 20 MG Delayed Release Oral Capsule",
+    "strength": 20,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "200329",
+    "name": "omeprazole 40 MG Delayed Release Oral Capsule",
+    "strength": 40,
+    "unit": "MG"
+   }
+  ],
+  "pantoprazole": [
+   {
+    "rxcui": "251872",
+    "name": "pantoprazole 20 MG Delayed Release Oral Tablet",
+    "strength": 20,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "314200",
+    "name": "pantoprazole 40 MG Delayed Release Oral Tablet",
+    "strength": 40,
+    "unit": "MG"
+   }
+  ],
+  "sertraline": [
+   {
+    "rxcui": "312940",
+    "name": "sertraline 25 MG Oral Tablet",
+    "strength": 25,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "312941",
+    "name": "sertraline 50 MG Oral Tablet",
+    "strength": 50,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "2755820",
+    "name": "sertraline 75 MG Oral Tablet",
+    "strength": 75,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "312938",
+    "name": "sertraline 100 MG Oral Tablet",
+    "strength": 100,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "794947",
+    "name": "sertraline 150 MG Oral Tablet",
+    "strength": 150,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "251200",
+    "name": "sertraline 200 MG Oral Tablet",
+    "strength": 200,
+    "unit": "MG"
+   }
+  ],
+  "trazodone": [
+   {
+    "rxcui": "2751852",
+    "name": "trazodone hydrochloride 25 MG Oral Tablet",
+    "strength": 25,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "856377",
+    "name": "trazodone hydrochloride 50 MG Oral Tablet",
+    "strength": 50,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "2751854",
+    "name": "trazodone hydrochloride 75 MG Oral Tablet",
+    "strength": 75,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "856373",
+    "name": "trazodone hydrochloride 100 MG Oral Tablet",
+    "strength": 100,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "856364",
+    "name": "trazodone hydrochloride 150 MG Oral Tablet",
+    "strength": 150,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "856369",
+    "name": "trazodone hydrochloride 300 MG Oral Tablet",
+    "strength": 300,
+    "unit": "MG"
+   }
+  ],
+  "tamsulosin": [
+   {
+    "rxcui": "863669",
+    "name": "tamsulosin hydrochloride 0.4 MG Oral Capsule",
+    "strength": 0.4,
+    "unit": "MG"
+   }
+  ],
+  "allopurinol": [
+   {
+    "rxcui": "197319",
+    "name": "allopurinol 100 MG Oral Tablet",
+    "strength": 100,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "245422",
+    "name": "allopurinol 200 MG Oral Tablet",
+    "strength": 200,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "197320",
+    "name": "allopurinol 300 MG Oral Tablet",
+    "strength": 300,
+    "unit": "MG"
+   }
+  ],
+  "colchicine": [
+   {
+    "rxcui": "1550940",
+    "name": "colchicine 0.6 MG Oral Capsule",
+    "strength": 0.6,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "197541",
+    "name": "colchicine 0.6 MG Oral Tablet",
+    "strength": 0.6,
+    "unit": "MG"
+   }
+  ],
+  "ibuprofen": [
+   {
+    "rxcui": "198405",
+    "name": "ibuprofen 100 MG Oral Tablet",
+    "strength": 100,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "310965",
+    "name": "ibuprofen 200 MG Oral Tablet",
+    "strength": 200,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "197804",
+    "name": "ibuprofen 300 MG Oral Tablet",
+    "strength": 300,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "197805",
+    "name": "ibuprofen 400 MG Oral Tablet",
+    "strength": 400,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "197806",
+    "name": "ibuprofen 600 MG Oral Tablet",
+    "strength": 600,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "197807",
+    "name": "ibuprofen 800 MG Oral Tablet",
+    "strength": 800,
+    "unit": "MG"
+   }
+  ],
+  "naproxen": [
+   {
+    "rxcui": "1608797",
+    "name": "naproxen 200 MG Oral Tablet",
+    "strength": 200,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "198013",
+    "name": "naproxen 250 MG Oral Tablet",
+    "strength": 250,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "198012",
+    "name": "naproxen 375 MG Oral Tablet",
+    "strength": 375,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "198014",
+    "name": "naproxen 500 MG Oral Tablet",
+    "strength": 500,
+    "unit": "MG"
+   }
+  ],
+  "acetaminophen": [
+   {
+    "rxcui": "282464",
+    "name": "acetaminophen 160 MG Oral Tablet",
+    "strength": 160,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "348978",
+    "name": "acetaminophen 300 MG Oral Tablet",
+    "strength": 300,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "313782",
+    "name": "acetaminophen 325 MG Oral Tablet",
+    "strength": 325,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "198440",
+    "name": "acetaminophen 500 MG Oral Tablet",
+    "strength": 500,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "198444",
+    "name": "acetaminophen 650 MG Oral Tablet",
+    "strength": 650,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "430837",
+    "name": "acetaminophen 1000 MG Oral Tablet",
+    "strength": 1000,
+    "unit": "MG"
+   }
+  ],
+  "tramadol": [
+   {
+    "rxcui": "2670390",
+    "name": "tramadol hydrochloride 25 MG Oral Tablet",
+    "strength": 25,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "835603",
+    "name": "tramadol hydrochloride 50 MG Oral Tablet",
+    "strength": 50,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "2692878",
+    "name": "tramadol hydrochloride 75 MG Oral Tablet",
+    "strength": 75,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "2179635",
+    "name": "tramadol hydrochloride 100 MG Oral Tablet",
+    "strength": 100,
+    "unit": "MG"
+   }
+  ],
+  "prednisone": [
+   {
+    "rxcui": "198144",
+    "name": "prednisone 1 MG Oral Tablet",
+    "strength": 1,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "198146",
+    "name": "prednisone 2.5 MG Oral Tablet",
+    "strength": 2.5,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "312617",
+    "name": "prednisone 5 MG Oral Tablet",
+    "strength": 5,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "198145",
+    "name": "prednisone 10 MG Oral Tablet",
+    "strength": 10,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "312615",
+    "name": "prednisone 20 MG Oral Tablet",
+    "strength": 20,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "198148",
+    "name": "prednisone 50 MG Oral Tablet",
+    "strength": 50,
+    "unit": "MG"
+   }
+  ],
+  "prednisolone": [
+   {
+    "rxcui": "199343",
+    "name": "prednisolone 1 MG Oral Tablet",
+    "strength": 1,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "198142",
+    "name": "prednisolone 5 MG Oral Tablet",
+    "strength": 5,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "429199",
+    "name": "prednisolone 20 MG Oral Tablet",
+    "strength": 20,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "199967",
+    "name": "prednisolone 25 MG Oral Tablet",
+    "strength": 25,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "348428",
+    "name": "prednisolone 50 MG Oral Tablet",
+    "strength": 50,
+    "unit": "MG"
+   }
+  ],
+  "amoxicillin": [
+   {
+    "rxcui": "308182",
+    "name": "amoxicillin 250 MG Oral Capsule",
+    "strength": 250,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "308191",
+    "name": "amoxicillin 500 MG Oral Capsule",
+    "strength": 500,
+    "unit": "MG"
+   }
+  ],
+  "doxycycline": [
+   {
+    "rxcui": "1649988",
+    "name": "doxycycline hyclate 100 MG Oral Capsule",
+    "strength": 100,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "1650143",
+    "name": "doxycycline hyclate 100 MG Oral Tablet",
+    "strength": 100,
+    "unit": "MG"
+   }
+  ],
+  "cephalexin": [
+   {
+    "rxcui": "309112",
+    "name": "cephalexin 250 MG Oral Capsule",
+    "strength": 250,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "645617",
+    "name": "cephalexin 333 MG Oral Capsule",
+    "strength": 333,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "309114",
+    "name": "cephalexin 500 MG Oral Capsule",
+    "strength": 500,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "637173",
+    "name": "cephalexin 750 MG Oral Capsule",
+    "strength": 750,
+    "unit": "MG"
+   }
+  ],
+  "nitrofurantoin": [
+   {
+    "rxcui": "311994",
+    "name": "nitrofurantoin, macrocrystals 25 MG Oral Capsule",
+    "strength": 25,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "311995",
+    "name": "nitrofurantoin, macrocrystals 50 MG Oral Capsule",
+    "strength": 50,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "1648759",
+    "name": "nitrofurantoin, macrocrystals 100 MG Oral Capsule",
+    "strength": 100,
+    "unit": "MG"
+   }
+  ],
+  "ciprofloxacin": [
+   {
+    "rxcui": "199370",
+    "name": "ciprofloxacin 100 MG Oral Tablet",
+    "strength": 100,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "197511",
+    "name": "ciprofloxacin 250 MG Oral Tablet",
+    "strength": 250,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "309309",
+    "name": "ciprofloxacin 500 MG Oral Tablet",
+    "strength": 500,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "197512",
+    "name": "ciprofloxacin 750 MG Oral Tablet",
+    "strength": 750,
+    "unit": "MG"
+   }
+  ],
+  "potassium-chloride": [
+   {
+    "rxcui": "312529",
+    "name": "potassium chloride 8 MEQ Extended Release Oral Tablet",
+    "strength": 8,
+    "unit": "MEQ"
+   },
+   {
+    "rxcui": "628953",
+    "name": "potassium chloride 10 MEQ Extended Release Oral Tablet",
+    "strength": 10,
+    "unit": "MEQ"
+   },
+   {
+    "rxcui": "2693253",
+    "name": "potassium chloride 15 MEQ Extended Release Oral Tablet",
+    "strength": 15,
+    "unit": "MEQ"
+   },
+   {
+    "rxcui": "198116",
+    "name": "potassium chloride 20 MEQ Extended Release Oral Tablet",
+    "strength": 20,
+    "unit": "MEQ"
+   }
+  ],
+  "hydralazine": [
+   {
+    "rxcui": "905199",
+    "name": "hydralazine hydrochloride 10 MG Oral Tablet",
+    "strength": 10,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "905225",
+    "name": "hydralazine hydrochloride 25 MG Oral Tablet",
+    "strength": 25,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "905395",
+    "name": "hydralazine hydrochloride 50 MG Oral Tablet",
+    "strength": 50,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "905222",
+    "name": "hydralazine hydrochloride 100 MG Oral Tablet",
+    "strength": 100,
+    "unit": "MG"
+   }
+  ],
+  "hydroxyzine": [
+   {
+    "rxcui": "995218",
+    "name": "hydroxyzine hydrochloride 10 MG Oral Tablet",
+    "strength": 10,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "995258",
+    "name": "hydroxyzine hydrochloride 25 MG Oral Tablet",
+    "strength": 25,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "995281",
+    "name": "hydroxyzine hydrochloride 50 MG Oral Tablet",
+    "strength": 50,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "995235",
+    "name": "hydroxyzine hydrochloride 100 MG Oral Tablet",
+    "strength": 100,
+    "unit": "MG"
+   }
+  ],
+  "clonidine": [
+   {
+    "rxcui": "892791",
+    "name": "clonidine hydrochloride 0.025 MG Oral Tablet",
+    "strength": 0.025,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "2740803",
+    "name": "clonidine hydrochloride 0.05 MG Oral Tablet",
+    "strength": 0.05,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "884173",
+    "name": "clonidine hydrochloride 0.1 MG Oral Tablet",
+    "strength": 0.1,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "884185",
+    "name": "clonidine hydrochloride 0.2 MG Oral Tablet",
+    "strength": 0.2,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "884189",
+    "name": "clonidine hydrochloride 0.3 MG Oral Tablet",
+    "strength": 0.3,
+    "unit": "MG"
+   }
+  ],
+  "clonazepam": [
+   {
+    "rxcui": "204892",
+    "name": "clonazepam 0.25 MG Oral Tablet",
+    "strength": 0.25,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "197527",
+    "name": "clonazepam 0.5 MG Oral Tablet",
+    "strength": 0.5,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "197528",
+    "name": "clonazepam 1 MG Oral Tablet",
+    "strength": 1,
+    "unit": "MG"
+   },
+   {
+    "rxcui": "197529",
+    "name": "clonazepam 2 MG Oral Tablet",
+    "strength": 2,
+    "unit": "MG"
+   }
+  ]
+ },
+ "ingredients": {
+  "amlodipine": {
+   "rxcui": "17767",
+   "brands": [
+    "Norvasc"
+   ],
+   "brandsNotFound": [],
+   "local": {
+    "DE": {
+     "name": "Amlodipin",
+     "match": "resolves"
+    },
+    "ES": {
+     "name": "amlodipino",
+     "match": "exact"
+    }
+   }
+  },
+  "lisinopril": {
+   "rxcui": "29046",
+   "brands": [
+    "Zestril",
+    "Prinivil"
+   ],
+   "brandsNotFound": [],
+   "local": {
+    "DE": {
+     "name": "Lisinopril",
+     "match": "exact"
+    },
+    "ES": {
+     "name": "lisinopril",
+     "match": "exact"
+    }
+   }
+  },
+  "ramipril": {
+   "rxcui": "35296",
+   "brands": [
+    "Altace"
+   ],
+   "brandsNotFound": [],
+   "local": {
+    "DE": {
+     "name": "Ramipril",
+     "match": "exact"
+    },
+    "ES": {
+     "name": "ramipril",
+     "match": "exact"
+    }
+   }
+  },
+  "losartan": {
+   "rxcui": "52175",
+   "brands": [
+    "Cozaar"
+   ],
+   "brandsNotFound": [],
+   "local": {
+    "DE": {
+     "name": "Losartan",
+     "match": "exact"
+    },
+    "ES": {
+     "name": "losartán",
+     "match": "resolves"
+    }
+   }
+  },
+  "hydrochlorothiazide": {
+   "rxcui": "5487",
+   "brands": [],
+   "brandsNotFound": [
+    "Microzide"
+   ],
+   "local": {
+    "DE": {
+     "name": "Hydrochlorothiazid",
+     "match": "resolves"
+    },
+    "ES": {
+     "name": "hidroclorotiazida",
+     "match": "exact"
+    }
+   }
+  },
+  "metoprolol": {
+   "rxcui": "6918",
+   "brands": [
+    "Lopressor"
+   ],
+   "brandsNotFound": [],
+   "local": {
+    "DE": {
+     "name": "Metoprolol",
+     "match": "exact"
+    },
+    "ES": {
+     "name": "metoprolol",
+     "match": "exact"
+    }
+   }
+  },
+  "carvedilol": {
+   "rxcui": "20352",
+   "brands": [
+    "Coreg"
+   ],
+   "brandsNotFound": [],
+   "local": {
+    "DE": {
+     "name": "Carvedilol",
+     "match": "exact"
+    },
+    "ES": {
+     "name": "carvedilol",
+     "match": "exact"
+    }
+   }
+  },
+  "furosemide": {
+   "rxcui": "4603",
+   "brands": [
+    "Lasix"
+   ],
+   "brandsNotFound": [],
+   "local": {
+    "DE": {
+     "name": "Furosemid",
+     "match": "resolves"
+    },
+    "ES": {
+     "name": "furosemida",
+     "match": "exact"
+    }
+   }
+  },
+  "spironolactone": {
+   "rxcui": "9997",
+   "brands": [
+    "Aldactone"
+   ],
+   "brandsNotFound": [],
+   "local": {
+    "DE": {
+     "name": "Spironolacton",
+     "match": "resolves"
+    },
+    "ES": {
+     "name": "espironolactona",
+     "match": "exact"
+    }
+   }
+  },
+  "digoxin": {
+   "rxcui": "3407",
+   "brands": [
+    "Lanoxin"
+   ],
+   "brandsNotFound": [],
+   "local": {
+    "DE": {
+     "name": "Digoxin",
+     "match": "exact"
+    },
+    "ES": {
+     "name": "digoxina",
+     "match": "exact"
+    }
+   }
+  },
+  "apixaban": {
+   "rxcui": "1364430",
+   "brands": [
+    "Eliquis"
+   ],
+   "brandsNotFound": [],
+   "local": {
+    "DE": {
+     "name": "Apixaban",
+     "match": "exact"
+    },
+    "ES": {
+     "name": "apixabán",
+     "match": "resolves"
+    }
+   }
+  },
+  "warfarin": {
+   "rxcui": "11289",
+   "brands": [
+    "Coumadin",
+    "Jantoven"
+   ],
+   "brandsNotFound": [],
+   "local": {
+    "DE": {
+     "name": "Warfarin",
+     "match": "exact"
+    },
+    "ES": {
+     "name": "warfarina",
+     "match": "exact"
+    }
+   }
+  },
+  "aspirin": {
+   "rxcui": "1191",
+   "brands": [],
+   "brandsNotFound": [],
+   "local": {
+    "DE": {
+     "name": "Acetylsalicylsäure",
+     "match": "exact"
+    },
+    "ES": {
+     "name": "ácido acetilsalicílico",
+     "match": "exact"
+    }
+   }
+  },
+  "clopidogrel": {
+   "rxcui": "32968",
+   "brands": [
+    "Plavix"
+   ],
+   "brandsNotFound": [],
+   "local": {
+    "DE": {
+     "name": "Clopidogrel",
+     "match": "exact"
+    },
+    "ES": {
+     "name": "clopidogrel",
+     "match": "exact"
+    }
+   }
+  },
+  "atorvastatin": {
+   "rxcui": "83367",
+   "brands": [
+    "Lipitor"
+   ],
+   "brandsNotFound": [],
+   "local": {
+    "DE": {
+     "name": "Atorvastatin",
+     "match": "exact"
+    },
+    "ES": {
+     "name": "atorvastatina",
+     "match": "exact"
+    }
+   }
+  },
+  "simvastatin": {
+   "rxcui": "36567",
+   "brands": [
+    "Zocor"
+   ],
+   "brandsNotFound": [],
+   "local": {
+    "DE": {
+     "name": "Simvastatin",
+     "match": "exact"
+    },
+    "ES": {
+     "name": "simvastatina",
+     "match": "exact"
+    }
+   }
+  },
+  "metformin": {
+   "rxcui": "6809",
+   "brands": [
+    "Glucophage"
+   ],
+   "brandsNotFound": [],
+   "local": {
+    "DE": {
+     "name": "Metformin",
+     "match": "exact"
+    },
+    "ES": {
+     "name": "metformina",
+     "match": "exact"
+    }
+   }
+  },
+  "glipizide": {
+   "rxcui": "4821",
+   "brands": [
+    "Glucotrol"
+   ],
+   "brandsNotFound": [],
+   "local": {
+    "DE": {
+     "name": "Glipizid",
+     "match": "resolves"
+    },
+    "ES": {
+     "name": "glipizida",
+     "match": "exact"
+    }
+   }
+  },
+  "glyburide": {
+   "rxcui": "4815",
+   "brands": [
+    "Glynase"
+   ],
+   "brandsNotFound": [
+    "DiaBeta"
+   ],
+   "local": {
+    "DE": {
+     "name": "Glibenclamid",
+     "match": "resolves"
+    },
+    "ES": {
+     "name": "glibenclamida",
+     "match": "exact"
+    }
+   }
+  },
+  "levothyroxine": {
+   "rxcui": "10582",
+   "brands": [
+    "Synthroid",
+    "Levoxyl"
+   ],
+   "brandsNotFound": [],
+   "local": {
+    "DE": {
+     "name": "Levothyroxin",
+     "match": "resolves"
+    },
+    "ES": {
+     "name": "levotiroxina",
+     "match": "resolves"
+    }
+   }
+  },
+  "omeprazole": {
+   "rxcui": "7646",
+   "brands": [
+    "Prilosec"
+   ],
+   "brandsNotFound": [],
+   "local": {
+    "DE": {
+     "name": "Omeprazol",
+     "match": "resolves"
+    },
+    "ES": {
+     "name": "omeprazol",
+     "match": "resolves"
+    }
+   }
+  },
+  "pantoprazole": {
+   "rxcui": "40790",
+   "brands": [
+    "Protonix"
+   ],
+   "brandsNotFound": [],
+   "local": {
+    "DE": {
+     "name": "Pantoprazol",
+     "match": "resolves"
+    },
+    "ES": {
+     "name": "pantoprazol",
+     "match": "resolves"
+    }
+   }
+  },
+  "sertraline": {
+   "rxcui": "36437",
+   "brands": [
+    "Zoloft"
+   ],
+   "brandsNotFound": [],
+   "local": {
+    "DE": {
+     "name": "Sertralin",
+     "match": "resolves"
+    },
+    "ES": {
+     "name": "sertralina",
+     "match": "exact"
+    }
+   }
+  },
+  "trazodone": {
+   "rxcui": "10737",
+   "brands": [],
+   "brandsNotFound": [
+    "Desyrel"
+   ],
+   "local": {
+    "DE": {
+     "name": "Trazodon",
+     "match": "resolves"
+    },
+    "ES": {
+     "name": "trazodona",
+     "match": "exact"
+    }
+   }
+  },
+  "tamsulosin": {
+   "rxcui": "77492",
+   "brands": [
+    "Flomax"
+   ],
+   "brandsNotFound": [],
+   "local": {
+    "DE": {
+     "name": "Tamsulosin",
+     "match": "exact"
+    },
+    "ES": {
+     "name": "tamsulosina",
+     "match": "exact"
+    }
+   }
+  },
+  "allopurinol": {
+   "rxcui": "519",
+   "brands": [
+    "Zyloprim"
+   ],
+   "brandsNotFound": [],
+   "local": {
+    "DE": {
+     "name": "Allopurinol",
+     "match": "exact"
+    },
+    "ES": {
+     "name": "alopurinol",
+     "match": "exact"
+    }
+   }
+  },
+  "colchicine": {
+   "rxcui": "2683",
+   "brands": [
+    "Colcrys"
+   ],
+   "brandsNotFound": [],
+   "local": {
+    "DE": {
+     "name": "Colchicin",
+     "match": "resolves"
+    },
+    "ES": {
+     "name": "colchicina",
+     "match": "exact"
+    }
+   }
+  },
+  "ibuprofen": {
+   "rxcui": "5640",
+   "brands": [
+    "Motrin"
+   ],
+   "brandsNotFound": [],
+   "local": {
+    "DE": {
+     "name": "Ibuprofen",
+     "match": "exact"
+    },
+    "ES": {
+     "name": "ibuprofeno",
+     "match": "exact"
+    }
+   }
+  },
+  "naproxen": {
+   "rxcui": "7258",
+   "brands": [
+    "Naprosyn"
+   ],
+   "brandsNotFound": [],
+   "local": {
+    "DE": {
+     "name": "Naproxen",
+     "match": "exact"
+    },
+    "ES": {
+     "name": "naproxeno",
+     "match": "exact"
+    }
+   }
+  },
+  "acetaminophen": {
+   "rxcui": "161",
+   "brands": [
+    "Tylenol"
+   ],
+   "brandsNotFound": [],
+   "local": {
+    "DE": {
+     "name": "Paracetamol",
+     "match": "exact"
+    },
+    "ES": {
+     "name": "paracetamol",
+     "match": "exact"
+    }
+   }
+  },
+  "tramadol": {
+   "rxcui": "10689",
+   "brands": [
+    "Ultram"
+   ],
+   "brandsNotFound": [],
+   "local": {
+    "DE": {
+     "name": "Tramadol",
+     "match": "exact"
+    },
+    "ES": {
+     "name": "tramadol",
+     "match": "exact"
+    }
+   }
+  },
+  "prednisone": {
+   "rxcui": "8640",
+   "brands": [
+    "Deltasone"
+   ],
+   "brandsNotFound": [],
+   "local": {
+    "DE": {
+     "name": "Prednison",
+     "match": "resolves"
+    },
+    "ES": {
+     "name": "prednisona",
+     "match": "resolves"
+    }
+   }
+  },
+  "prednisolone": {
+   "rxcui": "8638",
+   "brands": [],
+   "brandsNotFound": [
+    "Millipred"
+   ],
+   "local": {
+    "DE": {
+     "name": "Prednisolon",
+     "match": "resolves"
+    },
+    "ES": {
+     "name": "prednisolona",
+     "match": "exact"
+    }
+   }
+  },
+  "amoxicillin": {
+   "rxcui": "723",
+   "brands": [],
+   "brandsNotFound": [
+    "Amoxil"
+   ],
+   "local": {
+    "DE": {
+     "name": "Amoxicillin",
+     "match": "exact"
+    },
+    "ES": {
+     "name": "amoxicilina",
+     "match": "exact"
+    }
+   }
+  },
+  "doxycycline": {
+   "rxcui": "3640",
+   "brands": [
+    "Vibramycin"
+   ],
+   "brandsNotFound": [],
+   "local": {
+    "DE": {
+     "name": "Doxycyclin",
+     "match": "resolves"
+    },
+    "ES": {
+     "name": "doxiciclina",
+     "match": "exact"
+    }
+   }
+  },
+  "cephalexin": {
+   "rxcui": "2231",
+   "brands": [
+    "Keflex"
+   ],
+   "brandsNotFound": [],
+   "local": {
+    "DE": {
+     "name": "Cefalexin",
+     "match": "resolves"
+    },
+    "ES": {
+     "name": "cefalexina",
+     "match": "exact"
+    }
+   }
+  },
+  "nitrofurantoin": {
+   "rxcui": "7454",
+   "brands": [
+    "Macrodantin"
+   ],
+   "brandsNotFound": [],
+   "local": {
+    "DE": {
+     "name": "Nitrofurantoin",
+     "match": "exact"
+    },
+    "ES": {
+     "name": "nitrofurantoína",
+     "match": "resolves"
+    }
+   }
+  },
+  "ciprofloxacin": {
+   "rxcui": "2551",
+   "brands": [
+    "Cipro"
+   ],
+   "brandsNotFound": [],
+   "local": {
+    "DE": {
+     "name": "Ciprofloxacin",
+     "match": "exact"
+    },
+    "ES": {
+     "name": "ciprofloxacino",
+     "match": "exact"
+    }
+   }
+  },
+  "potassium-chloride": {
+   "rxcui": "8591",
+   "brands": [
+    "Klor-Con"
+   ],
+   "brandsNotFound": [],
+   "local": {
+    "DE": {
+     "name": "Kaliumchlorid",
+     "match": "exact"
+    },
+    "ES": null
+   }
+  },
+  "hydralazine": {
+   "rxcui": "5470",
+   "brands": [],
+   "brandsNotFound": [
+    "Apresoline"
+   ],
+   "local": {
+    "DE": {
+     "name": "Hydralazin",
+     "match": "resolves"
+    },
+    "ES": {
+     "name": "hidralazina",
+     "match": "exact"
+    }
+   }
+  },
+  "hydroxyzine": {
+   "rxcui": "5553",
+   "brands": [
+    "Vistaril"
+   ],
+   "brandsNotFound": [
+    "Atarax"
+   ],
+   "local": {
+    "DE": {
+     "name": "Hydroxyzin",
+     "match": "resolves"
+    },
+    "ES": {
+     "name": "hidroxizina",
+     "match": "exact"
+    }
+   }
+  },
+  "clonidine": {
+   "rxcui": "2599",
+   "brands": [
+    "Catapres"
+   ],
+   "brandsNotFound": [],
+   "local": {
+    "DE": {
+     "name": "Clonidin",
+     "match": "resolves"
+    },
+    "ES": {
+     "name": "clonidina",
+     "match": "exact"
+    }
+   }
+  },
+  "clonazepam": {
+   "rxcui": "2598",
+   "brands": [
+    "Klonopin"
+   ],
+   "brandsNotFound": [],
+   "local": {
+    "DE": {
+     "name": "Clonazepam",
+     "match": "exact"
+    },
+    "ES": {
+     "name": "clonazepam",
+     "match": "exact"
+    }
+   }
+  }
+ }
+}

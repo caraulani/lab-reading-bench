@@ -1,0 +1,1 @@
+{"answers":{"q1":"no","q2":"yes","q3":"left","q4":8,"q5":"decreased","q6":"no","q7":"no","q8":"no","q9":"no","q10":"yes","q11":8,"q12":"stable","q13":"yes","q14":7,"q15":"stable","q16":"yes","q17":"bilateral","q18":"new","q19":"no","q20":["d"]}}

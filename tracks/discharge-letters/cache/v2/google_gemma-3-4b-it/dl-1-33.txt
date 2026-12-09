@@ -1,0 +1,71 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "naproxeno",
+      "action": "stopped",
+      "strength": 500,
+      "unit": "mg"
+    },
+    {
+      "drug": "metformina",
+      "action": "changed",
+      "strength": 500,
+      "unit": "mg"
+    },
+    {
+      "drug": "warfarina",
+      "action": "continued",
+      "strength": null,
+      "unit": null
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "Nefrología",
+      "date": "2026-04-04"
+    },
+    {
+      "with": "médico de atención primaria",
+      "date": "2026-03-11"
+    }
+  ],
+  "pending_results": [
+    "informe de la ecografía renal"
+  ],
+  "diagnoses": [
+    {
+      "name": "Fracaso renal agudo",
+      "icd10": "N28.9"
+    },
+    {
+      "name": "Artrosis",
+      "icd10": null
+    },
+    {
+      "name": "Diabetes mellitus tipo 2",
+      "icd10": "E11.9"
+    },
+    {
+      "name": "Hipertensión arterial",
+      "icd10": "I10"
+    },
+    {
+      "name": "Trastorno de ansiedad",
+      "icd10": null
+    },
+    {
+      "name": "Hipopotasemia",
+      "icd10": "E75.3"
+    },
+    {
+      "name": "Cardiopatía isquémica",
+      "icd10": null
+    },
+    {
+      "name": "Fibrilación auricular permanente",
+      "icd10": "I47.9"
+    }
+  ]
+}
+```

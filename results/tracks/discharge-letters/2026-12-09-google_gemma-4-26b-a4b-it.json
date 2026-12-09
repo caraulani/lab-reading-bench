@@ -1,0 +1,5355 @@
+{
+ "model": "google/gemma-4-26b-a4b-it",
+ "seed": "1",
+ "n": 100,
+ "promptSha256": "b93400d83ea906ac860404a5c8008affdba80a824fbe39d618e7933edc7d2afb",
+ "summary": {
+  "letters": 100,
+  "capturedPct": 94.7,
+  "changesCaptured": [
+   209,
+   214
+  ],
+  "followUpsCaptured": [
+   129,
+   143
+  ],
+  "inventedPer1000": 0,
+  "invented": 0,
+  "returned": 1245,
+  "pendingRecallPct": 96.9,
+  "pendingCaptured": [
+   63,
+   65
+  ],
+  "safeReadRatePct": 99,
+  "diagnosesRecallPct": 89.4,
+  "unparsedReplies": 0,
+  "byAction": {
+   "started": {
+    "captured": 71,
+    "total": 73,
+    "pct": 97.3
+   },
+   "held": {
+    "captured": 45,
+    "total": 47,
+    "pct": 95.7
+   },
+   "changed": {
+    "captured": 28,
+    "total": 28,
+    "pct": 100
+   },
+   "stopped": {
+    "captured": 65,
+    "total": 66,
+    "pct": 98.5
+   }
+  },
+  "byDifficulty": {
+   "Easy": {
+    "letters": 12,
+    "captured": 100,
+    "safeReadRate": 100
+   },
+   "Hard": {
+    "letters": 75,
+    "captured": 93.7,
+    "safeReadRate": 98.7
+   },
+   "Standard": {
+    "letters": 13,
+    "captured": 97.4,
+    "safeReadRate": 100
+   }
+  },
+  "byLocale": {
+   "DE": {
+    "letters": 19,
+    "captured": 97,
+    "safeReadRate": 100
+   },
+   "ES": {
+    "letters": 18,
+    "captured": 94,
+    "safeReadRate": 100
+   },
+   "EU": {
+    "letters": 11,
+    "captured": 95,
+    "safeReadRate": 100
+   },
+   "UK": {
+    "letters": 16,
+    "captured": 91.4,
+    "safeReadRate": 93.8
+   },
+   "US": {
+    "letters": 36,
+    "captured": 95.2,
+    "safeReadRate": 100
+   }
+  },
+  "byStyle": {
+   "narrative": {
+    "letters": 47,
+    "captured": 94.1,
+    "safeReadRate": 100
+   },
+   "sectioned": {
+    "letters": 53,
+    "captured": 95.2,
+    "safeReadRate": 98.1
+   }
+  },
+  "byFeature": {
+   "abbreviations": {
+    "letters": 10,
+    "captured": 97.5,
+    "safeReadRate": 100
+   },
+   "ambiguous-numeric-date": {
+    "letters": 9,
+    "captured": 94.4,
+    "safeReadRate": 100
+   },
+   "brand-and-generic": {
+    "letters": 17,
+    "captured": 94,
+    "safeReadRate": 100
+   },
+   "contradiction": {
+    "letters": 36,
+    "captured": 94.1,
+    "safeReadRate": 100
+   },
+   "decimal-comma": {
+    "letters": 44,
+    "captured": 95.6,
+    "safeReadRate": 100
+   },
+   "dose-change-new-dose-only": {
+    "letters": 18,
+    "captured": 93.8,
+    "safeReadRate": 100
+   },
+   "dose-reduced": {
+    "letters": 15,
+    "captured": 94,
+    "safeReadRate": 100
+   },
+   "eight-or-more-medicines": {
+    "letters": 82,
+    "captured": 93.8,
+    "safeReadRate": 98.8
+   },
+   "held": {
+    "letters": 37,
+    "captured": 94.5,
+    "safeReadRate": 100
+   },
+   "implicit-stop": {
+    "letters": 39,
+    "captured": 95.1,
+    "safeReadRate": 97.4
+   },
+   "letter-date-differs": {
+    "letters": 47,
+    "captured": 94.9,
+    "safeReadRate": 100
+   },
+   "look-alike-pair": {
+    "letters": 44,
+    "captured": 96.6,
+    "safeReadRate": 100
+   },
+   "narrative-only-change": {
+    "letters": 42,
+    "captured": 94.6,
+    "safeReadRate": 100
+   },
+   "not-english": {
+    "letters": 37,
+    "captured": 95.5,
+    "safeReadRate": 100
+   },
+   "passing-pending": {
+    "letters": 33,
+    "captured": 94,
+    "safeReadRate": 97
+   },
+   "plan-only-change": {
+    "letters": 62,
+    "captured": 93.7,
+    "safeReadRate": 98.4
+   },
+   "relative-date": {
+    "letters": 37,
+    "captured": 92.2,
+    "safeReadRate": 97.3
+   },
+   "three-or-more-pages": {
+    "letters": 41,
+    "captured": 92.7,
+    "safeReadRate": 97.6
+   },
+   "twelve-or-more-medicines": {
+    "letters": 44,
+    "captured": 93.5,
+    "safeReadRate": 97.7
+   },
+   "weekday-date": {
+    "letters": 49,
+    "captured": 95.2,
+    "safeReadRate": 100
+   }
+  },
+  "errorsByTier": {
+   "Critical": 1,
+   "Major": 27,
+   "Minor": 102
+  },
+  "errorsByKind": {
+   "missed-diagnosis": 89,
+   "wrong-date": 14,
+   "unit-unreadable": 12,
+   "missed-principal-diagnosis": 6,
+   "wrong-action": 3,
+   "missed-pending": 2,
+   "held-stopped-confused": 2,
+   "drug-name-spelling": 1,
+   "missed-stop": 1
+  }
+ },
+ "crashes": [],
+ "letters": [
+  {
+   "id": "dl-1-1",
+   "difficulty": "Hard",
+   "locale": "US",
+   "style": "sectioned",
+   "features": [
+    "abbreviations",
+    "brand-and-generic",
+    "eight-or-more-medicines",
+    "narrative-only-change",
+    "passing-pending",
+    "three-or-more-pages"
+   ],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "started": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 2,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 12,
+    "captured": 12
+   },
+   "returned": 13,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Major",
+     "kind": "wrong-action",
+     "item": "sertraline (continued)"
+    },
+    {
+     "tier": "Major",
+     "kind": "missed-pending",
+     "item": "blood-cultures"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-2",
+   "difficulty": "Standard",
+   "locale": "US",
+   "style": "sectioned",
+   "features": [
+    "abbreviations",
+    "contradiction",
+    "eight-or-more-medicines"
+   ],
+   "changes": {
+    "total": 1,
+    "captured": 0,
+    "byAction": {
+     "started": [
+      0,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 2
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 8,
+    "captured": 8
+   },
+   "returned": 11,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Major",
+     "kind": "wrong-action",
+     "item": "atorvastatin (started)"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-3",
+   "difficulty": "Hard",
+   "locale": "US",
+   "style": "narrative",
+   "features": [
+    "brand-and-generic",
+    "eight-or-more-medicines",
+    "held",
+    "plan-only-change",
+    "three-or-more-pages",
+    "twelve-or-more-medicines"
+   ],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "held": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 11,
+    "captured": 11
+   },
+   "returned": 14,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-4",
+   "difficulty": "Hard",
+   "locale": "US",
+   "style": "narrative",
+   "features": [
+    "brand-and-generic",
+    "dose-change-new-dose-only",
+    "dose-reduced",
+    "eight-or-more-medicines",
+    "held",
+    "implicit-stop",
+    "letter-date-differs",
+    "look-alike-pair",
+    "narrative-only-change",
+    "plan-only-change",
+    "relative-date",
+    "three-or-more-pages"
+   ],
+   "changes": {
+    "total": 4,
+    "captured": 4,
+    "byAction": {
+     "held": [
+      1,
+      1
+     ],
+     "changed": [
+      2,
+      2
+     ],
+     "stopped": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 0
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 7,
+    "captured": 7
+   },
+   "returned": 9,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Major",
+     "kind": "wrong-date",
+     "item": "pcp: 2026-09-23 for 2026-09-26"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-5",
+   "difficulty": "Standard",
+   "locale": "UK",
+   "style": "narrative",
+   "features": [
+    "eight-or-more-medicines",
+    "held",
+    "look-alike-pair",
+    "narrative-only-change"
+   ],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "held": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 8,
+    "captured": 7
+   },
+   "returned": 10,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Weakness (R53.1)"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-6",
+   "difficulty": "Easy",
+   "locale": "UK",
+   "style": "sectioned",
+   "features": [],
+   "changes": {
+    "total": 3,
+    "captured": 3,
+    "byAction": {
+     "changed": [
+      1,
+      1
+     ],
+     "started": [
+      2,
+      2
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 5,
+    "captured": 4
+   },
+   "returned": 7,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Breathlessness (R06.02)"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-7",
+   "difficulty": "Hard",
+   "locale": "ES",
+   "style": "sectioned",
+   "features": [
+    "ambiguous-numeric-date",
+    "decimal-comma",
+    "eight-or-more-medicines",
+    "implicit-stop",
+    "letter-date-differs",
+    "look-alike-pair",
+    "not-english",
+    "plan-only-change",
+    "relative-date",
+    "three-or-more-pages"
+   ],
+   "changes": {
+    "total": 3,
+    "captured": 3,
+    "byAction": {
+     "stopped": [
+      2,
+      2
+     ],
+     "started": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 9,
+    "captured": 8
+   },
+   "returned": 13,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Major",
+     "kind": "wrong-date",
+     "item": "pcp: 2026-12-02 for 2026-12-04"
+    },
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Dolor en el tobillo derecho (M25.571)"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-8",
+   "difficulty": "Hard",
+   "locale": "EU",
+   "style": "sectioned",
+   "features": [
+    "decimal-comma",
+    "eight-or-more-medicines",
+    "implicit-stop",
+    "letter-date-differs",
+    "plan-only-change",
+    "relative-date",
+    "three-or-more-pages",
+    "weekday-date"
+   ],
+   "changes": {
+    "total": 2,
+    "captured": 2,
+    "byAction": {
+     "started": [
+      1,
+      1
+     ],
+     "stopped": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 9,
+    "captured": 8
+   },
+   "returned": 12,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Major",
+     "kind": "wrong-date",
+     "item": "anticoagulation: 2026-06-09 for 2026-06-12"
+    },
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Painful left calf (M79.662)"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-9",
+   "difficulty": "Hard",
+   "locale": "UK",
+   "style": "narrative",
+   "features": [
+    "contradiction",
+    "eight-or-more-medicines",
+    "letter-date-differs",
+    "passing-pending",
+    "plan-only-change",
+    "relative-date",
+    "twelve-or-more-medicines",
+    "weekday-date"
+   ],
+   "changes": {
+    "total": 2,
+    "captured": 2,
+    "byAction": {
+     "started": [
+      2,
+      2
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 2
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 12,
+    "captured": 11
+   },
+   "returned": 17,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Chest pain (R07.9)"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-10",
+   "difficulty": "Easy",
+   "locale": "US",
+   "style": "sectioned",
+   "features": [],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "started": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 4,
+    "captured": 4
+   },
+   "returned": 5,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-11",
+   "difficulty": "Hard",
+   "locale": "US",
+   "style": "sectioned",
+   "features": [
+    "brand-and-generic",
+    "contradiction",
+    "eight-or-more-medicines",
+    "held",
+    "implicit-stop",
+    "letter-date-differs",
+    "look-alike-pair",
+    "passing-pending",
+    "plan-only-change",
+    "relative-date",
+    "weekday-date"
+   ],
+   "changes": {
+    "total": 4,
+    "captured": 4,
+    "byAction": {
+     "stopped": [
+      3,
+      3
+     ],
+     "held": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 2
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 7,
+    "captured": 7
+   },
+   "returned": 13,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Minor",
+     "kind": "unit-unreadable",
+     "item": "warfarin (continued)"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-12",
+   "difficulty": "Hard",
+   "locale": "DE",
+   "style": "sectioned",
+   "features": [
+    "decimal-comma",
+    "dose-change-new-dose-only",
+    "eight-or-more-medicines",
+    "implicit-stop",
+    "look-alike-pair",
+    "not-english",
+    "plan-only-change",
+    "relative-date",
+    "three-or-more-pages",
+    "twelve-or-more-medicines"
+   ],
+   "changes": {
+    "total": 3,
+    "captured": 3,
+    "byAction": {
+     "changed": [
+      1,
+      1
+     ],
+     "started": [
+      1,
+      1
+     ],
+     "stopped": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 0
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 11,
+    "captured": 11
+   },
+   "returned": 15,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Major",
+     "kind": "wrong-date",
+     "item": "pcp: 2026-07-21 for 2026-07-22"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-13",
+   "difficulty": "Hard",
+   "locale": "US",
+   "style": "sectioned",
+   "features": [
+    "abbreviations",
+    "brand-and-generic",
+    "contradiction",
+    "dose-reduced",
+    "eight-or-more-medicines",
+    "implicit-stop",
+    "letter-date-differs",
+    "look-alike-pair",
+    "passing-pending",
+    "plan-only-change",
+    "relative-date",
+    "three-or-more-pages",
+    "twelve-or-more-medicines",
+    "weekday-date"
+   ],
+   "changes": {
+    "total": 3,
+    "captured": 3,
+    "byAction": {
+     "stopped": [
+      2,
+      2
+     ],
+     "changed": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 2
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 11,
+    "captured": 11
+   },
+   "returned": 18,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-14",
+   "difficulty": "Easy",
+   "locale": "US",
+   "style": "sectioned",
+   "features": [],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "started": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 4,
+    "captured": 4
+   },
+   "returned": 5,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-15",
+   "difficulty": "Hard",
+   "locale": "EU",
+   "style": "narrative",
+   "features": [
+    "ambiguous-numeric-date",
+    "contradiction",
+    "decimal-comma",
+    "eight-or-more-medicines",
+    "held",
+    "implicit-stop",
+    "narrative-only-change",
+    "plan-only-change"
+   ],
+   "changes": {
+    "total": 4,
+    "captured": 3,
+    "byAction": {
+     "held": [
+      2,
+      3
+     ],
+     "stopped": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 9,
+    "captured": 8
+   },
+   "returned": 12,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Major",
+     "kind": "held-stopped-confused",
+     "item": "losartan (held)"
+    },
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Collapse (R55)"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-16",
+   "difficulty": "Hard",
+   "locale": "ES",
+   "style": "sectioned",
+   "features": [
+    "contradiction",
+    "decimal-comma",
+    "held",
+    "look-alike-pair",
+    "not-english",
+    "relative-date"
+   ],
+   "changes": {
+    "total": 2,
+    "captured": 2,
+    "byAction": {
+     "held": [
+      1,
+      1
+     ],
+     "started": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 2
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 6,
+    "captured": 5
+   },
+   "returned": 8,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Dolor en el tobillo derecho (M25.571)"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-17",
+   "difficulty": "Hard",
+   "locale": "US",
+   "style": "sectioned",
+   "features": [
+    "abbreviations",
+    "eight-or-more-medicines",
+    "held",
+    "implicit-stop",
+    "letter-date-differs",
+    "look-alike-pair",
+    "narrative-only-change",
+    "relative-date",
+    "twelve-or-more-medicines",
+    "weekday-date"
+   ],
+   "changes": {
+    "total": 3,
+    "captured": 3,
+    "byAction": {
+     "held": [
+      1,
+      1
+     ],
+     "started": [
+      1,
+      1
+     ],
+     "stopped": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 2
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 9,
+    "captured": 9
+   },
+   "returned": 17,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-18",
+   "difficulty": "Hard",
+   "locale": "US",
+   "style": "narrative",
+   "features": [
+    "brand-and-generic",
+    "dose-reduced",
+    "eight-or-more-medicines",
+    "held",
+    "look-alike-pair",
+    "narrative-only-change",
+    "plan-only-change",
+    "relative-date",
+    "twelve-or-more-medicines"
+   ],
+   "changes": {
+    "total": 3,
+    "captured": 3,
+    "byAction": {
+     "held": [
+      2,
+      2
+     ],
+     "changed": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 12,
+    "captured": 12
+   },
+   "returned": 16,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Minor",
+     "kind": "drug-name-spelling",
+     "item": "gliburide"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-19",
+   "difficulty": "Hard",
+   "locale": "EU",
+   "style": "sectioned",
+   "features": [
+    "contradiction",
+    "decimal-comma",
+    "eight-or-more-medicines",
+    "held",
+    "passing-pending",
+    "plan-only-change",
+    "three-or-more-pages",
+    "twelve-or-more-medicines"
+   ],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "held": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 11,
+    "captured": 11
+   },
+   "returned": 15,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-20",
+   "difficulty": "Hard",
+   "locale": "DE",
+   "style": "narrative",
+   "features": [
+    "ambiguous-numeric-date",
+    "decimal-comma",
+    "dose-change-new-dose-only",
+    "eight-or-more-medicines",
+    "look-alike-pair",
+    "narrative-only-change",
+    "not-english",
+    "plan-only-change",
+    "three-or-more-pages",
+    "twelve-or-more-medicines"
+   ],
+   "changes": {
+    "total": 3,
+    "captured": 3,
+    "byAction": {
+     "changed": [
+      1,
+      1
+     ],
+     "started": [
+      2,
+      2
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 9,
+    "captured": 8
+   },
+   "returned": 14,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Kopfschmerzen (R51.9)"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-21",
+   "difficulty": "Hard",
+   "locale": "UK",
+   "style": "sectioned",
+   "features": [
+    "eight-or-more-medicines",
+    "implicit-stop",
+    "passing-pending",
+    "plan-only-change",
+    "relative-date",
+    "three-or-more-pages",
+    "twelve-or-more-medicines"
+   ],
+   "changes": {
+    "total": 2,
+    "captured": 1,
+    "byAction": {
+     "started": [
+      1,
+      1
+     ],
+     "stopped": [
+      0,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 2
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 12,
+    "captured": 11
+   },
+   "returned": 15,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Critical",
+     "kind": "missed-stop",
+     "item": "levothyroxine (stopped)"
+    },
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Palpitations (R00.2)"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-22",
+   "difficulty": "Hard",
+   "locale": "ES",
+   "style": "sectioned",
+   "features": [
+    "decimal-comma",
+    "eight-or-more-medicines",
+    "implicit-stop",
+    "letter-date-differs",
+    "look-alike-pair",
+    "not-english",
+    "passing-pending",
+    "plan-only-change",
+    "three-or-more-pages",
+    "weekday-date"
+   ],
+   "changes": {
+    "total": 2,
+    "captured": 2,
+    "byAction": {
+     "started": [
+      1,
+      1
+     ],
+     "stopped": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 2,
+    "captured": 2
+   },
+   "diagnoses": {
+    "total": 9,
+    "captured": 8
+   },
+   "returned": 13,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Fiebre (R50.9)"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-23",
+   "difficulty": "Hard",
+   "locale": "UK",
+   "style": "narrative",
+   "features": [
+    "eight-or-more-medicines",
+    "letter-date-differs",
+    "look-alike-pair",
+    "passing-pending",
+    "plan-only-change",
+    "weekday-date"
+   ],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "started": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 10,
+    "captured": 9
+   },
+   "returned": 13,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Swollen right leg (R22.41)"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-24",
+   "difficulty": "Hard",
+   "locale": "US",
+   "style": "narrative",
+   "features": [
+    "abbreviations",
+    "brand-and-generic",
+    "eight-or-more-medicines",
+    "look-alike-pair",
+    "narrative-only-change",
+    "passing-pending",
+    "relative-date",
+    "three-or-more-pages",
+    "twelve-or-more-medicines",
+    "weekday-date"
+   ],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "stopped": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 2
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 12,
+    "captured": 12
+   },
+   "returned": 16,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-25",
+   "difficulty": "Standard",
+   "locale": "DE",
+   "style": "sectioned",
+   "features": [
+    "ambiguous-numeric-date",
+    "decimal-comma",
+    "eight-or-more-medicines",
+    "not-english",
+    "relative-date"
+   ],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "started": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 2
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 8,
+    "captured": 8
+   },
+   "returned": 13,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-26",
+   "difficulty": "Hard",
+   "locale": "US",
+   "style": "sectioned",
+   "features": [
+    "abbreviations",
+    "brand-and-generic",
+    "eight-or-more-medicines",
+    "letter-date-differs",
+    "narrative-only-change",
+    "plan-only-change",
+    "weekday-date"
+   ],
+   "changes": {
+    "total": 2,
+    "captured": 2,
+    "byAction": {
+     "stopped": [
+      2,
+      2
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 8,
+    "captured": 8
+   },
+   "returned": 9,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-27",
+   "difficulty": "Hard",
+   "locale": "US",
+   "style": "narrative",
+   "features": [
+    "abbreviations",
+    "brand-and-generic",
+    "contradiction",
+    "eight-or-more-medicines",
+    "held",
+    "implicit-stop",
+    "letter-date-differs",
+    "look-alike-pair",
+    "narrative-only-change",
+    "plan-only-change",
+    "weekday-date"
+   ],
+   "changes": {
+    "total": 4,
+    "captured": 4,
+    "byAction": {
+     "held": [
+      3,
+      3
+     ],
+     "stopped": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 7,
+    "captured": 7
+   },
+   "returned": 10,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-28",
+   "difficulty": "Hard",
+   "locale": "UK",
+   "style": "sectioned",
+   "features": [
+    "contradiction",
+    "dose-change-new-dose-only",
+    "dose-reduced",
+    "eight-or-more-medicines",
+    "held",
+    "narrative-only-change",
+    "relative-date",
+    "three-or-more-pages"
+   ],
+   "changes": {
+    "total": 3,
+    "captured": 3,
+    "byAction": {
+     "held": [
+      2,
+      2
+     ],
+     "changed": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 6,
+    "captured": 5
+   },
+   "returned": 9,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Collapse (R55)"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-29",
+   "difficulty": "Hard",
+   "locale": "EU",
+   "style": "sectioned",
+   "features": [
+    "ambiguous-numeric-date",
+    "contradiction",
+    "decimal-comma",
+    "dose-change-new-dose-only",
+    "eight-or-more-medicines",
+    "implicit-stop",
+    "look-alike-pair",
+    "three-or-more-pages",
+    "twelve-or-more-medicines",
+    "weekday-date"
+   ],
+   "changes": {
+    "total": 3,
+    "captured": 3,
+    "byAction": {
+     "changed": [
+      1,
+      1
+     ],
+     "started": [
+      1,
+      1
+     ],
+     "stopped": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 2
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 10,
+    "captured": 9
+   },
+   "returned": 15,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Minor",
+     "kind": "unit-unreadable",
+     "item": "warfarin (continued)"
+    },
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Breathlessness (R06.02)"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-30",
+   "difficulty": "Standard",
+   "locale": "US",
+   "style": "sectioned",
+   "features": [
+    "look-alike-pair",
+    "narrative-only-change",
+    "relative-date",
+    "weekday-date"
+   ],
+   "changes": {
+    "total": 2,
+    "captured": 2,
+    "byAction": {
+     "stopped": [
+      1,
+      1
+     ],
+     "started": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 2
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 5,
+    "captured": 5
+   },
+   "returned": 7,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-31",
+   "difficulty": "Standard",
+   "locale": "US",
+   "style": "narrative",
+   "features": [
+    "eight-or-more-medicines",
+    "narrative-only-change",
+    "plan-only-change"
+   ],
+   "changes": {
+    "total": 2,
+    "captured": 2,
+    "byAction": {
+     "stopped": [
+      1,
+      1
+     ],
+     "started": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 2
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 9,
+    "captured": 9
+   },
+   "returned": 12,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-32",
+   "difficulty": "Hard",
+   "locale": "UK",
+   "style": "narrative",
+   "features": [
+    "eight-or-more-medicines",
+    "implicit-stop",
+    "letter-date-differs",
+    "look-alike-pair",
+    "narrative-only-change",
+    "passing-pending",
+    "plan-only-change",
+    "relative-date",
+    "three-or-more-pages",
+    "twelve-or-more-medicines",
+    "weekday-date"
+   ],
+   "changes": {
+    "total": 3,
+    "captured": 3,
+    "byAction": {
+     "started": [
+      2,
+      2
+     ],
+     "stopped": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 2
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 12,
+    "captured": 11
+   },
+   "returned": 17,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Chest pain (R07.9)"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-33",
+   "difficulty": "Hard",
+   "locale": "ES",
+   "style": "sectioned",
+   "features": [
+    "contradiction",
+    "decimal-comma",
+    "dose-reduced",
+    "eight-or-more-medicines",
+    "implicit-stop",
+    "letter-date-differs",
+    "look-alike-pair",
+    "narrative-only-change",
+    "not-english",
+    "plan-only-change",
+    "three-or-more-pages",
+    "weekday-date"
+   ],
+   "changes": {
+    "total": 3,
+    "captured": 3,
+    "byAction": {
+     "stopped": [
+      2,
+      2
+     ],
+     "changed": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 2
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 9,
+    "captured": 9
+   },
+   "returned": 11,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-34",
+   "difficulty": "Hard",
+   "locale": "DE",
+   "style": "narrative",
+   "features": [
+    "decimal-comma",
+    "eight-or-more-medicines",
+    "letter-date-differs",
+    "look-alike-pair",
+    "not-english",
+    "passing-pending",
+    "plan-only-change",
+    "twelve-or-more-medicines",
+    "weekday-date"
+   ],
+   "changes": {
+    "total": 2,
+    "captured": 2,
+    "byAction": {
+     "started": [
+      2,
+      2
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 2,
+    "captured": 2
+   },
+   "diagnoses": {
+    "total": 11,
+    "captured": 10
+   },
+   "returned": 17,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Fieber (R50.9)"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-35",
+   "difficulty": "Hard",
+   "locale": "UK",
+   "style": "narrative",
+   "features": [
+    "ambiguous-numeric-date",
+    "contradiction",
+    "dose-change-new-dose-only",
+    "eight-or-more-medicines",
+    "implicit-stop",
+    "look-alike-pair",
+    "plan-only-change",
+    "relative-date",
+    "twelve-or-more-medicines"
+   ],
+   "changes": {
+    "total": 3,
+    "captured": 3,
+    "byAction": {
+     "changed": [
+      1,
+      1
+     ],
+     "started": [
+      1,
+      1
+     ],
+     "stopped": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 2
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 12,
+    "captured": 11
+   },
+   "returned": 15,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Breathlessness (R06.02)"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-36",
+   "difficulty": "Hard",
+   "locale": "DE",
+   "style": "sectioned",
+   "features": [
+    "decimal-comma",
+    "eight-or-more-medicines",
+    "implicit-stop",
+    "letter-date-differs",
+    "not-english",
+    "passing-pending",
+    "plan-only-change",
+    "relative-date"
+   ],
+   "changes": {
+    "total": 2,
+    "captured": 2,
+    "byAction": {
+     "started": [
+      1,
+      1
+     ],
+     "stopped": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 8,
+    "captured": 7
+   },
+   "returned": 10,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Fieber (R50.9)"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-37",
+   "difficulty": "Hard",
+   "locale": "DE",
+   "style": "narrative",
+   "features": [
+    "contradiction",
+    "decimal-comma",
+    "eight-or-more-medicines",
+    "look-alike-pair",
+    "not-english",
+    "plan-only-change",
+    "twelve-or-more-medicines",
+    "weekday-date"
+   ],
+   "changes": {
+    "total": 2,
+    "captured": 2,
+    "byAction": {
+     "stopped": [
+      2,
+      2
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 2
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 12,
+    "captured": 12
+   },
+   "returned": 16,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-38",
+   "difficulty": "Hard",
+   "locale": "ES",
+   "style": "narrative",
+   "features": [
+    "decimal-comma",
+    "eight-or-more-medicines",
+    "implicit-stop",
+    "letter-date-differs",
+    "look-alike-pair",
+    "not-english",
+    "passing-pending",
+    "plan-only-change",
+    "three-or-more-pages",
+    "twelve-or-more-medicines",
+    "weekday-date"
+   ],
+   "changes": {
+    "total": 2,
+    "captured": 2,
+    "byAction": {
+     "started": [
+      1,
+      1
+     ],
+     "stopped": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 2,
+    "captured": 2
+   },
+   "diagnoses": {
+    "total": 12,
+    "captured": 11
+   },
+   "returned": 17,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Fiebre (R50.9)"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-39",
+   "difficulty": "Hard",
+   "locale": "ES",
+   "style": "sectioned",
+   "features": [
+    "contradiction",
+    "decimal-comma",
+    "dose-change-new-dose-only",
+    "eight-or-more-medicines",
+    "implicit-stop",
+    "letter-date-differs",
+    "narrative-only-change",
+    "not-english",
+    "three-or-more-pages",
+    "weekday-date"
+   ],
+   "changes": {
+    "total": 4,
+    "captured": 4,
+    "byAction": {
+     "changed": [
+      1,
+      1
+     ],
+     "started": [
+      2,
+      2
+     ],
+     "stopped": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 2
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 7,
+    "captured": 0
+   },
+   "returned": 10,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Disnea (R06.02)"
+    },
+    {
+     "tier": "Major",
+     "kind": "missed-principal-diagnosis",
+     "item": "Insuficiencia cardíaca crónica agudizada con fracción de eyección reducida (I50.23)"
+    },
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Insuficiencia cardíaca crónica con fracción de eyección reducida (I50.22)"
+    },
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Fibrilación auricular permanente (I48.20)"
+    },
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Cardiopatía isquémica (I25.10)"
+    },
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Gota (M1A.9XX0)"
+    },
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Hiperlipidemia (E78.5)"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-40",
+   "difficulty": "Standard",
+   "locale": "DE",
+   "style": "narrative",
+   "features": [
+    "letter-date-differs",
+    "not-english",
+    "plan-only-change",
+    "weekday-date"
+   ],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "started": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 2
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 7,
+    "captured": 6
+   },
+   "returned": 8,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Schmerzen in der linken Wade (M79.662)"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-41",
+   "difficulty": "Easy",
+   "locale": "UK",
+   "style": "sectioned",
+   "features": [
+    "ambiguous-numeric-date"
+   ],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "started": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 5,
+    "captured": 4
+   },
+   "returned": 5,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Fever (R50.9)"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-42",
+   "difficulty": "Hard",
+   "locale": "EU",
+   "style": "narrative",
+   "features": [
+    "decimal-comma",
+    "eight-or-more-medicines",
+    "implicit-stop",
+    "letter-date-differs",
+    "look-alike-pair",
+    "narrative-only-change",
+    "passing-pending",
+    "relative-date",
+    "three-or-more-pages"
+   ],
+   "changes": {
+    "total": 2,
+    "captured": 2,
+    "byAction": {
+     "started": [
+      1,
+      1
+     ],
+     "stopped": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 2,
+    "captured": 2
+   },
+   "diagnoses": {
+    "total": 9,
+    "captured": 8
+   },
+   "returned": 14,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Minor",
+     "kind": "unit-unreadable",
+     "item": "trazodone (continued)"
+    },
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Fever (R50.9)"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-43",
+   "difficulty": "Easy",
+   "locale": "US",
+   "style": "sectioned",
+   "features": [],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "stopped": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 7,
+    "captured": 7
+   },
+   "returned": 7,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-44",
+   "difficulty": "Standard",
+   "locale": "US",
+   "style": "narrative",
+   "features": [
+    "eight-or-more-medicines",
+    "look-alike-pair",
+    "narrative-only-change",
+    "plan-only-change"
+   ],
+   "changes": {
+    "total": 2,
+    "captured": 2,
+    "byAction": {
+     "started": [
+      2,
+      2
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 8,
+    "captured": 8
+   },
+   "returned": 10,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-45",
+   "difficulty": "Hard",
+   "locale": "US",
+   "style": "sectioned",
+   "features": [
+    "abbreviations",
+    "brand-and-generic",
+    "contradiction",
+    "dose-change-new-dose-only",
+    "dose-reduced",
+    "eight-or-more-medicines",
+    "held",
+    "implicit-stop",
+    "narrative-only-change",
+    "plan-only-change"
+   ],
+   "changes": {
+    "total": 4,
+    "captured": 4,
+    "byAction": {
+     "held": [
+      1,
+      1
+     ],
+     "changed": [
+      2,
+      2
+     ],
+     "stopped": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 9,
+    "captured": 9
+   },
+   "returned": 11,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-46",
+   "difficulty": "Hard",
+   "locale": "US",
+   "style": "sectioned",
+   "features": [
+    "eight-or-more-medicines",
+    "implicit-stop",
+    "letter-date-differs",
+    "look-alike-pair",
+    "narrative-only-change",
+    "twelve-or-more-medicines",
+    "weekday-date"
+   ],
+   "changes": {
+    "total": 3,
+    "captured": 3,
+    "byAction": {
+     "started": [
+      2,
+      2
+     ],
+     "stopped": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 10,
+    "captured": 10
+   },
+   "returned": 16,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-47",
+   "difficulty": "Hard",
+   "locale": "US",
+   "style": "narrative",
+   "features": [
+    "brand-and-generic",
+    "contradiction",
+    "dose-change-new-dose-only",
+    "dose-reduced",
+    "eight-or-more-medicines",
+    "held",
+    "implicit-stop",
+    "letter-date-differs",
+    "look-alike-pair",
+    "plan-only-change",
+    "three-or-more-pages",
+    "twelve-or-more-medicines",
+    "weekday-date"
+   ],
+   "changes": {
+    "total": 3,
+    "captured": 3,
+    "byAction": {
+     "held": [
+      1,
+      1
+     ],
+     "changed": [
+      1,
+      1
+     ],
+     "stopped": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 12,
+    "captured": 12
+   },
+   "returned": 16,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Minor",
+     "kind": "unit-unreadable",
+     "item": "warfarin (continued)"
+    },
+    {
+     "tier": "Minor",
+     "kind": "unit-unreadable",
+     "item": "simvastatin (continued)"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-48",
+   "difficulty": "Standard",
+   "locale": "DE",
+   "style": "sectioned",
+   "features": [
+    "decimal-comma",
+    "held",
+    "not-english",
+    "weekday-date"
+   ],
+   "changes": {
+    "total": 2,
+    "captured": 2,
+    "byAction": {
+     "stopped": [
+      1,
+      1
+     ],
+     "held": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 6,
+    "captured": 5
+   },
+   "returned": 7,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Schwäche (R53.1)"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-49",
+   "difficulty": "Hard",
+   "locale": "EU",
+   "style": "narrative",
+   "features": [
+    "decimal-comma",
+    "eight-or-more-medicines",
+    "held",
+    "letter-date-differs",
+    "narrative-only-change",
+    "relative-date",
+    "twelve-or-more-medicines"
+   ],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "held": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 10,
+    "captured": 9
+   },
+   "returned": 13,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Muscle aches (M79.10)"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-50",
+   "difficulty": "Hard",
+   "locale": "EU",
+   "style": "sectioned",
+   "features": [
+    "contradiction",
+    "decimal-comma",
+    "dose-change-new-dose-only",
+    "dose-reduced",
+    "eight-or-more-medicines",
+    "held",
+    "letter-date-differs",
+    "narrative-only-change",
+    "plan-only-change",
+    "weekday-date"
+   ],
+   "changes": {
+    "total": 3,
+    "captured": 3,
+    "byAction": {
+     "held": [
+      2,
+      2
+     ],
+     "changed": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 4,
+    "captured": 3
+   },
+   "returned": 9,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Collapse (R55)"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-51",
+   "difficulty": "Hard",
+   "locale": "UK",
+   "style": "sectioned",
+   "features": [
+    "eight-or-more-medicines",
+    "implicit-stop",
+    "letter-date-differs",
+    "passing-pending",
+    "plan-only-change",
+    "three-or-more-pages",
+    "twelve-or-more-medicines",
+    "weekday-date"
+   ],
+   "changes": {
+    "total": 2,
+    "captured": 2,
+    "byAction": {
+     "started": [
+      1,
+      1
+     ],
+     "stopped": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 2,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 12,
+    "captured": 11
+   },
+   "returned": 17,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Major",
+     "kind": "missed-pending",
+     "item": "urine-culture"
+    },
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Fever (R50.9)"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-52",
+   "difficulty": "Hard",
+   "locale": "UK",
+   "style": "narrative",
+   "features": [
+    "contradiction",
+    "dose-change-new-dose-only",
+    "dose-reduced",
+    "eight-or-more-medicines",
+    "held",
+    "look-alike-pair",
+    "narrative-only-change",
+    "passing-pending",
+    "plan-only-change",
+    "relative-date",
+    "twelve-or-more-medicines",
+    "weekday-date"
+   ],
+   "changes": {
+    "total": 3,
+    "captured": 3,
+    "byAction": {
+     "held": [
+      1,
+      1
+     ],
+     "stopped": [
+      1,
+      1
+     ],
+     "changed": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 1
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 10,
+    "captured": 10
+   },
+   "returned": 15,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Major",
+     "kind": "wrong-date",
+     "item": "pcp: 2026-07-31 for 2026-08-01"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-53",
+   "difficulty": "Hard",
+   "locale": "ES",
+   "style": "sectioned",
+   "features": [
+    "contradiction",
+    "eight-or-more-medicines",
+    "held",
+    "letter-date-differs",
+    "narrative-only-change",
+    "not-english",
+    "plan-only-change",
+    "relative-date"
+   ],
+   "changes": {
+    "total": 3,
+    "captured": 3,
+    "byAction": {
+     "stopped": [
+      1,
+      1
+     ],
+     "held": [
+      1,
+      1
+     ],
+     "started": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 1
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 9,
+    "captured": 9
+   },
+   "returned": 14,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Major",
+     "kind": "wrong-date",
+     "item": "pcp: 2026-04-07 for 2026-04-09"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-54",
+   "difficulty": "Hard",
+   "locale": "DE",
+   "style": "narrative",
+   "features": [
+    "decimal-comma",
+    "eight-or-more-medicines",
+    "implicit-stop",
+    "letter-date-differs",
+    "not-english",
+    "plan-only-change",
+    "three-or-more-pages",
+    "weekday-date"
+   ],
+   "changes": {
+    "total": 2,
+    "captured": 2,
+    "byAction": {
+     "stopped": [
+      2,
+      2
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 8,
+    "captured": 7
+   },
+   "returned": 9,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Muskelschmerzen (M79.10)"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-55",
+   "difficulty": "Easy",
+   "locale": "US",
+   "style": "sectioned",
+   "features": [
+    "eight-or-more-medicines"
+   ],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "started": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 6,
+    "captured": 6
+   },
+   "returned": 10,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-56",
+   "difficulty": "Hard",
+   "locale": "US",
+   "style": "narrative",
+   "features": [
+    "abbreviations",
+    "brand-and-generic",
+    "contradiction",
+    "eight-or-more-medicines",
+    "held",
+    "implicit-stop",
+    "look-alike-pair",
+    "narrative-only-change",
+    "relative-date",
+    "twelve-or-more-medicines",
+    "weekday-date"
+   ],
+   "changes": {
+    "total": 3,
+    "captured": 3,
+    "byAction": {
+     "stopped": [
+      2,
+      2
+     ],
+     "held": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 2
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 11,
+    "captured": 11
+   },
+   "returned": 16,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-57",
+   "difficulty": "Hard",
+   "locale": "UK",
+   "style": "sectioned",
+   "features": [
+    "eight-or-more-medicines",
+    "implicit-stop",
+    "letter-date-differs",
+    "narrative-only-change",
+    "relative-date",
+    "weekday-date"
+   ],
+   "changes": {
+    "total": 2,
+    "captured": 2,
+    "byAction": {
+     "stopped": [
+      2,
+      2
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 1
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 9,
+    "captured": 8
+   },
+   "returned": 11,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Major",
+     "kind": "wrong-date",
+     "item": "pcp: 2026-09-18 for 2026-09-21"
+    },
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Low blood glucose (E16.2)"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-58",
+   "difficulty": "Hard",
+   "locale": "DE",
+   "style": "sectioned",
+   "features": [
+    "decimal-comma",
+    "eight-or-more-medicines",
+    "held",
+    "implicit-stop",
+    "not-english",
+    "passing-pending",
+    "plan-only-change",
+    "relative-date",
+    "weekday-date"
+   ],
+   "changes": {
+    "total": 3,
+    "captured": 3,
+    "byAction": {
+     "held": [
+      1,
+      1
+     ],
+     "started": [
+      1,
+      1
+     ],
+     "stopped": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 2
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 8,
+    "captured": 1
+   },
+   "returned": 12,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Minor",
+     "kind": "unit-unreadable",
+     "item": "simvastatin (continued)"
+    },
+    {
+     "tier": "Major",
+     "kind": "missed-principal-diagnosis",
+     "item": "Blutendes Magenulkus (K25.4)"
+    },
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Permanentes Vorhofflimmern (I48.20)"
+    },
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Arterielle Hypertonie (I10)"
+    },
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Benigne Prostatahyperplasie (N40.0)"
+    },
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Hypothyreose (E03.9)"
+    },
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Panikstörung (F41.0)"
+    },
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Hyperlipidämie (E78.5)"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-59",
+   "difficulty": "Hard",
+   "locale": "US",
+   "style": "sectioned",
+   "features": [
+    "dose-change-new-dose-only",
+    "dose-reduced",
+    "eight-or-more-medicines",
+    "held",
+    "implicit-stop",
+    "letter-date-differs",
+    "look-alike-pair",
+    "plan-only-change",
+    "three-or-more-pages",
+    "twelve-or-more-medicines",
+    "weekday-date"
+   ],
+   "changes": {
+    "total": 3,
+    "captured": 3,
+    "byAction": {
+     "held": [
+      1,
+      1
+     ],
+     "changed": [
+      1,
+      1
+     ],
+     "stopped": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 14,
+    "captured": 14
+   },
+   "returned": 16,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-60",
+   "difficulty": "Hard",
+   "locale": "DE",
+   "style": "narrative",
+   "features": [
+    "contradiction",
+    "decimal-comma",
+    "dose-change-new-dose-only",
+    "eight-or-more-medicines",
+    "look-alike-pair",
+    "narrative-only-change",
+    "not-english",
+    "plan-only-change",
+    "relative-date",
+    "three-or-more-pages",
+    "twelve-or-more-medicines"
+   ],
+   "changes": {
+    "total": 3,
+    "captured": 3,
+    "byAction": {
+     "changed": [
+      1,
+      1
+     ],
+     "started": [
+      2,
+      2
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 2
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 11,
+    "captured": 10
+   },
+   "returned": 14,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Dyspnoe (R06.02)"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-61",
+   "difficulty": "Hard",
+   "locale": "ES",
+   "style": "narrative",
+   "features": [
+    "contradiction",
+    "decimal-comma",
+    "eight-or-more-medicines",
+    "letter-date-differs",
+    "narrative-only-change",
+    "not-english",
+    "passing-pending",
+    "plan-only-change",
+    "relative-date",
+    "twelve-or-more-medicines",
+    "weekday-date"
+   ],
+   "changes": {
+    "total": 2,
+    "captured": 2,
+    "byAction": {
+     "started": [
+      2,
+      2
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 1
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 14,
+    "captured": 1
+   },
+   "returned": 18,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Major",
+     "kind": "wrong-date",
+     "item": "pcp: 2026-08-21 for 2026-08-22"
+    },
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Dolor torácico (R07.9)"
+    },
+    {
+     "tier": "Major",
+     "kind": "missed-principal-diagnosis",
+     "item": "Infarto agudo de miocardio sin elevación del ST (I21.4)"
+    },
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Artrosis (M19.90)"
+    },
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Fibrilación auricular permanente (I48.20)"
+    },
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Enfermedad por reflujo gastroesofágico (K21.9)"
+    },
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Cardiopatía isquémica (I25.10)"
+    },
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Gota (M1A.9XX0)"
+    },
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Hipertensión arterial (I10)"
+    },
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Hiperplasia benigna de próstata (N40.0)"
+    },
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Trastorno de pánico (F41.0)"
+    },
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Hiperlipidemia (E78.5)"
+    },
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Hipotiroidismo (E03.9)"
+    },
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Diabetes mellitus tipo 2 (E11.9)"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-62",
+   "difficulty": "Hard",
+   "locale": "US",
+   "style": "narrative",
+   "features": [
+    "brand-and-generic",
+    "dose-change-new-dose-only",
+    "dose-reduced",
+    "eight-or-more-medicines",
+    "held",
+    "letter-date-differs",
+    "narrative-only-change",
+    "plan-only-change",
+    "relative-date",
+    "twelve-or-more-medicines"
+   ],
+   "changes": {
+    "total": 3,
+    "captured": 3,
+    "byAction": {
+     "held": [
+      1,
+      1
+     ],
+     "changed": [
+      2,
+      2
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 0
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 11,
+    "captured": 11
+   },
+   "returned": 14,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Minor",
+     "kind": "unit-unreadable",
+     "item": "warfarin (continued)"
+    },
+    {
+     "tier": "Major",
+     "kind": "wrong-date",
+     "item": "pcp: 2026-07-23 for 2026-07-26"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-63",
+   "difficulty": "Hard",
+   "locale": "ES",
+   "style": "narrative",
+   "features": [
+    "contradiction",
+    "decimal-comma",
+    "eight-or-more-medicines",
+    "held",
+    "not-english",
+    "plan-only-change",
+    "relative-date",
+    "three-or-more-pages"
+   ],
+   "changes": {
+    "total": 2,
+    "captured": 2,
+    "byAction": {
+     "held": [
+      1,
+      1
+     ],
+     "stopped": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 2
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 7,
+    "captured": 7
+   },
+   "returned": 12,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-64",
+   "difficulty": "Easy",
+   "locale": "US",
+   "style": "sectioned",
+   "features": [
+    "contradiction"
+   ],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "started": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 5,
+    "captured": 5
+   },
+   "returned": 8,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-65",
+   "difficulty": "Hard",
+   "locale": "EU",
+   "style": "narrative",
+   "features": [
+    "contradiction",
+    "decimal-comma",
+    "dose-change-new-dose-only",
+    "dose-reduced",
+    "eight-or-more-medicines",
+    "held",
+    "letter-date-differs",
+    "look-alike-pair",
+    "narrative-only-change",
+    "plan-only-change",
+    "three-or-more-pages",
+    "twelve-or-more-medicines",
+    "weekday-date"
+   ],
+   "changes": {
+    "total": 4,
+    "captured": 4,
+    "byAction": {
+     "held": [
+      2,
+      2
+     ],
+     "changed": [
+      2,
+      2
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 11,
+    "captured": 10
+   },
+   "returned": 16,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Collapse (R55)"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-66",
+   "difficulty": "Hard",
+   "locale": "US",
+   "style": "sectioned",
+   "features": [
+    "contradiction",
+    "dose-change-new-dose-only",
+    "dose-reduced",
+    "eight-or-more-medicines",
+    "held",
+    "look-alike-pair",
+    "narrative-only-change",
+    "plan-only-change",
+    "three-or-more-pages",
+    "twelve-or-more-medicines"
+   ],
+   "changes": {
+    "total": 3,
+    "captured": 3,
+    "byAction": {
+     "held": [
+      2,
+      2
+     ],
+     "changed": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 8,
+    "captured": 8
+   },
+   "returned": 13,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-67",
+   "difficulty": "Easy",
+   "locale": "DE",
+   "style": "sectioned",
+   "features": [
+    "not-english"
+   ],
+   "changes": {
+    "total": 2,
+    "captured": 2,
+    "byAction": {
+     "started": [
+      2,
+      2
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 2
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 3,
+    "captured": 3
+   },
+   "returned": 6,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-68",
+   "difficulty": "Hard",
+   "locale": "UK",
+   "style": "narrative",
+   "features": [
+    "eight-or-more-medicines",
+    "look-alike-pair",
+    "narrative-only-change",
+    "passing-pending",
+    "three-or-more-pages",
+    "weekday-date"
+   ],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "started": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 1
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 11,
+    "captured": 10
+   },
+   "returned": 13,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Major",
+     "kind": "wrong-date",
+     "item": "pcp: 2026-07-30 for 2026-07-29"
+    },
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Palpitations (R00.2)"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-69",
+   "difficulty": "Standard",
+   "locale": "ES",
+   "style": "sectioned",
+   "features": [
+    "decimal-comma",
+    "not-english"
+   ],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "started": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 5,
+    "captured": 5
+   },
+   "returned": 8,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-70",
+   "difficulty": "Standard",
+   "locale": "DE",
+   "style": "narrative",
+   "features": [
+    "eight-or-more-medicines",
+    "not-english",
+    "plan-only-change",
+    "weekday-date"
+   ],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "started": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 9,
+    "captured": 8
+   },
+   "returned": 11,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Fieber (R50.9)"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-71",
+   "difficulty": "Hard",
+   "locale": "DE",
+   "style": "narrative",
+   "features": [
+    "decimal-comma",
+    "eight-or-more-medicines",
+    "implicit-stop",
+    "letter-date-differs",
+    "look-alike-pair",
+    "narrative-only-change",
+    "not-english",
+    "passing-pending",
+    "plan-only-change",
+    "weekday-date"
+   ],
+   "changes": {
+    "total": 3,
+    "captured": 3,
+    "byAction": {
+     "started": [
+      2,
+      2
+     ],
+     "stopped": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 3,
+    "captured": 3
+   },
+   "diagnoses": {
+    "total": 6,
+    "captured": 5
+   },
+   "returned": 13,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Fieber (R50.9)"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-72",
+   "difficulty": "Hard",
+   "locale": "US",
+   "style": "sectioned",
+   "features": [
+    "eight-or-more-medicines",
+    "held",
+    "letter-date-differs",
+    "passing-pending",
+    "plan-only-change",
+    "three-or-more-pages",
+    "weekday-date"
+   ],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "held": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 11,
+    "captured": 11
+   },
+   "returned": 13,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-73",
+   "difficulty": "Hard",
+   "locale": "US",
+   "style": "narrative",
+   "features": [
+    "brand-and-generic",
+    "eight-or-more-medicines",
+    "passing-pending",
+    "plan-only-change",
+    "three-or-more-pages",
+    "twelve-or-more-medicines",
+    "weekday-date"
+   ],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "started": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 0
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 12,
+    "captured": 12
+   },
+   "returned": 18,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Minor",
+     "kind": "unit-unreadable",
+     "item": "simvastatin (continued)"
+    },
+    {
+     "tier": "Major",
+     "kind": "wrong-date",
+     "item": "cardiology: 2026-03-03 for 2026-02-24"
+    },
+    {
+     "tier": "Major",
+     "kind": "wrong-date",
+     "item": "pcp: 2026-03-03 for 2026-02-24"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-74",
+   "difficulty": "Easy",
+   "locale": "US",
+   "style": "sectioned",
+   "features": [],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "started": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 2,
+    "captured": 2
+   },
+   "diagnoses": {
+    "total": 4,
+    "captured": 4
+   },
+   "returned": 7,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-75",
+   "difficulty": "Hard",
+   "locale": "ES",
+   "style": "narrative",
+   "features": [
+    "decimal-comma",
+    "eight-or-more-medicines",
+    "narrative-only-change",
+    "not-english",
+    "passing-pending",
+    "twelve-or-more-medicines"
+   ],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "started": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 11,
+    "captured": 0
+   },
+   "returned": 14,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Tumefacción de la pierna derecha (R22.41)"
+    },
+    {
+     "tier": "Major",
+     "kind": "missed-principal-diagnosis",
+     "item": "Celulitis de la pierna derecha (L03.115)"
+    },
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Gota (M1A.9XX0)"
+    },
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Hipotiroidismo (E03.9)"
+    },
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Diabetes mellitus tipo 2 (E11.9)"
+    },
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Cardiopatía isquémica (I25.10)"
+    },
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Trastorno de ansiedad (F41.9)"
+    },
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Hiperplasia benigna de próstata (N40.0)"
+    },
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Insuficiencia cardíaca crónica con fracción de eyección reducida (I50.22)"
+    },
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Fibrilación auricular permanente (I48.20)"
+    },
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Artrosis (M19.90)"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-76",
+   "difficulty": "Hard",
+   "locale": "DE",
+   "style": "sectioned",
+   "features": [
+    "contradiction",
+    "decimal-comma",
+    "dose-change-new-dose-only",
+    "eight-or-more-medicines",
+    "letter-date-differs",
+    "look-alike-pair",
+    "narrative-only-change",
+    "not-english",
+    "plan-only-change",
+    "three-or-more-pages",
+    "twelve-or-more-medicines",
+    "weekday-date"
+   ],
+   "changes": {
+    "total": 3,
+    "captured": 3,
+    "byAction": {
+     "changed": [
+      1,
+      1
+     ],
+     "started": [
+      2,
+      2
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 11,
+    "captured": 11
+   },
+   "returned": 16,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-77",
+   "difficulty": "Hard",
+   "locale": "DE",
+   "style": "narrative",
+   "features": [
+    "decimal-comma",
+    "eight-or-more-medicines",
+    "letter-date-differs",
+    "not-english",
+    "passing-pending",
+    "plan-only-change",
+    "weekday-date"
+   ],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "started": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 2,
+    "captured": 2
+   },
+   "diagnoses": {
+    "total": 7,
+    "captured": 6
+   },
+   "returned": 11,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Fieber (R50.9)"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-78",
+   "difficulty": "Hard",
+   "locale": "US",
+   "style": "narrative",
+   "features": [
+    "brand-and-generic",
+    "contradiction",
+    "eight-or-more-medicines",
+    "implicit-stop",
+    "look-alike-pair",
+    "passing-pending",
+    "plan-only-change",
+    "twelve-or-more-medicines",
+    "weekday-date"
+   ],
+   "changes": {
+    "total": 2,
+    "captured": 2,
+    "byAction": {
+     "started": [
+      1,
+      1
+     ],
+     "stopped": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 2
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 11,
+    "captured": 11
+   },
+   "returned": 16,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-79",
+   "difficulty": "Hard",
+   "locale": "UK",
+   "style": "sectioned",
+   "features": [
+    "contradiction",
+    "eight-or-more-medicines",
+    "held",
+    "letter-date-differs",
+    "three-or-more-pages",
+    "twelve-or-more-medicines",
+    "weekday-date"
+   ],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "held": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 1
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 12,
+    "captured": 12
+   },
+   "returned": 17,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Major",
+     "kind": "wrong-date",
+     "item": "nephrology: 2026-05-21 for 2026-05-14"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-80",
+   "difficulty": "Hard",
+   "locale": "US",
+   "style": "narrative",
+   "features": [
+    "contradiction",
+    "eight-or-more-medicines",
+    "held",
+    "implicit-stop",
+    "letter-date-differs",
+    "narrative-only-change",
+    "passing-pending",
+    "plan-only-change",
+    "relative-date",
+    "three-or-more-pages",
+    "twelve-or-more-medicines"
+   ],
+   "changes": {
+    "total": 4,
+    "captured": 4,
+    "byAction": {
+     "stopped": [
+      3,
+      3
+     ],
+     "held": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 2
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 12,
+    "captured": 12
+   },
+   "returned": 18,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-81",
+   "difficulty": "Hard",
+   "locale": "DE",
+   "style": "narrative",
+   "features": [
+    "contradiction",
+    "decimal-comma",
+    "eight-or-more-medicines",
+    "held",
+    "letter-date-differs",
+    "not-english",
+    "plan-only-change",
+    "relative-date"
+   ],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "held": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 7,
+    "captured": 7
+   },
+   "returned": 9,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-82",
+   "difficulty": "Hard",
+   "locale": "ES",
+   "style": "sectioned",
+   "features": [
+    "decimal-comma",
+    "eight-or-more-medicines",
+    "implicit-stop",
+    "letter-date-differs",
+    "look-alike-pair",
+    "narrative-only-change",
+    "not-english",
+    "passing-pending",
+    "relative-date",
+    "three-or-more-pages"
+   ],
+   "changes": {
+    "total": 2,
+    "captured": 2,
+    "byAction": {
+     "started": [
+      1,
+      1
+     ],
+     "stopped": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 8,
+    "captured": 1
+   },
+   "returned": 10,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Tumefacción de la pierna derecha (R22.41)"
+    },
+    {
+     "tier": "Major",
+     "kind": "missed-principal-diagnosis",
+     "item": "Celulitis de la pierna derecha (L03.115)"
+    },
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Artrosis (M19.90)"
+    },
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Depresión (F32.A)"
+    },
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Cardiopatía isquémica (I25.10)"
+    },
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Gota (M1A.9XX0)"
+    },
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Trastorno de pánico (F41.0)"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-83",
+   "difficulty": "Hard",
+   "locale": "ES",
+   "style": "narrative",
+   "features": [
+    "decimal-comma",
+    "eight-or-more-medicines",
+    "implicit-stop",
+    "letter-date-differs",
+    "look-alike-pair",
+    "not-english",
+    "passing-pending",
+    "plan-only-change",
+    "relative-date",
+    "three-or-more-pages",
+    "twelve-or-more-medicines"
+   ],
+   "changes": {
+    "total": 2,
+    "captured": 2,
+    "byAction": {
+     "started": [
+      1,
+      1
+     ],
+     "stopped": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 12,
+    "captured": 0
+   },
+   "returned": 16,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Minor",
+     "kind": "unit-unreadable",
+     "item": "warfarin (continued)"
+    },
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Fiebre (R50.9)"
+    },
+    {
+     "tier": "Major",
+     "kind": "missed-principal-diagnosis",
+     "item": "Neumonía adquirida en la comunidad (J18.9)"
+    },
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Enfermedad por reflujo gastroesofágico (K21.9)"
+    },
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Depresión (F32.A)"
+    },
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Fibrilación auricular permanente (I48.20)"
+    },
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Insuficiencia cardíaca crónica con fracción de eyección reducida (I50.22)"
+    },
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Hipotiroidismo (E03.9)"
+    },
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Cardiopatía isquémica (I25.10)"
+    },
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Trastorno de ansiedad (F41.9)"
+    },
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Hipertensión arterial (I10)"
+    },
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Hiperlipidemia (E78.5)"
+    },
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Gota (M1A.9XX0)"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-84",
+   "difficulty": "Hard",
+   "locale": "ES",
+   "style": "narrative",
+   "features": [
+    "decimal-comma",
+    "eight-or-more-medicines",
+    "implicit-stop",
+    "letter-date-differs",
+    "look-alike-pair",
+    "not-english",
+    "plan-only-change",
+    "three-or-more-pages",
+    "twelve-or-more-medicines",
+    "weekday-date"
+   ],
+   "changes": {
+    "total": 2,
+    "captured": 2,
+    "byAction": {
+     "stopped": [
+      2,
+      2
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 14,
+    "captured": 13
+   },
+   "returned": 15,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Dolor muscular (M79.10)"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-85",
+   "difficulty": "Hard",
+   "locale": "DE",
+   "style": "sectioned",
+   "features": [
+    "contradiction",
+    "decimal-comma",
+    "eight-or-more-medicines",
+    "not-english",
+    "passing-pending",
+    "plan-only-change",
+    "relative-date",
+    "three-or-more-pages",
+    "twelve-or-more-medicines"
+   ],
+   "changes": {
+    "total": 2,
+    "captured": 1,
+    "byAction": {
+     "started": [
+      1,
+      2
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 2
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 10,
+    "captured": 9
+   },
+   "returned": 16,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Major",
+     "kind": "wrong-action",
+     "item": "atorvastatin (started)"
+    },
+    {
+     "tier": "Minor",
+     "kind": "unit-unreadable",
+     "item": "warfarin (continued)"
+    },
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Thoraxschmerz (R07.9)"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-86",
+   "difficulty": "Standard",
+   "locale": "EU",
+   "style": "sectioned",
+   "features": [
+    "ambiguous-numeric-date",
+    "decimal-comma",
+    "held"
+   ],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "held": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 2
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 5,
+    "captured": 4
+   },
+   "returned": 6,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Painful right ankle (M25.571)"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-87",
+   "difficulty": "Hard",
+   "locale": "US",
+   "style": "narrative",
+   "features": [
+    "abbreviations",
+    "brand-and-generic",
+    "eight-or-more-medicines",
+    "held",
+    "letter-date-differs",
+    "look-alike-pair",
+    "narrative-only-change",
+    "passing-pending",
+    "plan-only-change",
+    "twelve-or-more-medicines",
+    "weekday-date"
+   ],
+   "changes": {
+    "total": 2,
+    "captured": 2,
+    "byAction": {
+     "held": [
+      1,
+      1
+     ],
+     "started": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 2
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 10,
+    "captured": 10
+   },
+   "returned": 17,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-88",
+   "difficulty": "Hard",
+   "locale": "US",
+   "style": "sectioned",
+   "features": [
+    "brand-and-generic",
+    "eight-or-more-medicines",
+    "letter-date-differs",
+    "narrative-only-change",
+    "three-or-more-pages",
+    "twelve-or-more-medicines",
+    "weekday-date"
+   ],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "started": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 2
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 12,
+    "captured": 12
+   },
+   "returned": 18,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-89",
+   "difficulty": "Easy",
+   "locale": "EU",
+   "style": "sectioned",
+   "features": [
+    "decimal-comma"
+   ],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "stopped": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 4,
+    "captured": 4
+   },
+   "returned": 4,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-90",
+   "difficulty": "Hard",
+   "locale": "DE",
+   "style": "narrative",
+   "features": [
+    "decimal-comma",
+    "eight-or-more-medicines",
+    "held",
+    "implicit-stop",
+    "letter-date-differs",
+    "not-english",
+    "plan-only-change",
+    "relative-date"
+   ],
+   "changes": {
+    "total": 3,
+    "captured": 3,
+    "byAction": {
+     "held": [
+      1,
+      1
+     ],
+     "stopped": [
+      2,
+      2
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 9,
+    "captured": 9
+   },
+   "returned": 11,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-91",
+   "difficulty": "Hard",
+   "locale": "UK",
+   "style": "narrative",
+   "features": [
+    "contradiction",
+    "eight-or-more-medicines",
+    "implicit-stop",
+    "look-alike-pair",
+    "passing-pending",
+    "plan-only-change",
+    "twelve-or-more-medicines"
+   ],
+   "changes": {
+    "total": 2,
+    "captured": 2,
+    "byAction": {
+     "stopped": [
+      2,
+      2
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 2
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 11,
+    "captured": 11
+   },
+   "returned": 17,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Minor",
+     "kind": "unit-unreadable",
+     "item": "trazodone (continued)"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-92",
+   "difficulty": "Hard",
+   "locale": "ES",
+   "style": "narrative",
+   "features": [
+    "contradiction",
+    "decimal-comma",
+    "dose-change-new-dose-only",
+    "dose-reduced",
+    "eight-or-more-medicines",
+    "held",
+    "letter-date-differs",
+    "look-alike-pair",
+    "narrative-only-change",
+    "not-english",
+    "plan-only-change",
+    "twelve-or-more-medicines",
+    "weekday-date"
+   ],
+   "changes": {
+    "total": 3,
+    "captured": 2,
+    "byAction": {
+     "held": [
+      1,
+      2
+     ],
+     "changed": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 11,
+    "captured": 11
+   },
+   "returned": 16,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Major",
+     "kind": "held-stopped-confused",
+     "item": "losartan (held)"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-93",
+   "difficulty": "Hard",
+   "locale": "ES",
+   "style": "sectioned",
+   "features": [
+    "decimal-comma",
+    "dose-reduced",
+    "eight-or-more-medicines",
+    "held",
+    "letter-date-differs",
+    "narrative-only-change",
+    "not-english",
+    "passing-pending",
+    "plan-only-change",
+    "relative-date",
+    "twelve-or-more-medicines",
+    "weekday-date"
+   ],
+   "changes": {
+    "total": 3,
+    "captured": 3,
+    "byAction": {
+     "stopped": [
+      1,
+      1
+     ],
+     "held": [
+      1,
+      1
+     ],
+     "changed": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 2
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 12,
+    "captured": 12
+   },
+   "returned": 16,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-94",
+   "difficulty": "Standard",
+   "locale": "UK",
+   "style": "narrative",
+   "features": [
+    "eight-or-more-medicines",
+    "implicit-stop",
+    "look-alike-pair",
+    "plan-only-change",
+    "weekday-date"
+   ],
+   "changes": {
+    "total": 2,
+    "captured": 2,
+    "byAction": {
+     "started": [
+      1,
+      1
+     ],
+     "stopped": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 2
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 9,
+    "captured": 8
+   },
+   "returned": 11,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Painful left calf (M79.662)"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-95",
+   "difficulty": "Hard",
+   "locale": "ES",
+   "style": "sectioned",
+   "features": [
+    "ambiguous-numeric-date",
+    "contradiction",
+    "decimal-comma",
+    "held",
+    "not-english",
+    "weekday-date"
+   ],
+   "changes": {
+    "total": 2,
+    "captured": 2,
+    "byAction": {
+     "held": [
+      1,
+      1
+     ],
+     "started": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 2
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 5,
+    "captured": 5
+   },
+   "returned": 7,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-96",
+   "difficulty": "Standard",
+   "locale": "US",
+   "style": "narrative",
+   "features": [
+    "eight-or-more-medicines",
+    "implicit-stop",
+    "plan-only-change",
+    "three-or-more-pages",
+    "twelve-or-more-medicines"
+   ],
+   "changes": {
+    "total": 2,
+    "captured": 2,
+    "byAction": {
+     "started": [
+      1,
+      1
+     ],
+     "stopped": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 11,
+    "captured": 11
+   },
+   "returned": 16,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-97",
+   "difficulty": "Easy",
+   "locale": "US",
+   "style": "sectioned",
+   "features": [
+    "held"
+   ],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "held": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 4,
+    "captured": 4
+   },
+   "returned": 4,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-98",
+   "difficulty": "Easy",
+   "locale": "EU",
+   "style": "sectioned",
+   "features": [
+    "decimal-comma"
+   ],
+   "changes": {
+    "total": 3,
+    "captured": 3,
+    "byAction": {
+     "changed": [
+      1,
+      1
+     ],
+     "started": [
+      2,
+      2
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 2
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 6,
+    "captured": 5
+   },
+   "returned": 8,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Breathlessness (R06.02)"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-99",
+   "difficulty": "Hard",
+   "locale": "ES",
+   "style": "sectioned",
+   "features": [
+    "decimal-comma",
+    "eight-or-more-medicines",
+    "letter-date-differs",
+    "look-alike-pair",
+    "narrative-only-change",
+    "not-english",
+    "passing-pending",
+    "three-or-more-pages",
+    "weekday-date"
+   ],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "started": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 9,
+    "captured": 9
+   },
+   "returned": 13,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-100",
+   "difficulty": "Hard",
+   "locale": "US",
+   "style": "narrative",
+   "features": [
+    "contradiction",
+    "eight-or-more-medicines",
+    "held",
+    "implicit-stop",
+    "plan-only-change",
+    "relative-date",
+    "three-or-more-pages",
+    "twelve-or-more-medicines"
+   ],
+   "changes": {
+    "total": 2,
+    "captured": 2,
+    "byAction": {
+     "held": [
+      1,
+      1
+     ],
+     "stopped": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 0
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 12,
+    "captured": 12
+   },
+   "returned": 14,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Minor",
+     "kind": "unit-unreadable",
+     "item": "warfarin (continued)"
+    },
+    {
+     "tier": "Major",
+     "kind": "wrong-date",
+     "item": "pcp: 2026-04-14 for 2026-03-17"
+    }
+   ],
+   "parsed": true
+  }
+ ]
+}

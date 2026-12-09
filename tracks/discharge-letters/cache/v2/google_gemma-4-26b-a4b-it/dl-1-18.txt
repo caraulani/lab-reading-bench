@@ -1,0 +1,153 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "furosemide",
+      "action": "held",
+      "strength": 80,
+      "unit": "mg"
+    },
+    {
+      "drug": "carvedilol",
+      "action": "held",
+      "strength": 25,
+      "unit": "mg"
+    },
+    {
+      "drug": "amlodipine",
+      "action": "changed",
+      "strength": 2.5,
+      "unit": "mg"
+    },
+    {
+      "drug": "tramadol",
+      "action": "continued",
+      "strength": 100,
+      "unit": "mg"
+    },
+    {
+      "drug": "trazodone",
+      "action": "continued",
+      "strength": 50,
+      "unit": "mg"
+    },
+    {
+      "drug": "clonidine",
+      "action": "continued",
+      "strength": 0.1,
+      "unit": "mg"
+    },
+    {
+      "drug": "naproxen",
+      "action": "continued",
+      "strength": 375,
+      "unit": "mg"
+    },
+    {
+      "drug": "metformin",
+      "action": "continued",
+      "strength": 750,
+      "unit": "mg"
+    },
+    {
+      "drug": "gliburide",
+      "action": "continued",
+      "strength": 1.25,
+      "unit": "mg"
+    },
+    {
+      "drug": "tamsulosin",
+      "action": "continued",
+      "strength": 0.4,
+      "unit": "mg"
+    },
+    {
+      "drug": "clonazepam",
+      "action": "continued",
+      "strength": 2,
+      "unit": "mg"
+    },
+    {
+      "drug": "clopidogrel",
+      "action": "continued",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "aspirin",
+      "action": "continued",
+      "strength": 81,
+      "unit": "mg"
+    },
+    {
+      "drug": "potassium chloride",
+      "action": "continued",
+      "strength": 20,
+      "unit": "mEq"
+    },
+    {
+      "drug": "apixaban",
+      "action": "continued",
+      "strength": 5,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "primary care provider",
+      "date": "2026-06-18"
+    }
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {
+      "name": "Syncope",
+      "icd10": null
+    },
+    {
+      "name": "Hypotension",
+      "icd10": null
+    },
+    {
+      "name": "Chronic systolic heart failure",
+      "icd10": null
+    },
+    {
+      "name": "Hypertension",
+      "icd10": null
+    },
+    {
+      "name": "Osteoarthritis",
+      "icd10": null
+    },
+    {
+      "name": "Depression",
+      "icd10": null
+    },
+    {
+      "name": "Type 2 diabetes mellitus",
+      "icd10": null
+    },
+    {
+      "name": "Benign prostatic hyperplasia",
+      "icd10": null
+    },
+    {
+      "name": "Panic disorder",
+      "icd10": null
+    },
+    {
+      "name": "Coronary artery disease",
+      "icd10": null
+    },
+    {
+      "name": "Hypokalemia",
+      "icd10": null
+    },
+    {
+      "name": "Chronic atrial fibrillation",
+      "icd10": null
+    }
+  ]
+}
+```

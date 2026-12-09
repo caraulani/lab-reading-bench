@@ -1,0 +1,113 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "carvedilol",
+      "action": "held",
+      "strength": 12.5,
+      "unit": "mg"
+    },
+    {
+      "drug": "amlodipine",
+      "action": "held",
+      "strength": 10,
+      "unit": "mg"
+    },
+    {
+      "drug": "losartan",
+      "action": "stopped",
+      "strength": 50,
+      "unit": "mg"
+    },
+    {
+      "drug": "spironolactone",
+      "action": "continued",
+      "strength": 50,
+      "unit": "mg"
+    },
+    {
+      "drug": "digoxin",
+      "action": "continued",
+      "strength": 0.25,
+      "unit": "mg"
+    },
+    {
+      "drug": "hydrochlorothiazide",
+      "action": "continued",
+      "strength": 25,
+      "unit": "mg"
+    },
+    {
+      "drug": "clonidine",
+      "action": "continued",
+      "strength": 0.3,
+      "unit": "mg"
+    },
+    {
+      "drug": "aspirin",
+      "action": "continued",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "ibuprofen",
+      "action": "stopped",
+      "strength": 800,
+      "unit": "mg"
+    },
+    {
+      "drug": "simvastatin",
+      "action": "continued",
+      "strength": 20,
+      "unit": "mg"
+    },
+    {
+      "drug": "hydroxyzine",
+      "action": "continued",
+      "strength": 10,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "GP",
+      "date": "2026-10-06"
+    }
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {
+      "name": "Hypotension",
+      "icd10": null
+    },
+    {
+      "name": "Heart failure with reduced ejection fraction",
+      "icd10": null
+    },
+    {
+      "name": "Hypertension",
+      "icd10": null
+    },
+    {
+      "name": "Permanent atrial fibrillation",
+      "icd10": null
+    },
+    {
+      "name": "Ischaemic heart disease",
+      "icd10": null
+    },
+    {
+      "name": "Osteoarthritis",
+      "icd10": null
+    },
+    {
+      "name": "Hyperlipidaemia",
+      "icd10": null
+    },
+    {
+      "name": "Anxiety",
+      "icd10": null
+    }
+  ]
+}
+```

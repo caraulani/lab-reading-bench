@@ -1,0 +1,30 @@
+{
+  "medication_changes": [
+    {"drug": "Sertralin", "action": "held", "strength": 100, "unit": "mg"},
+    {"drug": "Hydrochlorothiazid", "action": "stopped", "strength": 12.5, "unit": "mg"},
+    {"drug": "Hydralazin", "action": "continued", "strength": 50, "unit": "mg"},
+    {"drug": "Ramipril", "action": "continued", "strength": 5, "unit": "mg"},
+    {"drug": "Levothyroxin", "action": "stopped", "strength": 112, "unit": "µg"},
+    {"drug": "Kaliumchlorid", "action": "continued", "strength": 20, "unit": "mmol"},
+    {"drug": "Tamsulosin", "action": "continued", "strength": 0.4, "unit": "mg"},
+    {"drug": "Tramadol", "action": "continued", "strength": 100, "unit": "mg"},
+    {"drug": "Simvastatin", "action": "continued", "strength": 20, "unit": "mg"}
+  ],
+  "follow_ups": [
+    {"with": "Hausarzt", "date": "2026-03-05"}
+  ],
+  "pending_results": [
+    "TSH (result still outstanding at discharge)"
+  ],
+  "diagnoses": [
+    {"name": "Verwirrtheit (admission reason / presenting complaint)", "icd10": null},
+    {"name": "Hyponatriämie", "icd10": null},
+    {"name": "Depression", "icd10": null},
+    {"name": "Arterielle Hypertonie", "icd10": null},
+    {"name": "Hypothyreose", "icd10": null},
+    {"name": "Hypokaliämie", "icd10": null},
+    {"name": "Benigne Prostatahyperplasie", "icd10": null},
+    {"name": "Arthrose", "icd10": null},
+    {"name": "Hyperlipidämie", "icd10": null}
+  ]
+}

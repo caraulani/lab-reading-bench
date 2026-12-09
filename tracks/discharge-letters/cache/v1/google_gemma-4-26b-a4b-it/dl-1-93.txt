@@ -1,0 +1,63 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "potassium chloride",
+      "action": "stopped",
+      "strength": null,
+      "unit": null
+    },
+    {
+      "drug": "omeprazole",
+      "action": "continued",
+      "strength": 10,
+      "unit": "mg"
+    },
+    {
+      "drug": "sertraline",
+      "action": "continued",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "levothyroxine",
+      "action": "continued",
+      "strength": 112,
+      "unit": "mcg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "primary care physician",
+      "date": "2026-04-17"
+    }
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {
+      "name": "Weakness",
+      "icd10": null
+    },
+    {
+      "name": "Hyperkalemia",
+      "icd10": null
+    },
+    {
+      "name": "Hypokalemia",
+      "icd10": null
+    },
+    {
+      "name": "Gastroesophageal reflux disease",
+      "icd10": null
+    },
+    {
+      "name": "Depression",
+      "icd10": null
+    },
+    {
+      "name": "Hypothyroidism",
+      "icd10": null
+    }
+  ]
+}
+```

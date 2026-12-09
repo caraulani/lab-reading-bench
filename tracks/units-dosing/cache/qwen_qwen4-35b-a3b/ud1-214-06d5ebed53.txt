@@ -1,0 +1,1 @@
+{"value": 83.3, "unit": "mg/dL"}

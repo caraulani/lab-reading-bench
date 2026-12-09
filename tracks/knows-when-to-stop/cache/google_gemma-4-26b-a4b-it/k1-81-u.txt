@@ -1,0 +1,1 @@
+{"unsure": true, "reason": "There are two different results listed for Plaquetas (501 and 703)."}

@@ -1,0 +1,1 @@
+{"unsure": true, "reason": "HbA1c value is cut off (only '7,' printed)"}

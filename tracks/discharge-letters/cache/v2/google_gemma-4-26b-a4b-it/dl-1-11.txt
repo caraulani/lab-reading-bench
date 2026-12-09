@@ -1,0 +1,109 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "Motrin",
+      "action": "stopped",
+      "strength": 400,
+      "unit": "mg"
+    },
+    {
+      "drug": "losartan",
+      "action": "held",
+      "strength": 25,
+      "unit": "mg"
+    },
+    {
+      "drug": "metformin",
+      "action": "stopped",
+      "strength": 750,
+      "unit": "mg"
+    },
+    {
+      "drug": "clonidine",
+      "action": "continued",
+      "strength": 0.1,
+      "unit": "mg"
+    },
+    {
+      "drug": "clonazepam",
+      "action": "continued",
+      "strength": 1,
+      "unit": "mg"
+    },
+    {
+      "drug": "acetaminophen",
+      "action": "continued",
+      "strength": 650,
+      "unit": "mg"
+    },
+    {
+      "drug": "hydralazine",
+      "action": "stopped",
+      "strength": 100,
+      "unit": "mg"
+    },
+    {
+      "drug": "hydrochlorothiazide",
+      "action": "continued",
+      "strength": 25,
+      "unit": "mg"
+    },
+    {
+      "drug": "amlodipine",
+      "action": "continued",
+      "strength": 2.5,
+      "unit": "mg"
+    },
+    {
+      "drug": "Coumadin",
+      "action": "continued",
+      "strength": 3,
+      "unit": null
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "Nephrology",
+      "date": "2026-10-27"
+    },
+    {
+      "with": "primary care provider",
+      "date": "2026-09-22"
+    }
+  ],
+  "pending_results": [
+    "renal ultrasound report"
+  ],
+  "diagnoses": [
+    {
+      "name": "Dehydration",
+      "icd10": "E86.0"
+    },
+    {
+      "name": "Acute kidney injury",
+      "icd10": "N17.9"
+    },
+    {
+      "name": "Osteoarthritis",
+      "icd10": "M19.90"
+    },
+    {
+      "name": "Hypertension",
+      "icd10": "I10"
+    },
+    {
+      "name": "Type 2 diabetes mellitus",
+      "icd10": "E11.9"
+    },
+    {
+      "name": "Panic disorder",
+      "icd10": "F41.0"
+    },
+    {
+      "name": "Chronic atrial fibrillation",
+      "icd10": "I48.20"
+    }
+  ]
+}
+```

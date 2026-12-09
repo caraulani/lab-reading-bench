@@ -1,0 +1,51 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "apixaban",
+      "action": "continued",
+      "strength": 5,
+      "unit": "mg"
+    },
+    {
+      "drug": "potassium chloride",
+      "action": "continued",
+      "strength": 10,
+      "unit": "mEq"
+    },
+    {
+      "drug": "atorvastatin",
+      "action": "started",
+      "strength": 20,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "cardiology team",
+      "date": "2026-08-28"
+    }
+  ],
+  "pending_results": [
+    "HbA1c"
+  ],
+  "diagnoses": [
+    {
+      "name": "Chest pain",
+      "icd10": null
+    },
+    {
+      "name": "NSTEMI",
+      "icd10": null
+    },
+    {
+      "name": "Permanent atrial fibrillation",
+      "icd10": null
+    },
+    {
+      "name": "Hypokalaemia",
+      "icd10": null
+    }
+  ]
+}
+```

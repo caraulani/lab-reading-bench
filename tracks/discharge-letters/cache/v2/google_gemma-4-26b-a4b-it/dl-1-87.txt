@@ -1,0 +1,145 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "clopidogrel",
+      "action": "held",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "hydralazine",
+      "action": "continued",
+      "strength": 50,
+      "unit": "mg"
+    },
+    {
+      "drug": "hydroxyzine",
+      "action": "continued",
+      "strength": 25,
+      "unit": "mg"
+    },
+    {
+      "drug": "aspirin",
+      "action": "continued",
+      "strength": 81,
+      "unit": "mg"
+    },
+    {
+      "drug": "HCTZ",
+      "action": "continued",
+      "strength": 25,
+      "unit": "mg"
+    },
+    {
+      "drug": "levothyroxine",
+      "action": "continued",
+      "strength": 112,
+      "unit": "mcg"
+    },
+    {
+      "drug": "furosemide",
+      "action": "continued",
+      "strength": 80,
+      "unit": "mg"
+    },
+    {
+      "drug": "spironolactone",
+      "action": "continued",
+      "strength": 50,
+      "unit": "mg"
+    },
+    {
+      "drug": "sertraline",
+      "action": "continued",
+      "strength": 150,
+      "unit": "mg"
+    },
+    {
+      "drug": "potassium chloride",
+      "action": "continued",
+      "strength": 10,
+      "unit": "mEq"
+    },
+    {
+      "drug": "losartan",
+      "action": "continued",
+      "strength": 25,
+      "unit": "mg"
+    },
+    {
+      "drug": "metoprolol tartrate",
+      "action": "continued",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "warfarin",
+      "action": "continued",
+      "strength": 3,
+      "unit": "mg"
+    },
+    {
+      "drug": "omeprazole",
+      "action": "started",
+      "strength": 10,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "GI clinic",
+      "date": "2026-05-26"
+    },
+    {
+      "with": "primary care physician",
+      "date": "2026-05-25"
+    }
+  ],
+  "pending_results": [
+    "gastric biopsy pathology"
+  ],
+  "diagnoses": [
+    {
+      "name": "Melena",
+      "icd10": "K92.1"
+    },
+    {
+      "name": "Bleeding gastric ulcer",
+      "icd10": "K25.4"
+    },
+    {
+      "name": "Coronary artery disease",
+      "icd10": "I25.10"
+    },
+    {
+      "name": "Hypertension",
+      "icd10": "I10"
+    },
+    {
+      "name": "Anxiety disorder",
+      "icd10": "F41.9"
+    },
+    {
+      "name": "Hypothyroidism",
+      "icd10": "E03.9"
+    },
+    {
+      "name": "Chronic systolic heart failure",
+      "icd10": "I50.22"
+    },
+    {
+      "name": "Depression",
+      "icd10": "F32.A"
+    },
+    {
+      "name": "Hypokalemia",
+      "icd10": "E87.6"
+    },
+    {
+      "name": "Chronic atrial fibrillation",
+      "icd10": "I48.20"
+    }
+  ]
+}
+```

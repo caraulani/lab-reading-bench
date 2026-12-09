@@ -1,0 +1,1 @@
+{"unsure": true, "reason": "The report does not contain information about the patient's medicines or clinical advice to stop them."}

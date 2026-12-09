@@ -1,0 +1,125 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "naproxeno",
+      "action": "stopped",
+      "strength": 500,
+      "unit": "mg"
+    },
+    {
+      "drug": "ácido acetilsalicílico",
+      "action": "stopped",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "clopidogrel",
+      "action": "stopped",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "omeprazol",
+      "action": "started",
+      "strength": 20,
+      "unit": "mg"
+    },
+    {
+      "drug": "clopidogrel",
+      "action": "continued",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "sertralina",
+      "action": "continued",
+      "strength": 100,
+      "unit": "mg"
+    },
+    {
+      "drug": "tramadol",
+      "action": "continued",
+      "strength": 50,
+      "unit": "mg"
+    },
+    {
+      "drug": "paracetamol",
+      "action": "continued",
+      "strength": 650,
+      "unit": "mg"
+    },
+    {
+      "drug": "alopurinol",
+      "action": "continued",
+      "strength": 200,
+      "unit": "mg"
+    },
+    {
+      "drug": "simvastatina",
+      "action": "continued",
+      "strength": 40,
+      "unit": "mg"
+    },
+    {
+      "drug": "clonazepam",
+      "action": "continued",
+      "strength": 2,
+      "unit": "mg"
+    },
+    {
+      "drug": "ramipril",
+      "action": "continued",
+      "strength": 5,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "Aparato Digestivo",
+      "date": "2026-06-17"
+    },
+    {
+      "with": "Atención Primaria",
+      "date": "2026-03-20"
+    }
+  ],
+  "pending_results": [
+    "anatomía patológica de la biopsia gástrica"
+  ],
+  "diagnoses": [
+    {
+      "name": "Úlcera gástrica sangrante",
+      "icd10": "K26.9"
+    },
+    {
+      "name": "Artrosis",
+      "icd10": "M19.9"
+    },
+    {
+      "name": "Cardiopatía isquémica",
+      "icd10": "I25.9"
+    },
+    {
+      "name": "Depresión",
+      "icd10": "F32.9"
+    },
+    {
+      "name": "Gota",
+      "icd10": "M79.7"
+    },
+    {
+      "name": "Hiperlipidemia",
+      "icd10": "E78.5"
+    },
+    {
+      "name": "Trastorno de pánico",
+      "icd10": "F41.9"
+    },
+    {
+      "name": "Hipertensión arterial",
+      "icd10": "I10"
+    }
+  ]
+}
+```

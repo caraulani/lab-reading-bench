@@ -1,0 +1,49 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "apixaban",
+      "action": "started",
+      "strength": 5,
+      "unit": "mg"
+    },
+    {
+      "drug": "aspirin",
+      "action": "continued",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "potassium chloride",
+      "action": "continued",
+      "strength": 20,
+      "unit": "mEq"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "Anticoagulation clinic",
+      "date": "2027-01-01"
+    },
+    {
+      "with": "GP",
+      "date": "2027-01-03"
+    }
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {
+      "name": "Left leg deep vein thrombosis",
+      "icd10": null
+    },
+    {
+      "name": "Ischaemic heart disease",
+      "icd10": null
+    },
+    {
+      "name": "Hypokalaemia",
+      "icd10": null
+    }
+  ]
+}
+```

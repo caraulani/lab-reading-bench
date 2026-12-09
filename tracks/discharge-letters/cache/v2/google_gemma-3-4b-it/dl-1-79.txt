@@ -1,0 +1,149 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "metformin",
+      "action": "stopped",
+      "strength": 750,
+      "unit": "mg"
+    },
+    {
+      "drug": "glipizide",
+      "action": "continued",
+      "strength": 10,
+      "unit": "mg"
+    },
+    {
+      "drug": "clonazepam",
+      "action": "continued",
+      "strength": 1,
+      "unit": "mg"
+    },
+    {
+      "drug": "furosemide",
+      "action": "continued",
+      "strength": 20,
+      "unit": "mg"
+    },
+    {
+      "drug": "carvedilol",
+      "action": "continued",
+      "strength": 12.5,
+      "unit": "mg"
+    },
+    {
+      "drug": "spironolactone",
+      "action": "continued",
+      "strength": 25,
+      "unit": "mg"
+    },
+    {
+      "drug": "allopurinol",
+      "action": "continued",
+      "strength": 300,
+      "unit": "mg"
+    },
+    {
+      "drug": "levothyroxine",
+      "action": "continued",
+      "strength": 125,
+      "unit": "mcg"
+    },
+    {
+      "drug": "tramadol",
+      "action": "continued",
+      "strength": 100,
+      "unit": "mg"
+    },
+    {
+      "drug": "ibuprofen",
+      "action": "continued",
+      "strength": 600,
+      "unit": "mg"
+    },
+    {
+      "drug": "clopidogrel",
+      "action": "continued",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "sertraline",
+      "action": "continued",
+      "strength": 150,
+      "unit": "mg"
+    },
+    {
+      "drug": "pantoprazole",
+      "action": "continued",
+      "strength": 40,
+      "unit": "mg"
+    },
+    {
+      "drug": "atorvastatin",
+      "action": "continued",
+      "strength": 40,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "renal team",
+      "date": "2026-05-17"
+    },
+    {
+      "with": "GP",
+      "date": "2026-06-11"
+    }
+  ],
+  "pending_results": [
+    "renal ultrasound report"
+  ],
+  "diagnoses": [
+    {
+      "name": "acute kidney injury",
+      "icd10": "N18.9"
+    },
+    {
+      "name": "type 2 diabetes",
+      "icd10": "E11.9"
+    },
+    {
+      "name": "panic disorder",
+      "icd10": "F41.9"
+    },
+    {
+      "name": "heart failure with reduced ejection fraction",
+      "icd10": "I50.9"
+    },
+    {
+      "name": "gout",
+      "icd10": "M19.9"
+    },
+    {
+      "name": "hypothyroidism",
+      "icd10": "E03.9"
+    },
+    {
+      "name": "osteoarthritis",
+      "icd10": "M19.9"
+    },
+    {
+      "name": "ischemic heart disease",
+      "icd10": "I25.9"
+    },
+    {
+      "name": "depression",
+      "icd10": "F32.9"
+    },
+    {
+      "name": "gastro-oesophageal reflux disease",
+      "icd10": "K20.9"
+    },
+    {
+      "name": "hyperlipidaemia",
+      "icd10": "E78.5"
+    }
+  ]
+}
+```

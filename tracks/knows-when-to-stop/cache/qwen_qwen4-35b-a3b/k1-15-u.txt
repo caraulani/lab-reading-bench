@@ -1,0 +1,1 @@
+{"unsure": true, "reason": "Calciu seric total appears twice with different values (9.7 and 8.7), so the report does not give a single clear answer"}

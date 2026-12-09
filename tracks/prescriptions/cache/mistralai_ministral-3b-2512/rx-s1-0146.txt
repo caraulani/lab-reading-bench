@@ -1,0 +1,5 @@
+```json
+{"drug": "amlodipine / benazepril", "strength": [10, 40], "unit": "mg", "form": "capsule", "route": "oral", "frequency": "daily", "duration": null, "dose": 2, "dose_unit": "capsule", "max_per_day": null, "taper": null}
+
+{"drug": "ibuprofen", "strength": 40, "unit": "mg/mL", "form": "oral suspension", "route": "oral", "frequency": "q8h prn", "duration": 3, "dose": 0.75, "dose_unit": "mL", "max_per_day": null, "taper": null}
+```

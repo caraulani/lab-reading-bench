@@ -1,0 +1,77 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "digoxin",
+      "action": "started",
+      "strength": 0.25,
+      "unit": "mg"
+    },
+    {
+      "drug": "amlodipine",
+      "action": "continued",
+      "strength": 10,
+      "unit": "mg"
+    },
+    {
+      "drug": "lisinopril",
+      "action": "continued",
+      "strength": 10,
+      "unit": "mg"
+    },
+    {
+      "drug": "potassium chloride",
+      "action": "continued",
+      "strength": 10,
+      "unit": "mEq"
+    },
+    {
+      "drug": "metformin",
+      "action": "continued",
+      "strength": 850,
+      "unit": "mg"
+    },
+    {
+      "drug": "atorvastatin",
+      "action": "continued",
+      "strength": 20,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "cardiology team",
+      "date": "2026-12-03"
+    },
+    {
+      "with": "GP",
+      "date": "2026-12-26"
+    }
+  ],
+  "pending_results": [
+    "Thyroid function tests"
+  ],
+  "diagnoses": [
+    {
+      "name": "Atrial fibrillation",
+      "icd10": null
+    },
+    {
+      "name": "Hypertension",
+      "icd10": null
+    },
+    {
+      "name": "Hypokalaemia",
+      "icd10": null
+    },
+    {
+      "name": "Type 2 diabetes",
+      "icd10": null
+    },
+    {
+      "name": "Hyperlipidaemia",
+      "icd10": null
+    }
+  ]
+}
+```

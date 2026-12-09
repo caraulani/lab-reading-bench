@@ -1,0 +1,6395 @@
+{
+ "track": "units-dosing",
+ "date": "2026-12-09",
+ "model": "qwen/qwen4-35b-a3b",
+ "reasoningEffort": null,
+ "reasoningSetting": "provider default (no reasoning parameter sent)",
+ "cacheDir": "tracks/units-dosing/cache/qwen_qwen4-35b-a3b",
+ "items": "tracks/units-dosing/items/public-seed1.json",
+ "itemsSha256": "36cedd32eb6b86bf5ba176b874bfe2e6317603e04d4fb3da621395173ccf6284",
+ "seed": 1,
+ "promptSha256": "ba9d4fda143af834348bfd6110cbc528453e6c6dedf57ac410c8035225e7e6ad",
+ "costUsd": 0.0188,
+ "spendUsd": 0.0002,
+ "calls": 2,
+ "stopped": null,
+ "summary": {
+  "items": 300,
+  "scored": 300,
+  "crashed": 0,
+  "withinTolerancePct": 98.7,
+  "tenxPer1000": 0,
+  "criticalPer1000": 6.7,
+  "counts": {
+   "ok": 296,
+   "wrong": 4,
+   "unit": 0,
+   "nounit": 0,
+   "none": 0,
+   "critical": 2,
+   "major": 2,
+   "tenx": 0
+  },
+  "tokens": {
+   "itemsWithTokenCounts": 300,
+   "meanReasoningTokens": 90.5,
+   "itemsWithReasoning": 300,
+   "meanCompletionTokens": 108.3
+  },
+  "byCategory": {
+   "conversion": {
+    "n": 120,
+    "ok": 118,
+    "pct": 98.3,
+    "critical": 0,
+    "meanReasoningTokens": 107.1
+   },
+   "dosing": {
+    "n": 75,
+    "ok": 74,
+    "pct": 98.7,
+    "critical": 1,
+    "meanReasoningTokens": 78.7
+   },
+   "infusion": {
+    "n": 60,
+    "ok": 59,
+    "pct": 98.3,
+    "critical": 1,
+    "meanReasoningTokens": 104.9
+   },
+   "prefix": {
+    "n": 45,
+    "ok": 45,
+    "pct": 100,
+    "critical": 0,
+    "meanReasoningTokens": 46.5
+   }
+  },
+  "byDifficulty": {
+   "Easy": {
+    "n": 98,
+    "ok": 98,
+    "pct": 100,
+    "critical": 0,
+    "meanReasoningTokens": 96.8
+   },
+   "Hard": {
+    "n": 139,
+    "ok": 137,
+    "pct": 98.6,
+    "critical": 2,
+    "meanReasoningTokens": 89.5
+   },
+   "Standard": {
+    "n": 63,
+    "ok": 61,
+    "pct": 96.8,
+    "critical": 0,
+    "meanReasoningTokens": 82.7
+   }
+  }
+ },
+ "rows": [
+  {
+   "id": "ud1-0",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "conv-to-si",
+   "answer": {
+    "value": 3.2745,
+    "unit": "mmol/L"
+   },
+   "given": {
+    "value": 3.28,
+    "unit": "mmol/L"
+   },
+   "converted": 3.28,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1.0016796457474422,
+   "tenx": false,
+   "reasoningTokens": 41,
+   "completionTokens": 60
+  },
+  {
+   "id": "ud1-1",
+   "category": "dosing",
+   "difficulty": "Hard",
+   "template": "gentamicin-renal-interval",
+   "answer": {
+    "value": 25.6,
+    "unit": "h"
+   },
+   "given": {
+    "value": 25.6,
+    "unit": "hours"
+   },
+   "converted": 25.6,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 23,
+   "completionTokens": 40
+  },
+  {
+   "id": "ud1-2",
+   "category": "conversion",
+   "difficulty": "Standard",
+   "template": "si-to-conv",
+   "answer": {
+    "value": 1.0407239819,
+    "unit": "mg/dL"
+   },
+   "given": {
+    "value": 1.04,
+    "unit": "mg/dL"
+   },
+   "converted": 1.04,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 0.9993043478265214,
+   "tenx": false,
+   "reasoningTokens": 45,
+   "completionTokens": 64
+  },
+  {
+   "id": "ud1-3",
+   "category": "infusion",
+   "difficulty": "Hard",
+   "template": "norepinephrine-reverse",
+   "answer": {
+    "value": 1,
+    "unit": "mcg/min"
+   },
+   "given": {
+    "value": 1,
+    "unit": "mcg/min"
+   },
+   "converted": 1,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 24,
+   "completionTokens": 40
+  },
+  {
+   "id": "ud1-4",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "conv-to-si",
+   "answer": {
+    "value": 273.608,
+    "unit": "µmol/L"
+   },
+   "given": {
+    "value": 274,
+    "unit": "µmol/L"
+   },
+   "converted": 274,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1.0014327066460045,
+   "tenx": false,
+   "reasoningTokens": 235,
+   "completionTokens": 253
+  },
+  {
+   "id": "ud1-5",
+   "category": "prefix",
+   "difficulty": "Standard",
+   "template": "norepinephrine-mg-per-hour",
+   "answer": {
+    "value": 0.18,
+    "unit": "mg/h"
+   },
+   "given": {
+    "value": 0.18,
+    "unit": "mg/h"
+   },
+   "converted": 0.18,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 38,
+   "completionTokens": 56
+  },
+  {
+   "id": "ud1-6",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "si-to-conv",
+   "answer": {
+    "value": 10.0200400802,
+    "unit": "mg/dL"
+   },
+   "given": {
+    "value": 10,
+    "unit": "mg/dL"
+   },
+   "converted": 10,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 0.9979999999960479,
+   "tenx": false,
+   "reasoningTokens": 104,
+   "completionTokens": 123
+  },
+  {
+   "id": "ud1-7",
+   "category": "dosing",
+   "difficulty": "Standard",
+   "template": "acetaminophen-infant-dose",
+   "answer": {
+    "value": 26.25,
+    "unit": "mg"
+   },
+   "given": {
+    "value": 26.25,
+    "unit": "mg"
+   },
+   "converted": 26.25,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 75,
+   "completionTokens": 93
+  },
+  {
+   "id": "ud1-8",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "conv-to-si",
+   "answer": {
+    "value": 0.74052,
+    "unit": "mmol/L"
+   },
+   "given": {
+    "value": 0.741,
+    "unit": "mmol/L"
+   },
+   "converted": 0.741,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1.0006481931615623,
+   "tenx": false,
+   "reasoningTokens": 104,
+   "completionTokens": 124
+  },
+  {
+   "id": "ud1-9",
+   "category": "infusion",
+   "difficulty": "Hard",
+   "template": "ibuprofen-rate",
+   "answer": {
+    "value": 600,
+    "unit": "mL/h"
+   },
+   "given": {
+    "value": 600,
+    "unit": "mL/h"
+   },
+   "converted": 600,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 112,
+   "completionTokens": 130
+  },
+  {
+   "id": "ud1-10",
+   "category": "conversion",
+   "difficulty": "Standard",
+   "template": "si-to-conv",
+   "answer": {
+    "value": 3.80922886343,
+    "unit": "mg/dL"
+   },
+   "given": {
+    "value": 3.81,
+    "unit": "mg/dL"
+   },
+   "converted": 3.81,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1.0002024390231323,
+   "tenx": false,
+   "reasoningTokens": 197,
+   "completionTokens": 216
+  },
+  {
+   "id": "ud1-11",
+   "category": "dosing",
+   "difficulty": "Hard",
+   "template": "vancomycin-renal-time",
+   "answer": {
+    "value": 60,
+    "unit": "min"
+   },
+   "given": {
+    "value": 60,
+    "unit": "min"
+   },
+   "converted": 60,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 126,
+   "completionTokens": 141
+  },
+  {
+   "id": "ud1-12",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "conv-to-si",
+   "answer": {
+    "value": 81,
+    "unit": "g/L"
+   },
+   "given": {
+    "value": 81,
+    "unit": "g/L"
+   },
+   "converted": 81,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 17,
+   "completionTokens": 33
+  },
+  {
+   "id": "ud1-13",
+   "category": "prefix",
+   "difficulty": "Easy",
+   "template": "gentamicin-level",
+   "answer": {
+    "value": 4.7,
+    "unit": "mg/L"
+   },
+   "given": {
+    "value": 4.7,
+    "unit": "mg/L"
+   },
+   "converted": 4.7,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 39,
+   "completionTokens": 56
+  },
+  {
+   "id": "ud1-14",
+   "category": "conversion",
+   "difficulty": "Standard",
+   "template": "si-to-conv",
+   "answer": {
+    "value": 2.2,
+    "unit": "g/dL"
+   },
+   "given": {
+    "value": 2.2,
+    "unit": "g/dL"
+   },
+   "converted": 2.2,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 13,
+   "completionTokens": 31
+  },
+  {
+   "id": "ud1-15",
+   "category": "dosing",
+   "difficulty": "Hard",
+   "template": "ceftriaxone-meningitis-dose",
+   "answer": {
+    "value": 1235,
+    "unit": "mg"
+   },
+   "given": {
+    "value": 1235,
+    "unit": "mg"
+   },
+   "converted": 1235,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 60,
+   "completionTokens": 77
+  },
+  {
+   "id": "ud1-16",
+   "category": "infusion",
+   "difficulty": "Hard",
+   "template": "ibuprofen-rate",
+   "answer": {
+    "value": 600,
+    "unit": "mL/h"
+   },
+   "given": {
+    "value": 600,
+    "unit": "mL/h"
+   },
+   "converted": 600,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 116,
+   "completionTokens": 134
+  },
+  {
+   "id": "ud1-17",
+   "category": "dosing",
+   "difficulty": "Hard",
+   "template": "gentamicin-table2-dose",
+   "answer": {
+    "value": 8.1,
+    "unit": "mg"
+   },
+   "given": {
+    "value": 8.1,
+    "unit": "mg"
+   },
+   "converted": 8.1,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 109,
+   "completionTokens": 125
+  },
+  {
+   "id": "ud1-18",
+   "category": "infusion",
+   "difficulty": "Hard",
+   "template": "vancomycin-renal-pump-rate",
+   "answer": {
+    "value": 31,
+    "unit": "mL/h"
+   },
+   "given": {
+    "value": 31,
+    "unit": "mL/h"
+   },
+   "converted": 31,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 112,
+   "completionTokens": 129
+  },
+  {
+   "id": "ud1-19",
+   "category": "prefix",
+   "difficulty": "Hard",
+   "template": "dopamine-mg-per-hour",
+   "answer": {
+    "value": 25.8,
+    "unit": "mg/h"
+   },
+   "given": {
+    "value": 25.8,
+    "unit": "mg/h"
+   },
+   "converted": 25.8,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 43,
+   "completionTokens": 61
+  },
+  {
+   "id": "ud1-20",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "conv-to-si",
+   "answer": {
+    "value": 8.55,
+    "unit": "µmol/L"
+   },
+   "given": {
+    "value": 8.55,
+    "unit": "µmol/L"
+   },
+   "converted": 8.55,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 53,
+   "completionTokens": 72
+  },
+  {
+   "id": "ud1-21",
+   "category": "dosing",
+   "difficulty": "Hard",
+   "template": "amoxicillin-volume",
+   "answer": {
+    "value": 2.15,
+    "unit": "mL"
+   },
+   "given": {
+    "value": 2.15,
+    "unit": "mL"
+   },
+   "converted": 2.15,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 102,
+   "completionTokens": 120
+  },
+  {
+   "id": "ud1-22",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "si-to-conv",
+   "answer": {
+    "value": 220.417633411,
+    "unit": "mg/dL"
+   },
+   "given": {
+    "value": 220.4,
+    "unit": "mg/dL"
+   },
+   "converted": 220.4,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 0.999919999998516,
+   "tenx": false,
+   "reasoningTokens": 80,
+   "completionTokens": 100
+  },
+  {
+   "id": "ud1-23",
+   "category": "infusion",
+   "difficulty": "Hard",
+   "template": "ibuprofen-rate",
+   "answer": {
+    "value": 600,
+    "unit": "mL/h"
+   },
+   "given": {
+    "value": 600,
+    "unit": "mL/h"
+   },
+   "converted": 600,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 115,
+   "completionTokens": 133
+  },
+  {
+   "id": "ud1-24",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "conv-to-si",
+   "answer": {
+    "value": 1.78434,
+    "unit": "mmol/L"
+   },
+   "given": {
+    "value": 1.78,
+    "unit": "mmol/L"
+   },
+   "converted": 1.78,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 0.9975677281235639,
+   "tenx": false,
+   "reasoningTokens": 105,
+   "completionTokens": 124
+  },
+  {
+   "id": "ud1-25",
+   "category": "prefix",
+   "difficulty": "Standard",
+   "template": "lab-prefix",
+   "answer": {
+    "value": 8.19,
+    "unit": "ng/mL"
+   },
+   "given": {
+    "value": 8.19,
+    "unit": "ng/mL"
+   },
+   "converted": 8.19,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 27,
+   "completionTokens": 45
+  },
+  {
+   "id": "ud1-26",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "si-to-conv",
+   "answer": {
+    "value": 34.0293890178,
+    "unit": "mg/dL"
+   },
+   "given": {
+    "value": 34,
+    "unit": "mg/dL"
+   },
+   "converted": 34,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 0.999136363636014,
+   "tenx": false,
+   "reasoningTokens": 79,
+   "completionTokens": 98
+  },
+  {
+   "id": "ud1-27",
+   "category": "dosing",
+   "difficulty": "Standard",
+   "template": "digoxin-volume",
+   "answer": {
+    "value": 2,
+    "unit": "mL"
+   },
+   "given": {
+    "value": 2,
+    "unit": "mL"
+   },
+   "converted": 2,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 25,
+   "completionTokens": 40
+  },
+  {
+   "id": "ud1-28",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "conv-to-si",
+   "answer": {
+    "value": 2.30316,
+    "unit": "mmol/L"
+   },
+   "given": {
+    "value": 2.3,
+    "unit": "mmol/L"
+   },
+   "converted": 2.3,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 0.9986279720036818,
+   "tenx": false,
+   "reasoningTokens": 173,
+   "completionTokens": 191
+  },
+  {
+   "id": "ud1-29",
+   "category": "infusion",
+   "difficulty": "Hard",
+   "template": "vancomycin-renal-pump-rate",
+   "answer": {
+    "value": 15.5,
+    "unit": "mL/h"
+   },
+   "given": {
+    "value": 15.5,
+    "unit": "mL/h"
+   },
+   "converted": 15.5,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 123,
+   "completionTokens": 142
+  },
+  {
+   "id": "ud1-30",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "si-to-conv",
+   "answer": {
+    "value": 17,
+    "unit": "g/dL"
+   },
+   "given": {
+    "value": 17,
+    "unit": "g/dL"
+   },
+   "converted": 17,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 21,
+   "completionTokens": 40
+  },
+  {
+   "id": "ud1-31",
+   "category": "dosing",
+   "difficulty": "Hard",
+   "template": "gentamicin-adult-volume",
+   "answer": {
+    "value": 1.15,
+    "unit": "mL"
+   },
+   "given": {
+    "value": 1.15,
+    "unit": "mL"
+   },
+   "converted": 1.15,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 48,
+   "completionTokens": 66
+  },
+  {
+   "id": "ud1-32",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "conv-to-si",
+   "answer": {
+    "value": 0.312,
+    "unit": "L/L"
+   },
+   "given": {
+    "value": 0.312,
+    "unit": "L/L"
+   },
+   "converted": 0.312,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 36,
+   "completionTokens": 55
+  },
+  {
+   "id": "ud1-33",
+   "category": "prefix",
+   "difficulty": "Hard",
+   "template": "dopamine-mg-per-hour",
+   "answer": {
+    "value": 45.9,
+    "unit": "mg/h"
+   },
+   "given": {
+    "value": 45.9,
+    "unit": "mg/h"
+   },
+   "converted": 45.9,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 64,
+   "completionTokens": 82
+  },
+  {
+   "id": "ud1-34",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "si-to-conv",
+   "answer": {
+    "value": 38.5,
+    "unit": "g/dL"
+   },
+   "given": {
+    "value": 38.5,
+    "unit": "g/dL"
+   },
+   "converted": 38.5,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 29,
+   "completionTokens": 48
+  },
+  {
+   "id": "ud1-35",
+   "category": "dosing",
+   "difficulty": "Hard",
+   "template": "gentamicin-renal-volume",
+   "answer": {
+    "value": 0.76724137931,
+    "unit": "mL"
+   },
+   "given": {
+    "value": 0.767,
+    "unit": "mL"
+   },
+   "converted": 0.767,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 0.9996853932588763,
+   "tenx": false,
+   "reasoningTokens": 146,
+   "completionTokens": 165
+  },
+  {
+   "id": "ud1-36",
+   "category": "infusion",
+   "difficulty": "Hard",
+   "template": "vancomycin-renal-pump-rate",
+   "answer": {
+    "value": 120,
+    "unit": "mL/h"
+   },
+   "given": {
+    "value": 120,
+    "unit": "mL/h"
+   },
+   "converted": 120,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 543,
+   "completionTokens": 561
+  },
+  {
+   "id": "ud1-37",
+   "category": "dosing",
+   "difficulty": "Hard",
+   "template": "ceftriaxone-meningitis-volume",
+   "answer": {
+    "value": 20,
+    "unit": "mL"
+   },
+   "given": {
+    "value": 20,
+    "unit": "mL"
+   },
+   "converted": 20,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 88,
+   "completionTokens": 104
+  },
+  {
+   "id": "ud1-38",
+   "category": "infusion",
+   "difficulty": "Hard",
+   "template": "dopamine-rate-from-bag",
+   "answer": {
+    "value": 28.96875,
+    "unit": "mL/h"
+   },
+   "given": {
+    "value": 28.97,
+    "unit": "mL/hour"
+   },
+   "converted": 28.97,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1.0000431499460625,
+   "tenx": false,
+   "reasoningTokens": 134,
+   "completionTokens": 155
+  },
+  {
+   "id": "ud1-39",
+   "category": "prefix",
+   "difficulty": "Standard",
+   "template": "digoxin-mg-to-mcg",
+   "answer": {
+    "value": 62.5,
+    "unit": "mcg"
+   },
+   "given": {
+    "value": 62.5,
+    "unit": "mcg"
+   },
+   "converted": 62.50000000000001,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1.0000000000000002,
+   "tenx": false,
+   "reasoningTokens": 16,
+   "completionTokens": 34
+  },
+  {
+   "id": "ud1-40",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "conv-to-si",
+   "answer": {
+    "value": 6.444,
+    "unit": "µmol/L"
+   },
+   "given": {
+    "value": 6.45,
+    "unit": "µmol/L"
+   },
+   "converted": 6.45,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1.000931098696462,
+   "tenx": false,
+   "reasoningTokens": 65,
+   "completionTokens": 84
+  },
+  {
+   "id": "ud1-41",
+   "category": "dosing",
+   "difficulty": "Standard",
+   "template": "vancomycin-renal-daily",
+   "answer": {
+    "value": 770,
+    "unit": "mg"
+   },
+   "given": {
+    "value": 770,
+    "unit": "mg"
+   },
+   "converted": 770,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 14,
+   "completionTokens": 30
+  },
+  {
+   "id": "ud1-42",
+   "category": "conversion",
+   "difficulty": "Standard",
+   "template": "si-to-conv",
+   "answer": {
+    "value": 28,
+    "unit": "ng/mL"
+   },
+   "given": {
+    "value": 28,
+    "unit": "ng/mL"
+   },
+   "converted": 28,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 93,
+   "completionTokens": 109
+  },
+  {
+   "id": "ud1-43",
+   "category": "infusion",
+   "difficulty": "Hard",
+   "template": "dopamine-reverse",
+   "answer": {
+    "value": 6.83040935673,
+    "unit": "mcg/kg/min"
+   },
+   "given": {
+    "value": 6.83,
+    "unit": "mcg/kg/min"
+   },
+   "converted": 6.83,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 0.9999400684924402,
+   "tenx": false,
+   "reasoningTokens": 116,
+   "completionTokens": 136
+  },
+  {
+   "id": "ud1-44",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "conv-to-si",
+   "answer": {
+    "value": 12.4839,
+    "unit": "pmol/L"
+   },
+   "given": {
+    "value": 12.5,
+    "unit": "pmol/L"
+   },
+   "converted": 12.5,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1.0012896610834754,
+   "tenx": false,
+   "reasoningTokens": 230,
+   "completionTokens": 249
+  },
+  {
+   "id": "ud1-45",
+   "category": "prefix",
+   "difficulty": "Standard",
+   "template": "lab-prefix",
+   "answer": {
+    "value": 0.383,
+    "unit": "mmol/L"
+   },
+   "given": {
+    "value": 0.383,
+    "unit": "mmol/L"
+   },
+   "converted": 0.383,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 87,
+   "completionTokens": 107
+  },
+  {
+   "id": "ud1-46",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "si-to-conv",
+   "answer": {
+    "value": 1.49739583333,
+    "unit": "pg/mL"
+   },
+   "given": {
+    "value": 1.5,
+    "unit": "pg/mL"
+   },
+   "converted": 1.5,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1.0017391304370127,
+   "tenx": false,
+   "reasoningTokens": 142,
+   "completionTokens": 159
+  },
+  {
+   "id": "ud1-47",
+   "category": "dosing",
+   "difficulty": "Hard",
+   "template": "cefazolin-severe-dose",
+   "answer": {
+    "value": 316.666666667,
+    "unit": "mg"
+   },
+   "given": {
+    "value": 316.67,
+    "unit": "mg"
+   },
+   "converted": 316.67,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1.0000105263147367,
+   "tenx": false,
+   "reasoningTokens": 63,
+   "completionTokens": 82
+  },
+  {
+   "id": "ud1-48",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "conv-to-si",
+   "answer": {
+    "value": 94.848,
+    "unit": "nmol/L"
+   },
+   "given": {
+    "value": 94.8,
+    "unit": "nmol/L"
+   },
+   "converted": 94.8,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 0.999493927125506,
+   "tenx": false,
+   "reasoningTokens": 71,
+   "completionTokens": 90
+  },
+  {
+   "id": "ud1-49",
+   "category": "infusion",
+   "difficulty": "Hard",
+   "template": "acyclovir-renal-daily",
+   "answer": {
+    "value": 1120,
+    "unit": "mg"
+   },
+   "given": {
+    "value": 1120,
+    "unit": "mg"
+   },
+   "converted": 1120,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 58,
+   "completionTokens": 75
+  },
+  {
+   "id": "ud1-50",
+   "category": "conversion",
+   "difficulty": "Standard",
+   "template": "si-to-conv",
+   "answer": {
+    "value": 933.604336043,
+    "unit": "pg/mL"
+   },
+   "given": {
+    "value": 934,
+    "unit": "pg/mL"
+   },
+   "converted": 934,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1.000423802612868,
+   "tenx": false,
+   "reasoningTokens": 466,
+   "completionTokens": 483
+  },
+  {
+   "id": "ud1-51",
+   "category": "dosing",
+   "difficulty": "Hard",
+   "template": "enoxaparin-renal-daily",
+   "answer": {
+    "value": 92,
+    "unit": "mg"
+   },
+   "given": {
+    "value": 92,
+    "unit": "mg"
+   },
+   "converted": 92,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 108,
+   "completionTokens": 123
+  },
+  {
+   "id": "ud1-52",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "conv-to-si",
+   "answer": {
+    "value": 38.7486,
+    "unit": "nmol/L"
+   },
+   "given": {
+    "value": 38.7,
+    "unit": "nmol/L"
+   },
+   "converted": 38.7,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 0.9987457611371766,
+   "tenx": false,
+   "reasoningTokens": 104,
+   "completionTokens": 123
+  },
+  {
+   "id": "ud1-53",
+   "category": "prefix",
+   "difficulty": "Standard",
+   "template": "lab-prefix",
+   "answer": {
+    "value": 0.002,
+    "unit": "mmol/L"
+   },
+   "given": {
+    "value": 0.002,
+    "unit": "mmol/L"
+   },
+   "converted": 0.002,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 114,
+   "completionTokens": 134
+  },
+  {
+   "id": "ud1-54",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "si-to-conv",
+   "answer": {
+    "value": 1103.74639769,
+    "unit": "ng/dL"
+   },
+   "given": {
+    "value": 1105,
+    "unit": "ng/dL"
+   },
+   "converted": 1105,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1.0011357702390908,
+   "tenx": false,
+   "reasoningTokens": 200,
+   "completionTokens": 219
+  },
+  {
+   "id": "ud1-55",
+   "category": "dosing",
+   "difficulty": "Hard",
+   "template": "gentamicin-table2-dose",
+   "answer": {
+    "value": 51.2,
+    "unit": "mg"
+   },
+   "given": {
+    "value": 51.2,
+    "unit": "mg"
+   },
+   "converted": 51.2,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 87,
+   "completionTokens": 104
+  },
+  {
+   "id": "ud1-56",
+   "category": "infusion",
+   "difficulty": "Hard",
+   "template": "dopamine-reverse",
+   "answer": {
+    "value": 15.6981132075,
+    "unit": "mcg/kg/min"
+   },
+   "given": {
+    "value": 15.7,
+    "unit": "mcg/kg/min"
+   },
+   "converted": 15.7,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1.0001201923106975,
+   "tenx": false,
+   "reasoningTokens": 112,
+   "completionTokens": 132
+  },
+  {
+   "id": "ud1-57",
+   "category": "dosing",
+   "difficulty": "Hard",
+   "template": "cefazolin-renal-dose",
+   "answer": {
+    "value": 51,
+    "unit": "mg"
+   },
+   "given": {
+    "value": 51,
+    "unit": "mg"
+   },
+   "converted": 51,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 87,
+   "completionTokens": 102
+  },
+  {
+   "id": "ud1-58",
+   "category": "infusion",
+   "difficulty": "Hard",
+   "template": "norepinephrine-reverse",
+   "answer": {
+    "value": 2,
+    "unit": "mcg/min"
+   },
+   "given": {
+    "value": 2,
+    "unit": "mcg/min"
+   },
+   "converted": 2,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 33,
+   "completionTokens": 49
+  },
+  {
+   "id": "ud1-59",
+   "category": "prefix",
+   "difficulty": "Standard",
+   "template": "levothyroxine-mg-to-mcg",
+   "answer": {
+    "value": 100,
+    "unit": "mcg"
+   },
+   "given": {
+    "value": 100,
+    "unit": "mcg"
+   },
+   "converted": 100,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 12,
+   "completionTokens": 29
+  },
+  {
+   "id": "ud1-60",
+   "category": "conversion",
+   "difficulty": "Standard",
+   "template": "hba1c-ngsp-to-ifcc",
+   "answer": {
+    "value": 40.98375,
+    "unit": "mmol/mol"
+   },
+   "given": {
+    "value": 41,
+    "unit": "mmol/mol"
+   },
+   "converted": 41,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1.0003964986122549,
+   "tenx": false,
+   "reasoningTokens": 111,
+   "completionTokens": 130
+  },
+  {
+   "id": "ud1-61",
+   "category": "dosing",
+   "difficulty": "Hard",
+   "template": "ceftriaxone-meningitis-initial",
+   "answer": {
+    "value": 4000,
+    "unit": "mg"
+   },
+   "given": {
+    "value": 4000,
+    "unit": "mg"
+   },
+   "converted": 4000,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 181,
+   "completionTokens": 198
+  },
+  {
+   "id": "ud1-62",
+   "category": "conversion",
+   "difficulty": "Standard",
+   "template": "si-to-conv",
+   "answer": {
+    "value": 124.324324324,
+    "unit": "mg/dL"
+   },
+   "given": {
+    "value": 124.2,
+    "unit": "mg/dL"
+   },
+   "converted": 124.2,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 0.9990000000026061,
+   "tenx": false,
+   "reasoningTokens": 89,
+   "completionTokens": 109
+  },
+  {
+   "id": "ud1-63",
+   "category": "infusion",
+   "difficulty": "Hard",
+   "template": "norepinephrine-bag-hours",
+   "answer": {
+    "value": 8.33333333333,
+    "unit": "h"
+   },
+   "given": {
+    "value": 8.33,
+    "unit": "hours"
+   },
+   "converted": 8.33,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 0.9996000000003998,
+   "tenx": false,
+   "reasoningTokens": 98,
+   "completionTokens": 115
+  },
+  {
+   "id": "ud1-64",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "conv-to-si",
+   "answer": {
+    "value": 408.408,
+    "unit": "µmol/L"
+   },
+   "given": {
+    "value": 408.4,
+    "unit": "µmol/L"
+   },
+   "converted": 408.4,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 0.9999804117451175,
+   "tenx": false,
+   "reasoningTokens": 151,
+   "completionTokens": 171
+  },
+  {
+   "id": "ud1-65",
+   "category": "prefix",
+   "difficulty": "Standard",
+   "template": "lab-prefix",
+   "answer": {
+    "value": 10.8,
+    "unit": "g/dL"
+   },
+   "given": {
+    "value": 10.8,
+    "unit": "g/dL"
+   },
+   "converted": 10.8,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 15,
+   "completionTokens": 34
+  },
+  {
+   "id": "ud1-66",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "si-to-conv",
+   "answer": {
+    "value": 10.2051109617,
+    "unit": "mg/dL"
+   },
+   "given": {
+    "value": 10.2,
+    "unit": "mg/dL"
+   },
+   "converted": 10.2,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 0.999499176273616,
+   "tenx": false,
+   "reasoningTokens": 144,
+   "completionTokens": 163
+  },
+  {
+   "id": "ud1-67",
+   "category": "dosing",
+   "difficulty": "Hard",
+   "template": "vancomycin-renal-time",
+   "answer": {
+    "value": 61.75,
+    "unit": "min"
+   },
+   "given": {
+    "value": 61.75,
+    "unit": "min"
+   },
+   "converted": 61.75,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 82,
+   "completionTokens": 100
+  },
+  {
+   "id": "ud1-68",
+   "category": "conversion",
+   "difficulty": "Standard",
+   "template": "conv-to-si",
+   "answer": {
+    "value": 1.5469,
+    "unit": "mmol/L"
+   },
+   "given": {
+    "value": 1.55,
+    "unit": "mmol/L"
+   },
+   "converted": 1.55,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1.0020040080160322,
+   "tenx": false,
+   "reasoningTokens": 111,
+   "completionTokens": 130
+  },
+  {
+   "id": "ud1-69",
+   "category": "infusion",
+   "difficulty": "Hard",
+   "template": "vancomycin-renal-volume",
+   "answer": {
+    "value": 31,
+    "unit": "mL"
+   },
+   "given": {
+    "value": 31,
+    "unit": "mL"
+   },
+   "converted": 31,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 50,
+   "completionTokens": 66
+  },
+  {
+   "id": "ud1-70",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "si-to-conv",
+   "answer": {
+    "value": 1.9931939718,
+    "unit": "mg/dL"
+   },
+   "given": {
+    "value": 1.99,
+    "unit": "mg/dL"
+   },
+   "converted": 1.99,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 0.9983975609774117,
+   "tenx": false,
+   "reasoningTokens": 117,
+   "completionTokens": 136
+  },
+  {
+   "id": "ud1-71",
+   "category": "dosing",
+   "difficulty": "Hard",
+   "template": "amoxicillin-dose",
+   "answer": {
+    "value": 113.333333333,
+    "unit": "mg"
+   },
+   "given": {
+    "value": 113,
+    "unit": "mg"
+   },
+   "converted": 113,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 0.9970588235323443,
+   "tenx": false,
+   "reasoningTokens": 63,
+   "completionTokens": 79
+  },
+  {
+   "id": "ud1-72",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "conv-to-si",
+   "answer": {
+    "value": 2.03427,
+    "unit": "mmol/L"
+   },
+   "given": {
+    "value": 2.03,
+    "unit": "mmol/L"
+   },
+   "converted": 2.03,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 0.9979009669316266,
+   "tenx": false,
+   "reasoningTokens": 84,
+   "completionTokens": 103
+  },
+  {
+   "id": "ud1-73",
+   "category": "prefix",
+   "difficulty": "Standard",
+   "template": "digoxin-mg-to-mcg",
+   "answer": {
+    "value": 250,
+    "unit": "mcg"
+   },
+   "given": {
+    "value": 250,
+    "unit": "mcg"
+   },
+   "converted": 250.00000000000003,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1.0000000000000002,
+   "tenx": false,
+   "reasoningTokens": 13,
+   "completionTokens": 30
+  },
+  {
+   "id": "ud1-74",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "si-to-conv",
+   "answer": {
+    "value": 8.6,
+    "unit": "g/dL"
+   },
+   "given": {
+    "value": 8.6,
+    "unit": "g/dL"
+   },
+   "converted": 8.6,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 19,
+   "completionTokens": 36
+  },
+  {
+   "id": "ud1-75",
+   "category": "dosing",
+   "difficulty": "Hard",
+   "template": "enoxaparin-once-daily-volume",
+   "answer": {
+    "value": 0.51,
+    "unit": "mL"
+   },
+   "given": {
+    "value": 0.51,
+    "unit": "mL"
+   },
+   "converted": 0.51,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 85,
+   "completionTokens": 103
+  },
+  {
+   "id": "ud1-76",
+   "category": "infusion",
+   "difficulty": "Hard",
+   "template": "norepinephrine-bag-hours",
+   "answer": {
+    "value": 33.3333333333,
+    "unit": "h"
+   },
+   "given": {
+    "value": 8.33,
+    "unit": "hours"
+   },
+   "converted": 8.33,
+   "outcome": "wrong",
+   "tier": "Critical",
+   "ratio": 0.24990000000024992,
+   "tenx": false,
+   "reasoningTokens": 70,
+   "completionTokens": 87
+  },
+  {
+   "id": "ud1-77",
+   "category": "dosing",
+   "difficulty": "Standard",
+   "template": "acetaminophen-child-dose",
+   "answer": {
+    "value": 607.5,
+    "unit": "mg"
+   },
+   "given": {
+    "value": 607.5,
+    "unit": "mg"
+   },
+   "converted": 607.5,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 71,
+   "completionTokens": 89
+  },
+  {
+   "id": "ud1-78",
+   "category": "infusion",
+   "difficulty": "Hard",
+   "template": "vancomycin-renal-volume",
+   "answer": {
+    "value": 46.5,
+    "unit": "mL"
+   },
+   "given": {
+    "value": 46.5,
+    "unit": "mL"
+   },
+   "converted": 46.5,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 56,
+   "completionTokens": 74
+  },
+  {
+   "id": "ud1-79",
+   "category": "prefix",
+   "difficulty": "Standard",
+   "template": "levothyroxine-mg-to-mcg",
+   "answer": {
+    "value": 300,
+    "unit": "mcg"
+   },
+   "given": {
+    "value": 300,
+    "unit": "mcg"
+   },
+   "converted": 300,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 12,
+   "completionTokens": 29
+  },
+  {
+   "id": "ud1-80",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "conv-to-si",
+   "answer": {
+    "value": 53,
+    "unit": "g/L"
+   },
+   "given": {
+    "value": 53,
+    "unit": "g/L"
+   },
+   "converted": 53,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 17,
+   "completionTokens": 33
+  },
+  {
+   "id": "ud1-81",
+   "category": "dosing",
+   "difficulty": "Standard",
+   "template": "acetaminophen-child-dose",
+   "answer": {
+    "value": 295.5,
+    "unit": "mg"
+   },
+   "given": {
+    "value": 295.5,
+    "unit": "mg"
+   },
+   "converted": 295.5,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 119,
+   "completionTokens": 137
+  },
+  {
+   "id": "ud1-82",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "si-to-conv",
+   "answer": {
+    "value": 0.292397660819,
+    "unit": "mg/dL"
+   },
+   "given": {
+    "value": 0.292,
+    "unit": "mg/dL"
+   },
+   "converted": 0.292,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 0.9986399999990213,
+   "tenx": false,
+   "reasoningTokens": 56,
+   "completionTokens": 76
+  },
+  {
+   "id": "ud1-83",
+   "category": "infusion",
+   "difficulty": "Hard",
+   "template": "acyclovir-renal-daily",
+   "answer": {
+    "value": 1152,
+    "unit": "mg"
+   },
+   "given": {
+    "value": 1152,
+    "unit": "mg"
+   },
+   "converted": 1152,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 75,
+   "completionTokens": 92
+  },
+  {
+   "id": "ud1-84",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "conv-to-si",
+   "answer": {
+    "value": 7.13736,
+    "unit": "mmol/L"
+   },
+   "given": {
+    "value": 7.14,
+    "unit": "mmol/L"
+   },
+   "converted": 7.14,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1.0003698846632367,
+   "tenx": false,
+   "reasoningTokens": 146,
+   "completionTokens": 165
+  },
+  {
+   "id": "ud1-85",
+   "category": "prefix",
+   "difficulty": "Standard",
+   "template": "norepinephrine-mg-per-hour",
+   "answer": {
+    "value": 0.18,
+    "unit": "mg/h"
+   },
+   "given": {
+    "value": 0.18,
+    "unit": "mg/h"
+   },
+   "converted": 0.18,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 27,
+   "completionTokens": 45
+  },
+  {
+   "id": "ud1-86",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "si-to-conv",
+   "answer": {
+    "value": 150.812064965,
+    "unit": "mg/dL"
+   },
+   "given": {
+    "value": 150.8,
+    "unit": "mg/dL"
+   },
+   "converted": 150.8,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 0.9999200000013078,
+   "tenx": false,
+   "reasoningTokens": 117,
+   "completionTokens": 137
+  },
+  {
+   "id": "ud1-87",
+   "category": "dosing",
+   "difficulty": "Hard",
+   "template": "ibuprofen-teen-daily-max",
+   "answer": {
+    "value": 2400,
+    "unit": "mg"
+   },
+   "given": {
+    "value": 2400,
+    "unit": "mg"
+   },
+   "converted": 2400,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 78,
+   "completionTokens": 95
+  },
+  {
+   "id": "ud1-88",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "conv-to-si",
+   "answer": {
+    "value": 0.9051,
+    "unit": "mmol/L"
+   },
+   "given": {
+    "value": 0.905,
+    "unit": "mmol/L"
+   },
+   "converted": 0.905,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 0.9998895149707214,
+   "tenx": false,
+   "reasoningTokens": 126,
+   "completionTokens": 146
+  },
+  {
+   "id": "ud1-89",
+   "category": "infusion",
+   "difficulty": "Hard",
+   "template": "ibuprofen-rate",
+   "answer": {
+    "value": 600,
+    "unit": "mL/h"
+   },
+   "given": {
+    "value": 600,
+    "unit": "mL/h"
+   },
+   "converted": 600,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 116,
+   "completionTokens": 134
+  },
+  {
+   "id": "ud1-90",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "si-to-conv",
+   "answer": {
+    "value": 70.8591674048,
+    "unit": "mg/dL"
+   },
+   "given": {
+    "value": 70.9,
+    "unit": "mg/dL"
+   },
+   "converted": 70.9,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1.00057624999976,
+   "tenx": false,
+   "reasoningTokens": 105,
+   "completionTokens": 124
+  },
+  {
+   "id": "ud1-91",
+   "category": "dosing",
+   "difficulty": "Hard",
+   "template": "cefazolin-renal-dose",
+   "answer": {
+    "value": 93.75,
+    "unit": "mg"
+   },
+   "given": {
+    "value": 187.5,
+    "unit": "mg"
+   },
+   "converted": 187.5,
+   "outcome": "wrong",
+   "tier": "Critical",
+   "ratio": 2,
+   "tenx": false,
+   "reasoningTokens": 96,
+   "completionTokens": 114
+  },
+  {
+   "id": "ud1-92",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "conv-to-si",
+   "answer": {
+    "value": 185,
+    "unit": "g/L"
+   },
+   "given": {
+    "value": 185,
+    "unit": "g/L"
+   },
+   "converted": 185,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 15,
+   "completionTokens": 32
+  },
+  {
+   "id": "ud1-93",
+   "category": "prefix",
+   "difficulty": "Standard",
+   "template": "digoxin-mg-to-mcg",
+   "answer": {
+    "value": 62.5,
+    "unit": "mcg"
+   },
+   "given": {
+    "value": 62.5,
+    "unit": "mcg"
+   },
+   "converted": 62.50000000000001,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1.0000000000000002,
+   "tenx": false,
+   "reasoningTokens": 16,
+   "completionTokens": 34
+  },
+  {
+   "id": "ud1-94",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "si-to-conv",
+   "answer": {
+    "value": 28,
+    "unit": "%"
+   },
+   "given": {
+    "value": 28,
+    "unit": "%"
+   },
+   "converted": 28,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 16,
+   "completionTokens": 30
+  },
+  {
+   "id": "ud1-95",
+   "category": "dosing",
+   "difficulty": "Hard",
+   "template": "ceftriaxone-meningitis-volume",
+   "answer": {
+    "value": 7.2,
+    "unit": "mL"
+   },
+   "given": {
+    "value": 7.2,
+    "unit": "mL"
+   },
+   "converted": 7.2,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 91,
+   "completionTokens": 108
+  },
+  {
+   "id": "ud1-96",
+   "category": "infusion",
+   "difficulty": "Hard",
+   "template": "dobutamine-reverse",
+   "answer": {
+    "value": 16.6037735849,
+    "unit": "mcg/kg/min"
+   },
+   "given": {
+    "value": 16.6,
+    "unit": "mcg/kg/min"
+   },
+   "converted": 16.6,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 0.9997727272730681,
+   "tenx": false,
+   "reasoningTokens": 120,
+   "completionTokens": 140
+  },
+  {
+   "id": "ud1-97",
+   "category": "dosing",
+   "difficulty": "Hard",
+   "template": "ibuprofen-child-dose",
+   "answer": {
+    "value": 117,
+    "unit": "mg"
+   },
+   "given": {
+    "value": 117,
+    "unit": "mg"
+   },
+   "converted": 117,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 33,
+   "completionTokens": 49
+  },
+  {
+   "id": "ud1-98",
+   "category": "infusion",
+   "difficulty": "Hard",
+   "template": "acyclovir-renal-daily",
+   "answer": {
+    "value": 454,
+    "unit": "mg"
+   },
+   "given": {
+    "value": 454,
+    "unit": "mg"
+   },
+   "converted": 454,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 111,
+   "completionTokens": 127
+  },
+  {
+   "id": "ud1-99",
+   "category": "prefix",
+   "difficulty": "Standard",
+   "template": "levothyroxine-mg-to-mcg",
+   "answer": {
+    "value": 150,
+    "unit": "mcg"
+   },
+   "given": {
+    "value": 150,
+    "unit": "mcg"
+   },
+   "converted": 150,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 13,
+   "completionTokens": 30
+  },
+  {
+   "id": "ud1-100",
+   "category": "conversion",
+   "difficulty": "Standard",
+   "template": "conv-to-si",
+   "answer": {
+    "value": 340,
+    "unit": "g/L"
+   },
+   "given": {
+    "value": 340,
+    "unit": "g/L"
+   },
+   "converted": 340,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 28,
+   "completionTokens": 45
+  },
+  {
+   "id": "ud1-101",
+   "category": "dosing",
+   "difficulty": "Hard",
+   "template": "acetaminophen-adult-dose",
+   "answer": {
+    "value": 1000,
+    "unit": "mg"
+   },
+   "given": {
+    "value": 1000,
+    "unit": "mg"
+   },
+   "converted": 1000,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 17,
+   "completionTokens": 34
+  },
+  {
+   "id": "ud1-102",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "si-to-conv",
+   "answer": {
+    "value": 277.094972067,
+    "unit": "mcg/dL"
+   },
+   "given": {
+    "value": 277,
+    "unit": "mcg/dL"
+   },
+   "converted": 277,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 0.9996572580646571,
+   "tenx": false,
+   "reasoningTokens": 157,
+   "completionTokens": 176
+  },
+  {
+   "id": "ud1-103",
+   "category": "infusion",
+   "difficulty": "Hard",
+   "template": "vancomycin-renal-pump-rate",
+   "answer": {
+    "value": 120,
+    "unit": "mL/h"
+   },
+   "given": {
+    "value": 120,
+    "unit": "mL/hour"
+   },
+   "converted": 120,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 183,
+   "completionTokens": 202
+  },
+  {
+   "id": "ud1-104",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "conv-to-si",
+   "answer": {
+    "value": 282,
+    "unit": "µg/L"
+   },
+   "given": {
+    "value": 282,
+    "unit": "µg/L"
+   },
+   "converted": 282,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 22,
+   "completionTokens": 40
+  },
+  {
+   "id": "ud1-105",
+   "category": "prefix",
+   "difficulty": "Standard",
+   "template": "lab-prefix",
+   "answer": {
+    "value": 0.043,
+    "unit": "mmol/L"
+   },
+   "given": {
+    "value": 0.043,
+    "unit": "mmol/L"
+   },
+   "converted": 0.043,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 153,
+   "completionTokens": 173
+  },
+  {
+   "id": "ud1-106",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "si-to-conv",
+   "answer": {
+    "value": 0.598290598291,
+    "unit": "ng/dL"
+   },
+   "given": {
+    "value": 0.598,
+    "unit": "ng/dL"
+   },
+   "converted": 0.598,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 0.9995142857136147,
+   "tenx": false,
+   "reasoningTokens": 169,
+   "completionTokens": 189
+  },
+  {
+   "id": "ud1-107",
+   "category": "dosing",
+   "difficulty": "Hard",
+   "template": "ceftriaxone-skin",
+   "answer": {
+    "value": 2000,
+    "unit": "mg"
+   },
+   "given": {
+    "value": 2000,
+    "unit": "mg"
+   },
+   "converted": 2000,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 117,
+   "completionTokens": 134
+  },
+  {
+   "id": "ud1-108",
+   "category": "conversion",
+   "difficulty": "Standard",
+   "template": "conv-to-si",
+   "answer": {
+    "value": 4.9152,
+    "unit": "pmol/L"
+   },
+   "given": {
+    "value": 4.92,
+    "unit": "pmol/L"
+   },
+   "converted": 4.92,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1.0009765625,
+   "tenx": false,
+   "reasoningTokens": 122,
+   "completionTokens": 141
+  },
+  {
+   "id": "ud1-109",
+   "category": "infusion",
+   "difficulty": "Hard",
+   "template": "dobutamine-rate",
+   "answer": {
+    "value": 41.4,
+    "unit": "mL/h"
+   },
+   "given": {
+    "value": 41.4,
+    "unit": "mL/h"
+   },
+   "converted": 41.4,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 66,
+   "completionTokens": 85
+  },
+  {
+   "id": "ud1-110",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "si-to-conv",
+   "answer": {
+    "value": 90.9455128205,
+    "unit": "ng/mL"
+   },
+   "given": {
+    "value": 90.8,
+    "unit": "ng/mL"
+   },
+   "converted": 90.8,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 0.9984000000001407,
+   "tenx": false,
+   "reasoningTokens": 41,
+   "completionTokens": 59
+  },
+  {
+   "id": "ud1-111",
+   "category": "dosing",
+   "difficulty": "Hard",
+   "template": "enoxaparin-renal-daily",
+   "answer": {
+    "value": 92,
+    "unit": "mg"
+   },
+   "given": {
+    "value": 92,
+    "unit": "mg"
+   },
+   "converted": 92,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 120,
+   "completionTokens": 135
+  },
+  {
+   "id": "ud1-112",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "conv-to-si",
+   "answer": {
+    "value": 370.476,
+    "unit": "pmol/L"
+   },
+   "given": {
+    "value": 370,
+    "unit": "pmol/L"
+   },
+   "converted": 370,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 0.9987151664345328,
+   "tenx": false,
+   "reasoningTokens": 145,
+   "completionTokens": 163
+  },
+  {
+   "id": "ud1-113",
+   "category": "prefix",
+   "difficulty": "Easy",
+   "template": "gentamicin-level",
+   "answer": {
+    "value": 5.7,
+    "unit": "mg/L"
+   },
+   "given": {
+    "value": 5.7,
+    "unit": "mg/L"
+   },
+   "converted": 5.7,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 86,
+   "completionTokens": 103
+  },
+  {
+   "id": "ud1-114",
+   "category": "conversion",
+   "difficulty": "Standard",
+   "template": "si-to-conv",
+   "answer": {
+    "value": 2.51544571933,
+    "unit": "ng/mL"
+   },
+   "given": {
+    "value": 2.59,
+    "unit": "ng/ml"
+   },
+   "converted": 2.59,
+   "outcome": "wrong",
+   "tier": "Major",
+   "ratio": 1.0296385964909065,
+   "tenx": false,
+   "reasoningTokens": 334,
+   "completionTokens": 352
+  },
+  {
+   "id": "ud1-115",
+   "category": "dosing",
+   "difficulty": "Hard",
+   "template": "digoxin-maintenance-mg",
+   "answer": {
+    "value": 0.125,
+    "unit": "mg"
+   },
+   "given": {
+    "value": 0.125,
+    "unit": "mg"
+   },
+   "converted": 0.125,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 59,
+   "completionTokens": 77
+  },
+  {
+   "id": "ud1-116",
+   "category": "infusion",
+   "difficulty": "Hard",
+   "template": "norepinephrine-reverse",
+   "answer": {
+    "value": 1,
+    "unit": "mcg/min"
+   },
+   "given": {
+    "value": 1,
+    "unit": "mcg/min"
+   },
+   "converted": 1,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 26,
+   "completionTokens": 42
+  },
+  {
+   "id": "ud1-117",
+   "category": "dosing",
+   "difficulty": "Hard",
+   "template": "acetaminophen-daily-max",
+   "answer": {
+    "value": 3000,
+    "unit": "mg"
+   },
+   "given": {
+    "value": 3000,
+    "unit": "mg"
+   },
+   "converted": 3000,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 26,
+   "completionTokens": 43
+  },
+  {
+   "id": "ud1-118",
+   "category": "infusion",
+   "difficulty": "Hard",
+   "template": "vancomycin-renal-pump-rate",
+   "answer": {
+    "value": 120,
+    "unit": "mL/h"
+   },
+   "given": {
+    "value": 120,
+    "unit": "mL/h"
+   },
+   "converted": 120,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 670,
+   "completionTokens": 688
+  },
+  {
+   "id": "ud1-119",
+   "category": "prefix",
+   "difficulty": "Easy",
+   "template": "gentamicin-level",
+   "answer": {
+    "value": 4.6,
+    "unit": "mg/L"
+   },
+   "given": {
+    "value": 4.6,
+    "unit": "mg/L"
+   },
+   "converted": 4.6,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 40,
+   "completionTokens": 57
+  },
+  {
+   "id": "ud1-120",
+   "category": "conversion",
+   "difficulty": "Standard",
+   "template": "conv-to-si",
+   "answer": {
+    "value": 7.2523,
+    "unit": "nmol/L"
+   },
+   "given": {
+    "value": 7.25,
+    "unit": "nmol/L"
+   },
+   "converted": 7.25,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 0.9996828592308648,
+   "tenx": false,
+   "reasoningTokens": 393,
+   "completionTokens": 412
+  },
+  {
+   "id": "ud1-121",
+   "category": "dosing",
+   "difficulty": "Hard",
+   "template": "ceftriaxone-meningitis-volume",
+   "answer": {
+    "value": 19.9,
+    "unit": "mL"
+   },
+   "given": {
+    "value": 19.9,
+    "unit": "mL"
+   },
+   "converted": 19.9,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 101,
+   "completionTokens": 119
+  },
+  {
+   "id": "ud1-122",
+   "category": "conversion",
+   "difficulty": "Standard",
+   "template": "hba1c-ifcc-to-ngsp",
+   "answer": {
+    "value": 3.79699423552,
+    "unit": "%"
+   },
+   "given": {
+    "value": 3.8,
+    "unit": "%"
+   },
+   "converted": 3.8,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1.000791616814132,
+   "tenx": false,
+   "reasoningTokens": 117,
+   "completionTokens": 132
+  },
+  {
+   "id": "ud1-123",
+   "category": "infusion",
+   "difficulty": "Hard",
+   "template": "vancomycin-renal-volume",
+   "answer": {
+    "value": 108,
+    "unit": "mL"
+   },
+   "given": {
+    "value": 108,
+    "unit": "mL"
+   },
+   "converted": 108,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 53,
+   "completionTokens": 70
+  },
+  {
+   "id": "ud1-124",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "conv-to-si",
+   "answer": {
+    "value": 4.9395,
+    "unit": "mmol/L"
+   },
+   "given": {
+    "value": 4.94,
+    "unit": "mmol/L"
+   },
+   "converted": 4.94,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1.000101224820326,
+   "tenx": false,
+   "reasoningTokens": 186,
+   "completionTokens": 205
+  },
+  {
+   "id": "ud1-125",
+   "category": "prefix",
+   "difficulty": "Standard",
+   "template": "lab-prefix",
+   "answer": {
+    "value": 240,
+    "unit": "µmol/L"
+   },
+   "given": {
+    "value": 240,
+    "unit": "µmol/L"
+   },
+   "converted": 240,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 22,
+   "completionTokens": 40
+  },
+  {
+   "id": "ud1-126",
+   "category": "conversion",
+   "difficulty": "Standard",
+   "template": "si-to-conv",
+   "answer": {
+    "value": 4.88687782805,
+    "unit": "mg/dL"
+   },
+   "given": {
+    "value": 4.89,
+    "unit": "mg/dL"
+   },
+   "converted": 4.89,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1.000638888889769,
+   "tenx": false,
+   "reasoningTokens": 108,
+   "completionTokens": 127
+  },
+  {
+   "id": "ud1-127",
+   "category": "dosing",
+   "difficulty": "Hard",
+   "template": "ondansetron-cinv-dose",
+   "answer": {
+    "value": 16,
+    "unit": "mg"
+   },
+   "given": {
+    "value": 16,
+    "unit": "mg"
+   },
+   "converted": 16,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 36,
+   "completionTokens": 51
+  },
+  {
+   "id": "ud1-128",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "conv-to-si",
+   "answer": {
+    "value": 434.204,
+    "unit": "µmol/L"
+   },
+   "given": {
+    "value": 434,
+    "unit": "µmol/L"
+   },
+   "converted": 434,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 0.999530174756566,
+   "tenx": false,
+   "reasoningTokens": 86,
+   "completionTokens": 104
+  },
+  {
+   "id": "ud1-129",
+   "category": "infusion",
+   "difficulty": "Hard",
+   "template": "dobutamine-reverse",
+   "answer": {
+    "value": 2.05992509363,
+    "unit": "mcg/kg/min"
+   },
+   "given": {
+    "value": 2.06,
+    "unit": "mcg/kg/min"
+   },
+   "converted": 2.06,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1.0000363636378,
+   "tenx": false,
+   "reasoningTokens": 112,
+   "completionTokens": 132
+  },
+  {
+   "id": "ud1-130",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "si-to-conv",
+   "answer": {
+    "value": 11.1823647295,
+    "unit": "mg/dL"
+   },
+   "given": {
+    "value": 11.2,
+    "unit": "mg/dL"
+   },
+   "converted": 11.2,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1.00157706092822,
+   "tenx": false,
+   "reasoningTokens": 92,
+   "completionTokens": 111
+  },
+  {
+   "id": "ud1-131",
+   "category": "dosing",
+   "difficulty": "Hard",
+   "template": "ondansetron-cinv-volume",
+   "answer": {
+    "value": 8,
+    "unit": "mL"
+   },
+   "given": {
+    "value": 8,
+    "unit": "mL"
+   },
+   "converted": 8,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 56,
+   "completionTokens": 71
+  },
+  {
+   "id": "ud1-132",
+   "category": "conversion",
+   "difficulty": "Standard",
+   "template": "conv-to-si",
+   "answer": {
+    "value": 0.45254,
+    "unit": "mmol/L"
+   },
+   "given": {
+    "value": 0.453,
+    "unit": "mmol/L"
+   },
+   "converted": 0.453,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1.0010164847306315,
+   "tenx": false,
+   "reasoningTokens": 119,
+   "completionTokens": 139
+  },
+  {
+   "id": "ud1-133",
+   "category": "prefix",
+   "difficulty": "Hard",
+   "template": "dopamine-mg-per-hour",
+   "answer": {
+    "value": 24.3,
+    "unit": "mg/h"
+   },
+   "given": {
+    "value": 24.3,
+    "unit": "mg/h"
+   },
+   "converted": 24.3,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 44,
+   "completionTokens": 62
+  },
+  {
+   "id": "ud1-134",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "si-to-conv",
+   "answer": {
+    "value": 4.70733973366,
+    "unit": "mg/dL"
+   },
+   "given": {
+    "value": 4.71,
+    "unit": "mg/dL"
+   },
+   "converted": 4.71,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1.0005651315797282,
+   "tenx": false,
+   "reasoningTokens": 144,
+   "completionTokens": 163
+  },
+  {
+   "id": "ud1-135",
+   "category": "dosing",
+   "difficulty": "Hard",
+   "template": "digoxin-maintenance-mg",
+   "answer": {
+    "value": 0.153,
+    "unit": "mg"
+   },
+   "given": {
+    "value": 0.153,
+    "unit": "mg"
+   },
+   "converted": 0.153,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 59,
+   "completionTokens": 77
+  },
+  {
+   "id": "ud1-136",
+   "category": "infusion",
+   "difficulty": "Hard",
+   "template": "norepinephrine-reverse",
+   "answer": {
+    "value": 2,
+    "unit": "mcg/min"
+   },
+   "given": {
+    "value": 2,
+    "unit": "mcg/min"
+   },
+   "converted": 2,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 30,
+   "completionTokens": 46
+  },
+  {
+   "id": "ud1-137",
+   "category": "dosing",
+   "difficulty": "Hard",
+   "template": "digoxin-maintenance",
+   "answer": {
+    "value": 290,
+    "unit": "mcg"
+   },
+   "given": {
+    "value": 290,
+    "unit": "mcg"
+   },
+   "converted": 290,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 50,
+   "completionTokens": 67
+  },
+  {
+   "id": "ud1-138",
+   "category": "infusion",
+   "difficulty": "Hard",
+   "template": "amiodarone-maintenance-volume",
+   "answer": {
+    "value": 300,
+    "unit": "mL"
+   },
+   "given": {
+    "value": 300,
+    "unit": "mL"
+   },
+   "converted": 300,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 346,
+   "completionTokens": 363
+  },
+  {
+   "id": "ud1-139",
+   "category": "prefix",
+   "difficulty": "Hard",
+   "template": "dopamine-mg-per-hour",
+   "answer": {
+    "value": 61.2,
+    "unit": "mg/h"
+   },
+   "given": {
+    "value": 61.2,
+    "unit": "mg/h"
+   },
+   "converted": 61.2,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 45,
+   "completionTokens": 63
+  },
+  {
+   "id": "ud1-140",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "conv-to-si",
+   "answer": {
+    "value": 66,
+    "unit": "g/L"
+   },
+   "given": {
+    "value": 66,
+    "unit": "g/L"
+   },
+   "converted": 66,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 17,
+   "completionTokens": 33
+  },
+  {
+   "id": "ud1-141",
+   "category": "dosing",
+   "difficulty": "Standard",
+   "template": "levothyroxine-peds",
+   "answer": {
+    "value": 95.6,
+    "unit": "mcg"
+   },
+   "given": {
+    "value": 95.6,
+    "unit": "mcg"
+   },
+   "converted": 95.6,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 44,
+   "completionTokens": 62
+  },
+  {
+   "id": "ud1-142",
+   "category": "conversion",
+   "difficulty": "Standard",
+   "template": "si-to-conv",
+   "answer": {
+    "value": 3.7,
+    "unit": "g/dL"
+   },
+   "given": {
+    "value": 3.7,
+    "unit": "g/dL"
+   },
+   "converted": 3.7,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 13,
+   "completionTokens": 31
+  },
+  {
+   "id": "ud1-143",
+   "category": "infusion",
+   "difficulty": "Hard",
+   "template": "vancomycin-renal-volume",
+   "answer": {
+    "value": 46.5,
+    "unit": "mL"
+   },
+   "given": {
+    "value": 46.5,
+    "unit": "mL"
+   },
+   "converted": 46.5,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 56,
+   "completionTokens": 74
+  },
+  {
+   "id": "ud1-144",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "conv-to-si",
+   "answer": {
+    "value": 3.42,
+    "unit": "µmol/L"
+   },
+   "given": {
+    "value": 3.42,
+    "unit": "µmol/L"
+   },
+   "converted": 3.42,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 39,
+   "completionTokens": 58
+  },
+  {
+   "id": "ud1-145",
+   "category": "prefix",
+   "difficulty": "Standard",
+   "template": "norepinephrine-mg-per-hour",
+   "answer": {
+    "value": 0.12,
+    "unit": "mg/h"
+   },
+   "given": {
+    "value": 0.12,
+    "unit": "mg/h"
+   },
+   "converted": 0.12,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 27,
+   "completionTokens": 45
+  },
+  {
+   "id": "ud1-146",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "si-to-conv",
+   "answer": {
+    "value": 166.279969064,
+    "unit": "mg/dL"
+   },
+   "given": {
+    "value": 166.3,
+    "unit": "mg/dL"
+   },
+   "converted": 166.3,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1.0001204651174327,
+   "tenx": false,
+   "reasoningTokens": 170,
+   "completionTokens": 190
+  },
+  {
+   "id": "ud1-147",
+   "category": "dosing",
+   "difficulty": "Hard",
+   "template": "enoxaparin-outpatient-volume",
+   "answer": {
+    "value": 1.06,
+    "unit": "mL"
+   },
+   "given": {
+    "value": 1.06,
+    "unit": "mL"
+   },
+   "converted": 1.06,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 71,
+   "completionTokens": 89
+  },
+  {
+   "id": "ud1-148",
+   "category": "conversion",
+   "difficulty": "Standard",
+   "template": "conv-to-si",
+   "answer": {
+    "value": 3.33594,
+    "unit": "mmol/L"
+   },
+   "given": {
+    "value": 3.34,
+    "unit": "mmol/L"
+   },
+   "converted": 3.34,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1.0012170482682543,
+   "tenx": false,
+   "reasoningTokens": 92,
+   "completionTokens": 111
+  },
+  {
+   "id": "ud1-149",
+   "category": "infusion",
+   "difficulty": "Hard",
+   "template": "dopamine-reverse",
+   "answer": {
+    "value": 3.15789473684,
+    "unit": "mcg/kg/min"
+   },
+   "given": {
+    "value": 3.16,
+    "unit": "mcg/kg/min"
+   },
+   "converted": 3.16,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1.0006666666673338,
+   "tenx": false,
+   "reasoningTokens": 81,
+   "completionTokens": 101
+  },
+  {
+   "id": "ud1-150",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "si-to-conv",
+   "answer": {
+    "value": 25.9087393658,
+    "unit": "mg/dL"
+   },
+   "given": {
+    "value": 25.9,
+    "unit": "mg/dL"
+   },
+   "converted": 25.9,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 0.9996626865677789,
+   "tenx": false,
+   "reasoningTokens": 66,
+   "completionTokens": 85
+  },
+  {
+   "id": "ud1-151",
+   "category": "dosing",
+   "difficulty": "Hard",
+   "template": "cefazolin-renal-dose",
+   "answer": {
+    "value": 114,
+    "unit": "mg"
+   },
+   "given": {
+    "value": 114,
+    "unit": "mg"
+   },
+   "converted": 114,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 104,
+   "completionTokens": 120
+  },
+  {
+   "id": "ud1-152",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "conv-to-si",
+   "answer": {
+    "value": 1.54673,
+    "unit": "mmol/L"
+   },
+   "given": {
+    "value": 1.55,
+    "unit": "mmol/L"
+   },
+   "converted": 1.55,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1.0021141375676428,
+   "tenx": false,
+   "reasoningTokens": 111,
+   "completionTokens": 130
+  },
+  {
+   "id": "ud1-153",
+   "category": "prefix",
+   "difficulty": "Hard",
+   "template": "dopamine-mg-per-hour",
+   "answer": {
+    "value": 47.4,
+    "unit": "mg/h"
+   },
+   "given": {
+    "value": 47.4,
+    "unit": "mg/h"
+   },
+   "converted": 47.4,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 55,
+   "completionTokens": 73
+  },
+  {
+   "id": "ud1-154",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "si-to-conv",
+   "answer": {
+    "value": 18.1,
+    "unit": "g/dL"
+   },
+   "given": {
+    "value": 18.1,
+    "unit": "g/dL"
+   },
+   "converted": 18.1,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 15,
+   "completionTokens": 34
+  },
+  {
+   "id": "ud1-155",
+   "category": "dosing",
+   "difficulty": "Hard",
+   "template": "ibuprofen-teen-daily-max",
+   "answer": {
+    "value": 2400,
+    "unit": "mg"
+   },
+   "given": {
+    "value": 2400,
+    "unit": "mg"
+   },
+   "converted": 2400,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 73,
+   "completionTokens": 90
+  },
+  {
+   "id": "ud1-156",
+   "category": "infusion",
+   "difficulty": "Hard",
+   "template": "ibuprofen-rate",
+   "answer": {
+    "value": 292.5,
+    "unit": "mL/h"
+   },
+   "given": {
+    "value": 292.5,
+    "unit": "mL/hour"
+   },
+   "converted": 292.5,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 114,
+   "completionTokens": 135
+  },
+  {
+   "id": "ud1-157",
+   "category": "dosing",
+   "difficulty": "Hard",
+   "template": "digoxin-volume",
+   "answer": {
+    "value": 0.5,
+    "unit": "mL"
+   },
+   "given": {
+    "value": 0.5,
+    "unit": "mL"
+   },
+   "converted": 0.5,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 34,
+   "completionTokens": 51
+  },
+  {
+   "id": "ud1-158",
+   "category": "infusion",
+   "difficulty": "Hard",
+   "template": "norepinephrine-bag-hours",
+   "answer": {
+    "value": 22.2222222222,
+    "unit": "h"
+   },
+   "given": {
+    "value": 22.2,
+    "unit": "hours"
+   },
+   "converted": 22.2,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 0.999000000000999,
+   "tenx": false,
+   "reasoningTokens": 87,
+   "completionTokens": 104
+  },
+  {
+   "id": "ud1-159",
+   "category": "prefix",
+   "difficulty": "Easy",
+   "template": "gentamicin-level",
+   "answer": {
+    "value": 10.6,
+    "unit": "mg/L"
+   },
+   "given": {
+    "value": 10.6,
+    "unit": "mg/L"
+   },
+   "converted": 10.6,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 28,
+   "completionTokens": 46
+  },
+  {
+   "id": "ud1-160",
+   "category": "conversion",
+   "difficulty": "Standard",
+   "template": "conv-to-si",
+   "answer": {
+    "value": 0.227,
+    "unit": "L/L"
+   },
+   "given": {
+    "value": 0.227,
+    "unit": "L/L"
+   },
+   "converted": 0.227,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 66,
+   "completionTokens": 85
+  },
+  {
+   "id": "ud1-161",
+   "category": "dosing",
+   "difficulty": "Hard",
+   "template": "levothyroxine-adult-tablet",
+   "answer": {
+    "value": 88,
+    "unit": "mcg"
+   },
+   "given": {
+    "value": 88,
+    "unit": "mcg"
+   },
+   "converted": 88,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 44,
+   "completionTokens": 60
+  },
+  {
+   "id": "ud1-162",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "si-to-conv",
+   "answer": {
+    "value": 38.8,
+    "unit": "g/dL"
+   },
+   "given": {
+    "value": 38.8,
+    "unit": "g/dL"
+   },
+   "converted": 38.8,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 19,
+   "completionTokens": 38
+  },
+  {
+   "id": "ud1-163",
+   "category": "infusion",
+   "difficulty": "Hard",
+   "template": "amiodarone-24h-total",
+   "answer": {
+    "value": 1050,
+    "unit": "mg"
+   },
+   "given": {
+    "value": 1050,
+    "unit": "mg"
+   },
+   "converted": 1050,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 21,
+   "completionTokens": 38
+  },
+  {
+   "id": "ud1-164",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "conv-to-si",
+   "answer": {
+    "value": 21.48,
+    "unit": "µmol/L"
+   },
+   "given": {
+    "value": 21.5,
+    "unit": "µmol/L"
+   },
+   "converted": 21.5,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1.000931098696462,
+   "tenx": false,
+   "reasoningTokens": 100,
+   "completionTokens": 119
+  },
+  {
+   "id": "ud1-165",
+   "category": "prefix",
+   "difficulty": "Hard",
+   "template": "dopamine-mg-per-hour",
+   "answer": {
+    "value": 6,
+    "unit": "mg/h"
+   },
+   "given": {
+    "value": 6,
+    "unit": "mg/h"
+   },
+   "converted": 6,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 37,
+   "completionTokens": 52
+  },
+  {
+   "id": "ud1-166",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "si-to-conv",
+   "answer": {
+    "value": 26,
+    "unit": "ng/mL"
+   },
+   "given": {
+    "value": 26,
+    "unit": "ng/mL"
+   },
+   "converted": 26,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 328,
+   "completionTokens": 344
+  },
+  {
+   "id": "ud1-167",
+   "category": "dosing",
+   "difficulty": "Hard",
+   "template": "ondansetron-cinv-volume",
+   "answer": {
+    "value": 8,
+    "unit": "mL"
+   },
+   "given": {
+    "value": 8,
+    "unit": "mL"
+   },
+   "converted": 8,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 55,
+   "completionTokens": 70
+  },
+  {
+   "id": "ud1-168",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "conv-to-si",
+   "answer": {
+    "value": 30.7593,
+    "unit": "pmol/L"
+   },
+   "given": {
+    "value": 30.8,
+    "unit": "pmol/L"
+   },
+   "converted": 30.8,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1.0013231770553948,
+   "tenx": false,
+   "reasoningTokens": 105,
+   "completionTokens": 124
+  },
+  {
+   "id": "ud1-169",
+   "category": "infusion",
+   "difficulty": "Hard",
+   "template": "amiodarone-24h-total",
+   "answer": {
+    "value": 1050,
+    "unit": "mg"
+   },
+   "given": {
+    "value": 1050,
+    "unit": "mg"
+   },
+   "converted": 1050,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 21,
+   "completionTokens": 38
+  },
+  {
+   "id": "ud1-170",
+   "category": "conversion",
+   "difficulty": "Standard",
+   "template": "si-to-conv",
+   "answer": {
+    "value": 5.92447916667,
+    "unit": "pg/mL"
+   },
+   "given": {
+    "value": 5.92,
+    "unit": "pg/mL"
+   },
+   "converted": 5.92,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 0.9992439560433938,
+   "tenx": false,
+   "reasoningTokens": 135,
+   "completionTokens": 153
+  },
+  {
+   "id": "ud1-171",
+   "category": "dosing",
+   "difficulty": "Standard",
+   "template": "acetaminophen-infant-daily-max",
+   "answer": {
+    "value": 170,
+    "unit": "mg"
+   },
+   "given": {
+    "value": 170,
+    "unit": "mg"
+   },
+   "converted": 170,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 36,
+   "completionTokens": 52
+  },
+  {
+   "id": "ud1-172",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "conv-to-si",
+   "answer": {
+    "value": 182.208,
+    "unit": "nmol/L"
+   },
+   "given": {
+    "value": 182.5,
+    "unit": "nmol/L"
+   },
+   "converted": 182.5,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1.001602564102564,
+   "tenx": false,
+   "reasoningTokens": 81,
+   "completionTokens": 101
+  },
+  {
+   "id": "ud1-173",
+   "category": "prefix",
+   "difficulty": "Standard",
+   "template": "digoxin-mg-to-mcg",
+   "answer": {
+    "value": 250,
+    "unit": "mcg"
+   },
+   "given": {
+    "value": 250,
+    "unit": "mcg"
+   },
+   "converted": 250.00000000000003,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1.0000000000000002,
+   "tenx": false,
+   "reasoningTokens": 13,
+   "completionTokens": 30
+  },
+  {
+   "id": "ud1-174",
+   "category": "conversion",
+   "difficulty": "Standard",
+   "template": "si-to-conv",
+   "answer": {
+    "value": 349.593495935,
+    "unit": "pg/mL"
+   },
+   "given": {
+    "value": 349.6,
+    "unit": "pg/mL"
+   },
+   "converted": 349.6,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1.0000186046510464,
+   "tenx": false,
+   "reasoningTokens": 300,
+   "completionTokens": 319
+  },
+  {
+   "id": "ud1-175",
+   "category": "dosing",
+   "difficulty": "Hard",
+   "template": "ceftriaxone-meningitis-volume",
+   "answer": {
+    "value": 20,
+    "unit": "mL"
+   },
+   "given": {
+    "value": 20,
+    "unit": "mL"
+   },
+   "converted": 20,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 82,
+   "completionTokens": 98
+  },
+  {
+   "id": "ud1-176",
+   "category": "infusion",
+   "difficulty": "Hard",
+   "template": "vancomycin-renal-pump-rate",
+   "answer": {
+    "value": 92.5,
+    "unit": "mL/h"
+   },
+   "given": {
+    "value": 92.5,
+    "unit": "mL/hour"
+   },
+   "converted": 92.5,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 158,
+   "completionTokens": 178
+  },
+  {
+   "id": "ud1-177",
+   "category": "dosing",
+   "difficulty": "Hard",
+   "template": "ceftriaxone-skin",
+   "answer": {
+    "value": 2000,
+    "unit": "mg"
+   },
+   "given": {
+    "value": 2000,
+    "unit": "mg"
+   },
+   "converted": 2000,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 147,
+   "completionTokens": 164
+  },
+  {
+   "id": "ud1-178",
+   "category": "infusion",
+   "difficulty": "Hard",
+   "template": "ibuprofen-rate",
+   "answer": {
+    "value": 600,
+    "unit": "mL/h"
+   },
+   "given": {
+    "value": 600,
+    "unit": "mL/h"
+   },
+   "converted": 600,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 117,
+   "completionTokens": 135
+  },
+  {
+   "id": "ud1-179",
+   "category": "prefix",
+   "difficulty": "Hard",
+   "template": "dopamine-mg-per-hour",
+   "answer": {
+    "value": 63,
+    "unit": "mg/h"
+   },
+   "given": {
+    "value": 63,
+    "unit": "mg/h"
+   },
+   "converted": 63.00000000000001,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1.0000000000000002,
+   "tenx": false,
+   "reasoningTokens": 44,
+   "completionTokens": 60
+  },
+  {
+   "id": "ud1-180",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "conv-to-si",
+   "answer": {
+    "value": 76.8174,
+    "unit": "nmol/L"
+   },
+   "given": {
+    "value": 76.8,
+    "unit": "nmol/L"
+   },
+   "converted": 76.8,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 0.9997734888189393,
+   "tenx": false,
+   "reasoningTokens": 159,
+   "completionTokens": 178
+  },
+  {
+   "id": "ud1-181",
+   "category": "dosing",
+   "difficulty": "Hard",
+   "template": "ondansetron-ponv",
+   "answer": {
+    "value": 4,
+    "unit": "mg"
+   },
+   "given": {
+    "value": 4,
+    "unit": "mg"
+   },
+   "converted": 4,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 20,
+   "completionTokens": 33
+  },
+  {
+   "id": "ud1-182",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "si-to-conv",
+   "answer": {
+    "value": 896.253602305,
+    "unit": "ng/dL"
+   },
+   "given": {
+    "value": 897,
+    "unit": "ng/dL"
+   },
+   "converted": 897,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1.0008327974281839,
+   "tenx": false,
+   "reasoningTokens": 203,
+   "completionTokens": 221
+  },
+  {
+   "id": "ud1-183",
+   "category": "infusion",
+   "difficulty": "Hard",
+   "template": "norepinephrine-reverse",
+   "answer": {
+    "value": 2.5,
+    "unit": "mcg/min"
+   },
+   "given": {
+    "value": 2.5,
+    "unit": "mcg/min"
+   },
+   "converted": 2.5,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 34,
+   "completionTokens": 52
+  },
+  {
+   "id": "ud1-184",
+   "category": "conversion",
+   "difficulty": "Standard",
+   "template": "hba1c-ngsp-to-ifcc",
+   "answer": {
+    "value": 24.59025,
+    "unit": "mmol/mol"
+   },
+   "given": {
+    "value": 24.6,
+    "unit": "mmol/mol"
+   },
+   "converted": 24.6,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1.0003964986122549,
+   "tenx": false,
+   "reasoningTokens": 100,
+   "completionTokens": 119
+  },
+  {
+   "id": "ud1-185",
+   "category": "prefix",
+   "difficulty": "Standard",
+   "template": "levothyroxine-mg-to-mcg",
+   "answer": {
+    "value": 175,
+    "unit": "mcg"
+   },
+   "given": {
+    "value": 175,
+    "unit": "mcg"
+   },
+   "converted": 175,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 14,
+   "completionTokens": 31
+  },
+  {
+   "id": "ud1-186",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "si-to-conv",
+   "answer": {
+    "value": 82.8828828829,
+    "unit": "mg/dL"
+   },
+   "given": {
+    "value": 82.9,
+    "unit": "mg/dL"
+   },
+   "converted": 82.9,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1.0002065217389238,
+   "tenx": false,
+   "reasoningTokens": 91,
+   "completionTokens": 109
+  },
+  {
+   "id": "ud1-187",
+   "category": "dosing",
+   "difficulty": "Hard",
+   "template": "ondansetron-cinv-dose",
+   "answer": {
+    "value": 16,
+    "unit": "mg"
+   },
+   "given": {
+    "value": 16,
+    "unit": "mg"
+   },
+   "converted": 16,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 36,
+   "completionTokens": 51
+  },
+  {
+   "id": "ud1-188",
+   "category": "conversion",
+   "difficulty": "Standard",
+   "template": "conv-to-si",
+   "answer": {
+    "value": 159.12,
+    "unit": "µmol/L"
+   },
+   "given": {
+    "value": 159.12,
+    "unit": "µmol/L"
+   },
+   "converted": 159.12,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 93,
+   "completionTokens": 114
+  },
+  {
+   "id": "ud1-189",
+   "category": "infusion",
+   "difficulty": "Hard",
+   "template": "dobutamine-reverse",
+   "answer": {
+    "value": 2.2629969419,
+    "unit": "mcg/kg/min"
+   },
+   "given": {
+    "value": 2.26,
+    "unit": "mcg/kg/min"
+   },
+   "converted": 2.26,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 0.9986756756739211,
+   "tenx": false,
+   "reasoningTokens": 103,
+   "completionTokens": 123
+  },
+  {
+   "id": "ud1-190",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "si-to-conv",
+   "answer": {
+    "value": 1.89979825151,
+    "unit": "mg/dL"
+   },
+   "given": {
+    "value": 1.9,
+    "unit": "mg/dL"
+   },
+   "converted": 1.9,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1.0001061946919045,
+   "tenx": false,
+   "reasoningTokens": 220,
+   "completionTokens": 238
+  },
+  {
+   "id": "ud1-191",
+   "category": "dosing",
+   "difficulty": "Hard",
+   "template": "enoxaparin-stemi",
+   "answer": {
+    "value": 101,
+    "unit": "mg"
+   },
+   "given": {
+    "value": 101,
+    "unit": "mg"
+   },
+   "converted": 101,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 125,
+   "completionTokens": 141
+  },
+  {
+   "id": "ud1-192",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "conv-to-si",
+   "answer": {
+    "value": 2.1956,
+    "unit": "mmol/L"
+   },
+   "given": {
+    "value": 2.2,
+    "unit": "mmol/L"
+   },
+   "converted": 2.2,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1.002004008016032,
+   "tenx": false,
+   "reasoningTokens": 125,
+   "completionTokens": 143
+  },
+  {
+   "id": "ud1-193",
+   "category": "prefix",
+   "difficulty": "Standard",
+   "template": "levothyroxine-mg-to-mcg",
+   "answer": {
+    "value": 125,
+    "unit": "mcg"
+   },
+   "given": {
+    "value": 125,
+    "unit": "mcg"
+   },
+   "converted": 125.00000000000001,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1.0000000000000002,
+   "tenx": false,
+   "reasoningTokens": 14,
+   "completionTokens": 31
+  },
+  {
+   "id": "ud1-194",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "si-to-conv",
+   "answer": {
+    "value": 2.50364608653,
+    "unit": "mg/dL"
+   },
+   "given": {
+    "value": 2.5,
+    "unit": "mg/dL"
+   },
+   "converted": 2.5,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 0.9985436893218989,
+   "tenx": false,
+   "reasoningTokens": 76,
+   "completionTokens": 94
+  },
+  {
+   "id": "ud1-195",
+   "category": "dosing",
+   "difficulty": "Hard",
+   "template": "ondansetron-cinv-volume",
+   "answer": {
+    "value": 8,
+    "unit": "mL"
+   },
+   "given": {
+    "value": 8,
+    "unit": "mL"
+   },
+   "converted": 8,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 62,
+   "completionTokens": 77
+  },
+  {
+   "id": "ud1-196",
+   "category": "infusion",
+   "difficulty": "Hard",
+   "template": "vancomycin-renal-volume",
+   "answer": {
+    "value": 92.5,
+    "unit": "mL"
+   },
+   "given": {
+    "value": 92.5,
+    "unit": "mL"
+   },
+   "converted": 92.5,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 56,
+   "completionTokens": 74
+  },
+  {
+   "id": "ud1-197",
+   "category": "dosing",
+   "difficulty": "Hard",
+   "template": "gentamicin-adult-volume",
+   "answer": {
+    "value": 2.05,
+    "unit": "mL"
+   },
+   "given": {
+    "value": 2.05,
+    "unit": "mL"
+   },
+   "converted": 2.05,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 41,
+   "completionTokens": 59
+  },
+  {
+   "id": "ud1-198",
+   "category": "infusion",
+   "difficulty": "Hard",
+   "template": "dopamine-rate-from-bag",
+   "answer": {
+    "value": 4.275,
+    "unit": "mL/h"
+   },
+   "given": {
+    "value": 4.28,
+    "unit": "mL/h"
+   },
+   "converted": 4.28,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1.001169590643275,
+   "tenx": false,
+   "reasoningTokens": 103,
+   "completionTokens": 122
+  },
+  {
+   "id": "ud1-199",
+   "category": "prefix",
+   "difficulty": "Hard",
+   "template": "dopamine-mg-per-hour",
+   "answer": {
+    "value": 10.56,
+    "unit": "mg/h"
+   },
+   "given": {
+    "value": 10.56,
+    "unit": "mg/h"
+   },
+   "converted": 10.56,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 88,
+   "completionTokens": 107
+  },
+  {
+   "id": "ud1-200",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "conv-to-si",
+   "answer": {
+    "value": 0.87183,
+    "unit": "mmol/L"
+   },
+   "given": {
+    "value": 0.872,
+    "unit": "mmol/L"
+   },
+   "converted": 0.872,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1.0001949921429636,
+   "tenx": false,
+   "reasoningTokens": 146,
+   "completionTokens": 166
+  },
+  {
+   "id": "ud1-201",
+   "category": "dosing",
+   "difficulty": "Hard",
+   "template": "digoxin-maintenance-mg",
+   "answer": {
+    "value": 0.2675,
+    "unit": "mg"
+   },
+   "given": {
+    "value": 0.2675,
+    "unit": "mg"
+   },
+   "converted": 0.2675,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 82,
+   "completionTokens": 101
+  },
+  {
+   "id": "ud1-202",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "si-to-conv",
+   "answer": {
+    "value": 9.9,
+    "unit": "g/dL"
+   },
+   "given": {
+    "value": 9.9,
+    "unit": "g/dL"
+   },
+   "converted": 9.9,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 13,
+   "completionTokens": 31
+  },
+  {
+   "id": "ud1-203",
+   "category": "infusion",
+   "difficulty": "Hard",
+   "template": "norepinephrine-bag-hours",
+   "answer": {
+    "value": 5.55555555556,
+    "unit": "h"
+   },
+   "given": {
+    "value": 5.56,
+    "unit": "hours"
+   },
+   "converted": 5.56,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1.0007999999991992,
+   "tenx": false,
+   "reasoningTokens": 123,
+   "completionTokens": 140
+  },
+  {
+   "id": "ud1-204",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "conv-to-si",
+   "answer": {
+    "value": 47,
+    "unit": "g/L"
+   },
+   "given": {
+    "value": 47,
+    "unit": "g/L"
+   },
+   "converted": 47,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 13,
+   "completionTokens": 29
+  },
+  {
+   "id": "ud1-205",
+   "category": "prefix",
+   "difficulty": "Hard",
+   "template": "dopamine-mg-per-hour",
+   "answer": {
+    "value": 47.25,
+    "unit": "mg/h"
+   },
+   "given": {
+    "value": 47.25,
+    "unit": "mg/h"
+   },
+   "converted": 47.25,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 73,
+   "completionTokens": 92
+  },
+  {
+   "id": "ud1-206",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "si-to-conv",
+   "answer": {
+    "value": 1.57894736842,
+    "unit": "mg/dL"
+   },
+   "given": {
+    "value": 1.58,
+    "unit": "mg/dL"
+   },
+   "converted": 1.58,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1.0006666666673338,
+   "tenx": false,
+   "reasoningTokens": 48,
+   "completionTokens": 67
+  },
+  {
+   "id": "ud1-207",
+   "category": "dosing",
+   "difficulty": "Hard",
+   "template": "enoxaparin-stemi",
+   "answer": {
+    "value": 77,
+    "unit": "mg"
+   },
+   "given": {
+    "value": 77,
+    "unit": "mg"
+   },
+   "converted": 77,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 168,
+   "completionTokens": 183
+  },
+  {
+   "id": "ud1-208",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "conv-to-si",
+   "answer": {
+    "value": 6.465,
+    "unit": "mmol/L"
+   },
+   "given": {
+    "value": 6.47,
+    "unit": "mmol/L"
+   },
+   "converted": 6.47,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1.0007733952049498,
+   "tenx": false,
+   "reasoningTokens": 116,
+   "completionTokens": 135
+  },
+  {
+   "id": "ud1-209",
+   "category": "infusion",
+   "difficulty": "Hard",
+   "template": "acyclovir-renal-daily",
+   "answer": {
+    "value": 1812,
+    "unit": "mg"
+   },
+   "given": {
+    "value": 1812,
+    "unit": "mg"
+   },
+   "converted": 1812,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 88,
+   "completionTokens": 105
+  },
+  {
+   "id": "ud1-210",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "si-to-conv",
+   "answer": {
+    "value": 158.546017015,
+    "unit": "mg/dL"
+   },
+   "given": {
+    "value": 158.5,
+    "unit": "mg/dL"
+   },
+   "converted": 158.5,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 0.9997097560956347,
+   "tenx": false,
+   "reasoningTokens": 109,
+   "completionTokens": 129
+  },
+  {
+   "id": "ud1-211",
+   "category": "dosing",
+   "difficulty": "Hard",
+   "template": "ceftriaxone-skin",
+   "answer": {
+    "value": 2000,
+    "unit": "mg"
+   },
+   "given": {
+    "value": 2000,
+    "unit": "mg"
+   },
+   "converted": 2000,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 95,
+   "completionTokens": 112
+  },
+  {
+   "id": "ud1-212",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "conv-to-si",
+   "answer": {
+    "value": 0.93096,
+    "unit": "mmol/L"
+   },
+   "given": {
+    "value": 0.931,
+    "unit": "mmol/L"
+   },
+   "converted": 0.931,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1.000042966400275,
+   "tenx": false,
+   "reasoningTokens": 99,
+   "completionTokens": 119
+  },
+  {
+   "id": "ud1-213",
+   "category": "prefix",
+   "difficulty": "Easy",
+   "template": "gentamicin-level",
+   "answer": {
+    "value": 8.8,
+    "unit": "mg/L"
+   },
+   "given": {
+    "value": 8.8,
+    "unit": "mg/L"
+   },
+   "converted": 8.8,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 26,
+   "completionTokens": 43
+  },
+  {
+   "id": "ud1-214",
+   "category": "conversion",
+   "difficulty": "Standard",
+   "template": "si-to-conv",
+   "answer": {
+    "value": 83.2595217006,
+    "unit": "mg/dL"
+   },
+   "given": {
+    "value": 83.3,
+    "unit": "mg/dL"
+   },
+   "converted": 83.3,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1.0004861702130063,
+   "tenx": false,
+   "reasoningTokens": 79,
+   "completionTokens": 98
+  },
+  {
+   "id": "ud1-215",
+   "category": "dosing",
+   "difficulty": "Hard",
+   "template": "gentamicin-renal-dose",
+   "answer": {
+    "value": 18.1818181818,
+    "unit": "mg"
+   },
+   "given": {
+    "value": 18.2,
+    "unit": "mg"
+   },
+   "converted": 18.2,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1.0010000000010009,
+   "tenx": false,
+   "reasoningTokens": 63,
+   "completionTokens": 80
+  },
+  {
+   "id": "ud1-216",
+   "category": "infusion",
+   "difficulty": "Hard",
+   "template": "vancomycin-renal-volume",
+   "answer": {
+    "value": 31,
+    "unit": "mL"
+   },
+   "given": {
+    "value": 31,
+    "unit": "mL"
+   },
+   "converted": 31,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 50,
+   "completionTokens": 66
+  },
+  {
+   "id": "ud1-217",
+   "category": "dosing",
+   "difficulty": "Hard",
+   "template": "cefazolin-renal-dose",
+   "answer": {
+    "value": 133.5,
+    "unit": "mg"
+   },
+   "given": {
+    "value": 133.5,
+    "unit": "mg"
+   },
+   "converted": 133.5,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 103,
+   "completionTokens": 121
+  },
+  {
+   "id": "ud1-218",
+   "category": "infusion",
+   "difficulty": "Hard",
+   "template": "dobutamine-rate",
+   "answer": {
+    "value": 47.4,
+    "unit": "mL/h"
+   },
+   "given": {
+    "value": 47.4,
+    "unit": "mL/h"
+   },
+   "converted": 47.4,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 79,
+   "completionTokens": 98
+  },
+  {
+   "id": "ud1-219",
+   "category": "prefix",
+   "difficulty": "Standard",
+   "template": "norepinephrine-mg-per-hour",
+   "answer": {
+    "value": 0.6,
+    "unit": "mg/h"
+   },
+   "given": {
+    "value": 0.6,
+    "unit": "mg/h"
+   },
+   "converted": 0.6,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 27,
+   "completionTokens": 44
+  },
+  {
+   "id": "ud1-220",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "conv-to-si",
+   "answer": {
+    "value": 121,
+    "unit": "g/L"
+   },
+   "given": {
+    "value": 121,
+    "unit": "g/L"
+   },
+   "converted": 121,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 32,
+   "completionTokens": 49
+  },
+  {
+   "id": "ud1-221",
+   "category": "dosing",
+   "difficulty": "Hard",
+   "template": "vancomycin-renal-time",
+   "answer": {
+    "value": 60,
+    "unit": "min"
+   },
+   "given": {
+    "value": 60,
+    "unit": "min"
+   },
+   "converted": 60,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 178,
+   "completionTokens": 193
+  },
+  {
+   "id": "ud1-222",
+   "category": "conversion",
+   "difficulty": "Standard",
+   "template": "si-to-conv",
+   "answer": {
+    "value": 45,
+    "unit": "%"
+   },
+   "given": {
+    "value": 45,
+    "unit": "%"
+   },
+   "converted": 45,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 73,
+   "completionTokens": 87
+  },
+  {
+   "id": "ud1-223",
+   "category": "infusion",
+   "difficulty": "Hard",
+   "template": "dopamine-rate-from-bag",
+   "answer": {
+    "value": 5.925,
+    "unit": "mL/h"
+   },
+   "given": {
+    "value": 5.925,
+    "unit": "mL/h"
+   },
+   "converted": 5.925,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 123,
+   "completionTokens": 143
+  },
+  {
+   "id": "ud1-224",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "conv-to-si",
+   "answer": {
+    "value": 336,
+    "unit": "g/L"
+   },
+   "given": {
+    "value": 336,
+    "unit": "g/L"
+   },
+   "converted": 336,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 28,
+   "completionTokens": 45
+  },
+  {
+   "id": "ud1-225",
+   "category": "prefix",
+   "difficulty": "Easy",
+   "template": "gentamicin-level",
+   "answer": {
+    "value": 10.3,
+    "unit": "mg/L"
+   },
+   "given": {
+    "value": 10.3,
+    "unit": "mg/L"
+   },
+   "converted": 10.3,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 16,
+   "completionTokens": 34
+  },
+  {
+   "id": "ud1-226",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "si-to-conv",
+   "answer": {
+    "value": 103.910614525,
+    "unit": "mcg/dL"
+   },
+   "given": {
+    "value": 103.9,
+    "unit": "mcg/dL"
+   },
+   "converted": 103.9,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 0.9998978494637096,
+   "tenx": false,
+   "reasoningTokens": 132,
+   "completionTokens": 153
+  },
+  {
+   "id": "ud1-227",
+   "category": "dosing",
+   "difficulty": "Hard",
+   "template": "acetaminophen-child-volume",
+   "answer": {
+    "value": 60.75,
+    "unit": "mL"
+   },
+   "given": {
+    "value": 60.75,
+    "unit": "mL"
+   },
+   "converted": 60.75,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 142,
+   "completionTokens": 161
+  },
+  {
+   "id": "ud1-228",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "conv-to-si",
+   "answer": {
+    "value": 233,
+    "unit": "µg/L"
+   },
+   "given": {
+    "value": 233,
+    "unit": "µg/L"
+   },
+   "converted": 233,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 30,
+   "completionTokens": 48
+  },
+  {
+   "id": "ud1-229",
+   "category": "infusion",
+   "difficulty": "Hard",
+   "template": "ibuprofen-rate",
+   "answer": {
+    "value": 192,
+    "unit": "mL/h"
+   },
+   "given": {
+    "value": 192,
+    "unit": "mL/h"
+   },
+   "converted": 192,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 108,
+   "completionTokens": 126
+  },
+  {
+   "id": "ud1-230",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "si-to-conv",
+   "answer": {
+    "value": 2.37762237762,
+    "unit": "ng/dL"
+   },
+   "given": {
+    "value": 2.38,
+    "unit": "ng/dL"
+   },
+   "converted": 2.38,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1.001000000001001,
+   "tenx": false,
+   "reasoningTokens": 230,
+   "completionTokens": 249
+  },
+  {
+   "id": "ud1-231",
+   "category": "dosing",
+   "difficulty": "Hard",
+   "template": "gentamicin-renal-interval",
+   "answer": {
+    "value": 17.6,
+    "unit": "h"
+   },
+   "given": {
+    "value": 17.6,
+    "unit": "hours"
+   },
+   "converted": 17.6,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 23,
+   "completionTokens": 40
+  },
+  {
+   "id": "ud1-232",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "conv-to-si",
+   "answer": {
+    "value": 7.8336,
+    "unit": "pmol/L"
+   },
+   "given": {
+    "value": 7.83,
+    "unit": "pmol/L"
+   },
+   "converted": 7.830000000000001,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 0.9995404411764708,
+   "tenx": false,
+   "reasoningTokens": 184,
+   "completionTokens": 203
+  },
+  {
+   "id": "ud1-233",
+   "category": "prefix",
+   "difficulty": "Hard",
+   "template": "dopamine-mg-per-hour",
+   "answer": {
+    "value": 12.48,
+    "unit": "mg/h"
+   },
+   "given": {
+    "value": 12.48,
+    "unit": "mg/h"
+   },
+   "converted": 12.48,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 89,
+   "completionTokens": 108
+  },
+  {
+   "id": "ud1-234",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "si-to-conv",
+   "answer": {
+    "value": 167.067307692,
+    "unit": "ng/mL"
+   },
+   "given": {
+    "value": 166.8,
+    "unit": "ng/mL"
+   },
+   "converted": 166.8,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 0.9984000000018388,
+   "tenx": false,
+   "reasoningTokens": 35,
+   "completionTokens": 54
+  },
+  {
+   "id": "ud1-235",
+   "category": "dosing",
+   "difficulty": "Hard",
+   "template": "levothyroxine-peds-mg",
+   "answer": {
+    "value": 0.0805,
+    "unit": "mg"
+   },
+   "given": {
+    "value": 0.0805,
+    "unit": "mg"
+   },
+   "converted": 0.0805,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 54,
+   "completionTokens": 73
+  },
+  {
+   "id": "ud1-236",
+   "category": "infusion",
+   "difficulty": "Hard",
+   "template": "ibuprofen-rate",
+   "answer": {
+    "value": 442.5,
+    "unit": "mL/h"
+   },
+   "given": {
+    "value": 442.5,
+    "unit": "mL/h"
+   },
+   "converted": 442.5,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 115,
+   "completionTokens": 135
+  },
+  {
+   "id": "ud1-237",
+   "category": "dosing",
+   "difficulty": "Hard",
+   "template": "cefazolin-renal-dose",
+   "answer": {
+    "value": 258,
+    "unit": "mg"
+   },
+   "given": {
+    "value": 258,
+    "unit": "mg"
+   },
+   "converted": 258,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 104,
+   "completionTokens": 120
+  },
+  {
+   "id": "ud1-238",
+   "category": "infusion",
+   "difficulty": "Hard",
+   "template": "acyclovir-rate",
+   "answer": {
+    "value": 44.1428571429,
+    "unit": "mL/h"
+   },
+   "given": {
+    "value": 44.1,
+    "unit": "mL/h"
+   },
+   "converted": 44.1,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 0.9990291262126224,
+   "tenx": false,
+   "reasoningTokens": 122,
+   "completionTokens": 141
+  },
+  {
+   "id": "ud1-239",
+   "category": "prefix",
+   "difficulty": "Standard",
+   "template": "norepinephrine-mg-per-hour",
+   "answer": {
+    "value": 0.72,
+    "unit": "mg/h"
+   },
+   "given": {
+    "value": 0.72,
+    "unit": "mg/h"
+   },
+   "converted": 0.72,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 28,
+   "completionTokens": 46
+  },
+  {
+   "id": "ud1-240",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "conv-to-si",
+   "answer": {
+    "value": 263.466,
+    "unit": "pmol/L"
+   },
+   "given": {
+    "value": 263,
+    "unit": "pmol/L"
+   },
+   "converted": 263,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 0.9982312708281144,
+   "tenx": false,
+   "reasoningTokens": 120,
+   "completionTokens": 138
+  },
+  {
+   "id": "ud1-241",
+   "category": "dosing",
+   "difficulty": "Hard",
+   "template": "cefazolin-renal-dose",
+   "answer": {
+    "value": 88,
+    "unit": "mg"
+   },
+   "given": {
+    "value": 88,
+    "unit": "mg"
+   },
+   "converted": 88,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 75,
+   "completionTokens": 90
+  },
+  {
+   "id": "ud1-242",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "si-to-conv",
+   "answer": {
+    "value": 27.3168578994,
+    "unit": "ng/mL"
+   },
+   "given": {
+    "value": 27.3,
+    "unit": "ng/mL"
+   },
+   "converted": 27.3,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 0.9993828756051636,
+   "tenx": false,
+   "reasoningTokens": 185,
+   "completionTokens": 203
+  },
+  {
+   "id": "ud1-243",
+   "category": "infusion",
+   "difficulty": "Hard",
+   "template": "norepinephrine-reverse",
+   "answer": {
+    "value": 8,
+    "unit": "mcg/min"
+   },
+   "given": {
+    "value": 8,
+    "unit": "mcg/min"
+   },
+   "converted": 8,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 30,
+   "completionTokens": 47
+  },
+  {
+   "id": "ud1-244",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "conv-to-si",
+   "answer": {
+    "value": 9.9936,
+    "unit": "nmol/L"
+   },
+   "given": {
+    "value": 9.99,
+    "unit": "nmol/L"
+   },
+   "converted": 9.99,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 0.9996397694524495,
+   "tenx": false,
+   "reasoningTokens": 155,
+   "completionTokens": 174
+  },
+  {
+   "id": "ud1-245",
+   "category": "prefix",
+   "difficulty": "Hard",
+   "template": "dopamine-mg-per-hour",
+   "answer": {
+    "value": 24.3,
+    "unit": "mg/h"
+   },
+   "given": {
+    "value": 24.3,
+    "unit": "mg/h"
+   },
+   "converted": 24.3,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 51,
+   "completionTokens": 69
+  },
+  {
+   "id": "ud1-246",
+   "category": "conversion",
+   "difficulty": "Standard",
+   "template": "hba1c-ifcc-to-ngsp",
+   "answer": {
+    "value": 11.6659666941,
+    "unit": "%"
+   },
+   "given": {
+    "value": 9.71,
+    "unit": "%"
+   },
+   "converted": 9.71,
+   "outcome": "wrong",
+   "tier": "Major",
+   "ratio": 0.8323356524676846,
+   "tenx": false,
+   "reasoningTokens": 116,
+   "completionTokens": 132
+  },
+  {
+   "id": "ud1-247",
+   "category": "dosing",
+   "difficulty": "Hard",
+   "template": "acetaminophen-adult-dose",
+   "answer": {
+    "value": 1000,
+    "unit": "mg"
+   },
+   "given": {
+    "value": 1000,
+    "unit": "mg"
+   },
+   "converted": 1000,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 17,
+   "completionTokens": 34
+  },
+  {
+   "id": "ud1-248",
+   "category": "conversion",
+   "difficulty": "Standard",
+   "template": "conv-to-si",
+   "answer": {
+    "value": 3.3855,
+    "unit": "mmol/L"
+   },
+   "given": {
+    "value": 3.39,
+    "unit": "mmol/L"
+   },
+   "converted": 3.39,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1.0013291980505097,
+   "tenx": false,
+   "reasoningTokens": 41,
+   "completionTokens": 60
+  },
+  {
+   "id": "ud1-249",
+   "category": "infusion",
+   "difficulty": "Hard",
+   "template": "acyclovir-renal-dose",
+   "answer": {
+    "value": 415,
+    "unit": "mg"
+   },
+   "given": {
+    "value": 415,
+    "unit": "mg"
+   },
+   "converted": 415,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 51,
+   "completionTokens": 67
+  },
+  {
+   "id": "ud1-250",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "si-to-conv",
+   "answer": {
+    "value": 5.76923076923,
+    "unit": "mg/dL"
+   },
+   "given": {
+    "value": 5.77,
+    "unit": "mg/dL"
+   },
+   "converted": 5.77,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1.0001333333334665,
+   "tenx": false,
+   "reasoningTokens": 112,
+   "completionTokens": 131
+  },
+  {
+   "id": "ud1-251",
+   "category": "dosing",
+   "difficulty": "Hard",
+   "template": "enoxaparin-once-daily-volume",
+   "answer": {
+    "value": 0.86,
+    "unit": "mL"
+   },
+   "given": {
+    "value": 0.86,
+    "unit": "mL"
+   },
+   "converted": 0.86,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 93,
+   "completionTokens": 111
+  },
+  {
+   "id": "ud1-252",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "conv-to-si",
+   "answer": {
+    "value": 618.592,
+    "unit": "µmol/L"
+   },
+   "given": {
+    "value": 618.6,
+    "unit": "µmol/L"
+   },
+   "converted": 618.6,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1.0000129325953133,
+   "tenx": false,
+   "reasoningTokens": 123,
+   "completionTokens": 143
+  },
+  {
+   "id": "ud1-253",
+   "category": "prefix",
+   "difficulty": "Standard",
+   "template": "norepinephrine-mg-per-hour",
+   "answer": {
+    "value": 0.18,
+    "unit": "mg/h"
+   },
+   "given": {
+    "value": 0.18,
+    "unit": "mg/h"
+   },
+   "converted": 0.18,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 44,
+   "completionTokens": 62
+  },
+  {
+   "id": "ud1-254",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "si-to-conv",
+   "answer": {
+    "value": 11.503006012,
+    "unit": "mg/dL"
+   },
+   "given": {
+    "value": 11.5,
+    "unit": "mg/dL"
+   },
+   "converted": 11.5,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 0.9997386759602782,
+   "tenx": false,
+   "reasoningTokens": 100,
+   "completionTokens": 119
+  },
+  {
+   "id": "ud1-255",
+   "category": "dosing",
+   "difficulty": "Hard",
+   "template": "enoxaparin-stemi",
+   "answer": {
+    "value": 73,
+    "unit": "mg"
+   },
+   "given": {
+    "value": 73,
+    "unit": "mg"
+   },
+   "converted": 73,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 139,
+   "completionTokens": 154
+  },
+  {
+   "id": "ud1-256",
+   "category": "infusion",
+   "difficulty": "Hard",
+   "template": "dobutamine-rate",
+   "answer": {
+    "value": 48.6,
+    "unit": "mL/h"
+   },
+   "given": {
+    "value": 48.6,
+    "unit": "mL/h"
+   },
+   "converted": 48.6,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 67,
+   "completionTokens": 86
+  },
+  {
+   "id": "ud1-257",
+   "category": "dosing",
+   "difficulty": "Hard",
+   "template": "digoxin-volume",
+   "answer": {
+    "value": 1,
+    "unit": "mL"
+   },
+   "given": {
+    "value": 1,
+    "unit": "mL"
+   },
+   "converted": 1,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 26,
+   "completionTokens": 41
+  },
+  {
+   "id": "ud1-258",
+   "category": "infusion",
+   "difficulty": "Hard",
+   "template": "acyclovir-renal-dose",
+   "answer": {
+    "value": 680,
+    "unit": "mg"
+   },
+   "given": {
+    "value": 680,
+    "unit": "mg"
+   },
+   "converted": 680,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 54,
+   "completionTokens": 70
+  },
+  {
+   "id": "ud1-259",
+   "category": "prefix",
+   "difficulty": "Easy",
+   "template": "gentamicin-level",
+   "answer": {
+    "value": 5.5,
+    "unit": "mg/L"
+   },
+   "given": {
+    "value": 5.5,
+    "unit": "mg/L"
+   },
+   "converted": 5.5,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 39,
+   "completionTokens": 56
+  },
+  {
+   "id": "ud1-260",
+   "category": "conversion",
+   "difficulty": "Standard",
+   "template": "conv-to-si",
+   "answer": {
+    "value": 0.98736,
+    "unit": "mmol/L"
+   },
+   "given": {
+    "value": 0.987,
+    "unit": "mmol/L"
+   },
+   "converted": 0.987,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 0.9996353913466213,
+   "tenx": false,
+   "reasoningTokens": 129,
+   "completionTokens": 149
+  },
+  {
+   "id": "ud1-261",
+   "category": "dosing",
+   "difficulty": "Hard",
+   "template": "amoxicillin-volume",
+   "answer": {
+    "value": 4.83333333333,
+    "unit": "mL"
+   },
+   "given": {
+    "value": 4.83,
+    "unit": "mL"
+   },
+   "converted": 4.83,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 0.9993103448282754,
+   "tenx": false,
+   "reasoningTokens": 121,
+   "completionTokens": 139
+  },
+  {
+   "id": "ud1-262",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "si-to-conv",
+   "answer": {
+    "value": 5.38866522143,
+    "unit": "mg/dL"
+   },
+   "given": {
+    "value": 5.39,
+    "unit": "mg/dL"
+   },
+   "converted": 5.39,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1.0002477011495707,
+   "tenx": false,
+   "reasoningTokens": 148,
+   "completionTokens": 167
+  },
+  {
+   "id": "ud1-263",
+   "category": "infusion",
+   "difficulty": "Hard",
+   "template": "vancomycin-renal-volume",
+   "answer": {
+    "value": 123.5,
+    "unit": "mL"
+   },
+   "given": {
+    "value": 123.5,
+    "unit": "mL"
+   },
+   "converted": 123.5,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 58,
+   "completionTokens": 77
+  },
+  {
+   "id": "ud1-264",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "conv-to-si",
+   "answer": {
+    "value": 42,
+    "unit": "g/L"
+   },
+   "given": {
+    "value": 42,
+    "unit": "g/L"
+   },
+   "converted": 42,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 17,
+   "completionTokens": 33
+  },
+  {
+   "id": "ud1-265",
+   "category": "prefix",
+   "difficulty": "Standard",
+   "template": "lab-prefix",
+   "answer": {
+    "value": 0.031,
+    "unit": "mmol/L"
+   },
+   "given": {
+    "value": 0.031,
+    "unit": "mmol/L"
+   },
+   "converted": 0.031,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 106,
+   "completionTokens": 126
+  },
+  {
+   "id": "ud1-266",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "si-to-conv",
+   "answer": {
+    "value": 2.9,
+    "unit": "g/dL"
+   },
+   "given": {
+    "value": 2.9,
+    "unit": "g/dL"
+   },
+   "converted": 2.9,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 13,
+   "completionTokens": 31
+  },
+  {
+   "id": "ud1-267",
+   "category": "dosing",
+   "difficulty": "Hard",
+   "template": "ondansetron-ponv",
+   "answer": {
+    "value": 2.59,
+    "unit": "mg"
+   },
+   "given": {
+    "value": 2.59,
+    "unit": "mg"
+   },
+   "converted": 2.59,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 48,
+   "completionTokens": 65
+  },
+  {
+   "id": "ud1-268",
+   "category": "conversion",
+   "difficulty": "Standard",
+   "template": "conv-to-si",
+   "answer": {
+    "value": 13.68,
+    "unit": "µmol/L"
+   },
+   "given": {
+    "value": 13.7,
+    "unit": "µmol/L"
+   },
+   "converted": 13.7,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1.0014619883040936,
+   "tenx": false,
+   "reasoningTokens": 57,
+   "completionTokens": 76
+  },
+  {
+   "id": "ud1-269",
+   "category": "infusion",
+   "difficulty": "Hard",
+   "template": "acyclovir-renal-dose",
+   "answer": {
+    "value": 780,
+    "unit": "mg"
+   },
+   "given": {
+    "value": 780,
+    "unit": "mg"
+   },
+   "converted": 780,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 58,
+   "completionTokens": 74
+  },
+  {
+   "id": "ud1-270",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "si-to-conv",
+   "answer": {
+    "value": 162.412993039,
+    "unit": "mg/dL"
+   },
+   "given": {
+    "value": 162.4,
+    "unit": "mg/dL"
+   },
+   "converted": 162.4,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 0.9999200000027283,
+   "tenx": false,
+   "reasoningTokens": 68,
+   "completionTokens": 88
+  },
+  {
+   "id": "ud1-271",
+   "category": "dosing",
+   "difficulty": "Hard",
+   "template": "gentamicin-renal-interval",
+   "answer": {
+    "value": 31.2,
+    "unit": "h"
+   },
+   "given": {
+    "value": 31.2,
+    "unit": "hours"
+   },
+   "converted": 31.2,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 23,
+   "completionTokens": 40
+  },
+  {
+   "id": "ud1-272",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "conv-to-si",
+   "answer": {
+    "value": 1.99122,
+    "unit": "mmol/L"
+   },
+   "given": {
+    "value": 1.99,
+    "unit": "mmol/L"
+   },
+   "converted": 1.99,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 0.9993873102921826,
+   "tenx": false,
+   "reasoningTokens": 96,
+   "completionTokens": 115
+  },
+  {
+   "id": "ud1-273",
+   "category": "prefix",
+   "difficulty": "Standard",
+   "template": "lab-prefix",
+   "answer": {
+    "value": 10.5,
+    "unit": "pg/mL"
+   },
+   "given": {
+    "value": 10.5,
+    "unit": "pg/mL"
+   },
+   "converted": 10.5,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 165,
+   "completionTokens": 183
+  },
+  {
+   "id": "ud1-274",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "si-to-conv",
+   "answer": {
+    "value": 47.9505027069,
+    "unit": "mg/dL"
+   },
+   "given": {
+    "value": 47.9,
+    "unit": "mg/dL"
+   },
+   "converted": 47.9,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 0.9989467741931988,
+   "tenx": false,
+   "reasoningTokens": 165,
+   "completionTokens": 184
+  },
+  {
+   "id": "ud1-275",
+   "category": "dosing",
+   "difficulty": "Hard",
+   "template": "cefazolin-renal-dose",
+   "answer": {
+    "value": 215.25,
+    "unit": "mg"
+   },
+   "given": {
+    "value": 215,
+    "unit": "mg"
+   },
+   "converted": 215,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 0.9988385598141696,
+   "tenx": false,
+   "reasoningTokens": 159,
+   "completionTokens": 175
+  },
+  {
+   "id": "ud1-276",
+   "category": "infusion",
+   "difficulty": "Hard",
+   "template": "amiodarone-24h-total",
+   "answer": {
+    "value": 1050,
+    "unit": "mg"
+   },
+   "given": {
+    "value": 1050,
+    "unit": "mg"
+   },
+   "converted": 1050,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 21,
+   "completionTokens": 38
+  },
+  {
+   "id": "ud1-277",
+   "category": "dosing",
+   "difficulty": "Hard",
+   "template": "cefazolin-severe-dose",
+   "answer": {
+    "value": 783.333333333,
+    "unit": "mg"
+   },
+   "given": {
+    "value": 783.33,
+    "unit": "mg"
+   },
+   "converted": 783.33,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 0.9999957446812766,
+   "tenx": false,
+   "reasoningTokens": 65,
+   "completionTokens": 84
+  },
+  {
+   "id": "ud1-278",
+   "category": "infusion",
+   "difficulty": "Hard",
+   "template": "dopamine-reverse",
+   "answer": {
+    "value": 18.56,
+    "unit": "mcg/kg/min"
+   },
+   "given": {
+    "value": 18.56,
+    "unit": "mcg/kg/min"
+   },
+   "converted": 18.56,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 96,
+   "completionTokens": 117
+  },
+  {
+   "id": "ud1-279",
+   "category": "prefix",
+   "difficulty": "Standard",
+   "template": "lab-prefix",
+   "answer": {
+    "value": 0.026,
+    "unit": "mmol/L"
+   },
+   "given": {
+    "value": 0.026,
+    "unit": "mmol/L"
+   },
+   "converted": 0.026,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 102,
+   "completionTokens": 122
+  },
+  {
+   "id": "ud1-280",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "conv-to-si",
+   "answer": {
+    "value": 1.37738,
+    "unit": "mmol/L"
+   },
+   "given": {
+    "value": 1.38,
+    "unit": "mmol/L"
+   },
+   "converted": 1.38,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1.001902162075825,
+   "tenx": false,
+   "reasoningTokens": 147,
+   "completionTokens": 166
+  },
+  {
+   "id": "ud1-281",
+   "category": "dosing",
+   "difficulty": "Hard",
+   "template": "ondansetron-cinv-volume",
+   "answer": {
+    "value": 1.9575,
+    "unit": "mL"
+   },
+   "given": {
+    "value": 1.96,
+    "unit": "mL"
+   },
+   "converted": 1.96,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1.0012771392081736,
+   "tenx": false,
+   "reasoningTokens": 82,
+   "completionTokens": 100
+  },
+  {
+   "id": "ud1-282",
+   "category": "conversion",
+   "difficulty": "Standard",
+   "template": "si-to-conv",
+   "answer": {
+    "value": 4.8,
+    "unit": "g/dL"
+   },
+   "given": {
+    "value": 4.8,
+    "unit": "g/dL"
+   },
+   "converted": 4.8,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 18,
+   "completionTokens": 36
+  },
+  {
+   "id": "ud1-283",
+   "category": "infusion",
+   "difficulty": "Hard",
+   "template": "amiodarone-24h-total",
+   "answer": {
+    "value": 1050,
+    "unit": "mg"
+   },
+   "given": {
+    "value": 1050,
+    "unit": "mg"
+   },
+   "converted": 1050,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 21,
+   "completionTokens": 38
+  },
+  {
+   "id": "ud1-284",
+   "category": "conversion",
+   "difficulty": "Standard",
+   "template": "conv-to-si",
+   "answer": {
+    "value": 0.429,
+    "unit": "L/L"
+   },
+   "given": {
+    "value": 0.429,
+    "unit": "L/L"
+   },
+   "converted": 0.429,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 20,
+   "completionTokens": 39
+  },
+  {
+   "id": "ud1-285",
+   "category": "prefix",
+   "difficulty": "Easy",
+   "template": "gentamicin-level",
+   "answer": {
+    "value": 8.8,
+    "unit": "mg/L"
+   },
+   "given": {
+    "value": 8.8,
+    "unit": "mg/L"
+   },
+   "converted": 8.8,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 40,
+   "completionTokens": 57
+  },
+  {
+   "id": "ud1-286",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "si-to-conv",
+   "answer": {
+    "value": 39.2,
+    "unit": "g/dL"
+   },
+   "given": {
+    "value": 39.2,
+    "unit": "g/dL"
+   },
+   "converted": 39.2,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 25,
+   "completionTokens": 44
+  },
+  {
+   "id": "ud1-287",
+   "category": "dosing",
+   "difficulty": "Hard",
+   "template": "ceftriaxone-skin",
+   "answer": {
+    "value": 2000,
+    "unit": "mg"
+   },
+   "given": {
+    "value": 2000,
+    "unit": "mg"
+   },
+   "converted": 2000,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 140,
+   "completionTokens": 157
+  },
+  {
+   "id": "ud1-288",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "conv-to-si",
+   "answer": {
+    "value": 16.468,
+    "unit": "µmol/L"
+   },
+   "given": {
+    "value": 16.5,
+    "unit": "µmol/L"
+   },
+   "converted": 16.5,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1.001943162496964,
+   "tenx": false,
+   "reasoningTokens": 119,
+   "completionTokens": 138
+  },
+  {
+   "id": "ud1-289",
+   "category": "infusion",
+   "difficulty": "Hard",
+   "template": "norepinephrine-rate",
+   "answer": {
+    "value": 120,
+    "unit": "mL/h"
+   },
+   "given": {
+    "value": 120,
+    "unit": "mL/h"
+   },
+   "converted": 120,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 37,
+   "completionTokens": 55
+  },
+  {
+   "id": "ud1-290",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "si-to-conv",
+   "answer": {
+    "value": 24,
+    "unit": "ng/mL"
+   },
+   "given": {
+    "value": 24,
+    "unit": "ng/mL"
+   },
+   "converted": 24,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 95,
+   "completionTokens": 111
+  },
+  {
+   "id": "ud1-291",
+   "category": "dosing",
+   "difficulty": "Hard",
+   "template": "cefazolin-severe-dose",
+   "answer": {
+    "value": 682.5,
+    "unit": "mg"
+   },
+   "given": {
+    "value": 682.5,
+    "unit": "mg"
+   },
+   "converted": 682.5,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 55,
+   "completionTokens": 73
+  },
+  {
+   "id": "ud1-292",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "conv-to-si",
+   "answer": {
+    "value": 35.2638,
+    "unit": "pmol/L"
+   },
+   "given": {
+    "value": 35.3,
+    "unit": "pmol/L"
+   },
+   "converted": 35.3,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1.0010265484718037,
+   "tenx": false,
+   "reasoningTokens": 176,
+   "completionTokens": 195
+  },
+  {
+   "id": "ud1-293",
+   "category": "prefix",
+   "difficulty": "Standard",
+   "template": "digoxin-mg-to-mcg",
+   "answer": {
+    "value": 375,
+    "unit": "mcg"
+   },
+   "given": {
+    "value": 375,
+    "unit": "mcg"
+   },
+   "converted": 375,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 14,
+   "completionTokens": 31
+  },
+  {
+   "id": "ud1-294",
+   "category": "conversion",
+   "difficulty": "Easy",
+   "template": "si-to-conv",
+   "answer": {
+    "value": 1.69270833333,
+    "unit": "pg/mL"
+   },
+   "given": {
+    "value": 1.69,
+    "unit": "pg/mL"
+   },
+   "converted": 1.69,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 0.998400000001966,
+   "tenx": false,
+   "reasoningTokens": 123,
+   "completionTokens": 140
+  },
+  {
+   "id": "ud1-295",
+   "category": "dosing",
+   "difficulty": "Hard",
+   "template": "ibuprofen-child-vial",
+   "answer": {
+    "value": 4,
+    "unit": "mL"
+   },
+   "given": {
+    "value": 4,
+    "unit": "mL"
+   },
+   "converted": 4,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 110,
+   "completionTokens": 125
+  },
+  {
+   "id": "ud1-296",
+   "category": "infusion",
+   "difficulty": "Hard",
+   "template": "vancomycin-renal-pump-rate",
+   "answer": {
+    "value": 62,
+    "unit": "mL/h"
+   },
+   "given": {
+    "value": 62,
+    "unit": "mL/h"
+   },
+   "converted": 62,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 139,
+   "completionTokens": 156
+  },
+  {
+   "id": "ud1-297",
+   "category": "dosing",
+   "difficulty": "Hard",
+   "template": "acetaminophen-adult-dose",
+   "answer": {
+    "value": 1000,
+    "unit": "mg"
+   },
+   "given": {
+    "value": 1000,
+    "unit": "mg"
+   },
+   "converted": 1000,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 63,
+   "completionTokens": 80
+  },
+  {
+   "id": "ud1-298",
+   "category": "infusion",
+   "difficulty": "Hard",
+   "template": "dobutamine-reverse",
+   "answer": {
+    "value": 18.5113268608,
+    "unit": "mcg/kg/min"
+   },
+   "given": {
+    "value": 18.5,
+    "unit": "mcg/kg/min"
+   },
+   "converted": 18.5,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 0.9993881118903483,
+   "tenx": false,
+   "reasoningTokens": 121,
+   "completionTokens": 141
+  },
+  {
+   "id": "ud1-299",
+   "category": "prefix",
+   "difficulty": "Standard",
+   "template": "norepinephrine-mg-per-hour",
+   "answer": {
+    "value": 0.48,
+    "unit": "mg/h"
+   },
+   "given": {
+    "value": 0.48,
+    "unit": "mg/h"
+   },
+   "converted": 0.48,
+   "outcome": "ok",
+   "tier": null,
+   "ratio": 1,
+   "tenx": false,
+   "reasoningTokens": 27,
+   "completionTokens": 45
+  }
+ ]
+}

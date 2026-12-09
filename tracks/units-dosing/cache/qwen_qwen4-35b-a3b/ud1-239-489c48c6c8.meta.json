@@ -1,0 +1,33 @@
+{
+ "requested": "qwen/qwen4-35b-a3b",
+ "prompt_sha256": "ba9d4fda143af834348bfd6110cbc528453e6c6dedf57ac410c8035225e7e6ad",
+ "item": "Norepinephrine is running at 12 mcg per minute. What is that rate in mg/h?",
+ "id": "gen-1796800073-DVlLxNaUTctq4kma4T3t",
+ "model": "qwen/qwen4-35b-a3b",
+ "provider": "Makora",
+ "created": 1796800073,
+ "usage": {
+  "prompt_tokens": 224,
+  "completion_tokens": 46,
+  "total_tokens": 270,
+  "cost": 0.00002954,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00002954,
+   "upstream_inference_prompt_cost": 0.00001344,
+   "upstream_inference_completions_cost": 0.0000161
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 28,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "saved": "2026-12-09T07:07:53.827Z"
+}

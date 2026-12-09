@@ -1,0 +1,5 @@
+```jsonl
+{"drug": "lorazepam", "strength": 1, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "q4h prn", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+
+{"drug": "alprazolam", "strength": [1, 1], "unit": "mg/mL", "form": "oral solution", "route": "oral", "frequency": "q6h prn", "duration": 7, "dose": 7.5, "dose_unit": "mg", "max_per_day": 30, "taper": null}
+```

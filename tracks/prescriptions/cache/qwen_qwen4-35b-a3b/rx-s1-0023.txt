@@ -1,0 +1,3 @@
+{"drug": "sertraline", "strength": 20, "unit": "mg/mL", "form": "oral solution", "route": "oral", "frequency": "daily", "duration": null, "dose": 10, "dose_unit": "mL", "max_per_day": null, "taper": null}
+{"drug": "hydralazine", "strength": 100, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "daily", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "atorvastatin", "strength": 10, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "qid", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}

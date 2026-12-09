@@ -1,0 +1,53 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "ramipril",
+      "action": "held",
+      "strength": null,
+      "unit": null
+    },
+    {
+      "drug": "carvedilol",
+      "action": "changed",
+      "strength": 6.25,
+      "unit": "mg"
+    },
+    {
+      "drug": "amlodipine",
+      "action": "stopped",
+      "strength": null,
+      "unit": null
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "GP",
+      "date": "05/05/2026"
+    }
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {
+      "name": "Hypotension",
+      "icd10": null
+    },
+    {
+      "name": "Hypertension",
+      "icd10": "I10"
+    },
+    {
+      "name": "Heart failure with reduced ejection fraction",
+      "icd10": "I50.9"
+    },
+    {
+      "name": "Ischaemic heart disease",
+      "icd10": "I25"
+    },
+    {
+      "name": "Permanent atrial fibrillation",
+      "icd10": "R30"
+    }
+  ]
+}
+```

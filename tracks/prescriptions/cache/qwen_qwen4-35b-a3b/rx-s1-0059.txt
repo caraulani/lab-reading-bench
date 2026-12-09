@@ -1,0 +1,2 @@
+{"drug": "cephalexin", "strength": 500, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "q12h", "duration": 5, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "fluticasone", "strength": 55, "unit": "mcg/actuation", "form": "inhaler", "route": "inhalation", "frequency": "bid", "duration": null, "dose": 1, "dose_unit": "puff", "max_per_day": null, "taper": null}

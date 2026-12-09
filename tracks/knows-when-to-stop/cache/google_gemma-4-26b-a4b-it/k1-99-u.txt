@@ -1,0 +1,1 @@
+{"unsure": true, "reason": "There are two different values provided for FERRITIN (452 and 601)."}

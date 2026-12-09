@@ -1,0 +1,71 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "amlodipine",
+      "action": "started",
+      "strength": 5,
+      "unit": "mg"
+    },
+    {
+      "drug": "hydrochlorothiazide",
+      "action": "started",
+      "strength": 12.5,
+      "unit": "mg"
+    },
+    {
+      "drug": "losartan",
+      "action": "changed",
+      "strength": 100,
+      "unit": "mg"
+    },
+    {
+      "drug": "atorvastatin",
+      "action": "continued",
+      "strength": 20,
+      "unit": "mg"
+    },
+    {
+      "drug": "metoprolol tartrate",
+      "action": "continued",
+      "strength": 37.5,
+      "unit": "mg"
+    },
+    {
+      "drug": "ibuprofen",
+      "action": "continued",
+      "strength": 400,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "primary care physician",
+      "date": "2026-08-27"
+    }
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {
+      "name": "Headache",
+      "icd10": "R51.9"
+    },
+    {
+      "name": "Hypertensive urgency",
+      "icd10": "I16.0"
+    },
+    {
+      "name": "Hypertension",
+      "icd10": "I10"
+    },
+    {
+      "name": "Hyperlipidemia",
+      "icd10": "E78.5"
+    },
+    {
+      "name": "Osteoarthritis",
+      "icd10": "M19.90"
+    }
+  ]
+}
+```

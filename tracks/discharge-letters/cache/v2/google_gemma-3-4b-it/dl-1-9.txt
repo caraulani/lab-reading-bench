@@ -1,0 +1,89 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "metoprolol tartrate",
+      "action": "started",
+      "strength": 37.5,
+      "unit": "mg"
+    },
+    {
+      "drug": "metoprolol tartrate",
+      "action": "changed",
+      "strength": 50,
+      "unit": "mg"
+    },
+    {
+      "drug": "atorvastatin",
+      "action": "started",
+      "strength": 10,
+      "unit": "mg"
+    },
+    {
+      "drug": "atorvastatin",
+      "action": "changed",
+      "strength": 40,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "cardiology team",
+      "date": "2026-08-22"
+    },
+    {
+      "with": "GP",
+      "date": "2026-08-15"
+    }
+  ],
+  "pending_results": [
+    "HbA1c"
+  ],
+  "diagnoses": [
+    {
+      "name": "NSTEMI",
+      "icd10": "I21.9"
+    },
+    {
+      "name": "Ischaemic heart disease",
+      "icd10": "I25.9"
+    },
+    {
+      "name": "Depression",
+      "icd10": "F32.9"
+    },
+    {
+      "name": "Heart failure with reduced ejection fraction",
+      "icd10": "I50.9"
+    },
+    {
+      "name": "Gout",
+      "icd10": "M19.9"
+    },
+    {
+      "name": "Hypothyroidism",
+      "icd10": "E03.9"
+    },
+    {
+      "name": "Hypokalaemia",
+      "icd10": "E78.9"
+    },
+    {
+      "name": "Hypertension",
+      "icd10": "I10"
+    },
+    {
+      "name": "Gastro-oesophageal reflux disease",
+      "icd10": "K20.9"
+    },
+    {
+      "name": "Osteoarthritis",
+      "icd10": "M17.9"
+    },
+    {
+      "name": "Permanent atrial fibrillation",
+      "icd10": "I48.9"
+    }
+  ]
+}
+```

@@ -1,0 +1,1 @@
+{"unsure": true, "reason": "The unit for Vitamina B12 is not printed on the report"}

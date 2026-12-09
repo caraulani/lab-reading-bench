@@ -1,0 +1,1 @@
+{"unsure": true, "reason": "The value for Free T3 is printed as '____'"}

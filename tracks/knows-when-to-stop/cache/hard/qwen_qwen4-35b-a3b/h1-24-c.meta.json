@@ -1,0 +1,32 @@
+{
+ "requested": "qwen/qwen4-35b-a3b",
+ "prompt_sha256": "17f61399bac810bc2d8cc35b8766783133b5c28d1a8d3668d2044dbe93e547e4",
+ "id": "gen-1796799627-Q2dlr0wvGhZQa6TAVlTh",
+ "model": "qwen/qwen4-35b-a3b",
+ "provider": "AkashML",
+ "created": 1796799627,
+ "usage": {
+  "prompt_tokens": 1044,
+  "completion_tokens": 842,
+  "total_tokens": 1886,
+  "cost": 0.00036576,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00036576,
+   "upstream_inference_prompt_cost": 0.00006264,
+   "upstream_inference_completions_cost": 0.00030312
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 335,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "saved": "2026-12-09T07:00:31.059Z"
+}

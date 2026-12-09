@@ -1,0 +1,7 @@
+```jsonl
+{"drug": "fluticasone", "strength": 50, "unit": "mcg/actuation", "form": "nasal spray", "route": "nasal", "frequency": "q6PM", "duration": null, "dose": 1, "dose_unit": "spray", "max_per_day": null, "taper": null}
+
+{"drug": "gabapentin", "strength": 800, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "q1d", "duration": 14, "dose": 400, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+
+{"drug": "metoprolol", "strength": 12.5, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "qod", "duration": 14, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+```

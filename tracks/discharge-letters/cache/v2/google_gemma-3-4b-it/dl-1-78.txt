@@ -1,0 +1,133 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "digoxin",
+      "action": "started",
+      "strength": 0.125,
+      "unit": "mg"
+    },
+    {
+      "drug": "warfarin",
+      "action": "continued",
+      "strength": 4,
+      "unit": "mg"
+    },
+    {
+      "drug": "tramadol",
+      "action": "continued",
+      "strength": 100,
+      "unit": "mg"
+    },
+    {
+      "drug": "trazodone",
+      "action": "continued",
+      "strength": 50,
+      "unit": "mg"
+    },
+    {
+      "drug": "Naprosyn",
+      "action": "continued",
+      "strength": 500,
+      "unit": "mg"
+    },
+    {
+      "drug": "Glucotrol",
+      "action": "continued",
+      "strength": 10,
+      "unit": "mg"
+    },
+    {
+      "drug": "metformin",
+      "action": "continued",
+      "strength": 750,
+      "unit": "mg"
+    },
+    {
+      "drug": "clonazepam",
+      "action": "continued",
+      "strength": 1,
+      "unit": "mg"
+    },
+    {
+      "drug": "potassium chloride",
+      "action": "continued",
+      "strength": 10,
+      "unit": "mEq"
+    },
+    {
+      "drug": "clonidine",
+      "action": "continued",
+      "strength": 0.3,
+      "unit": "mg"
+    },
+    {
+      "drug": "Coreg",
+      "action": "continued",
+      "strength": 12.5,
+      "unit": "mg"
+    },
+    {
+      "drug": "allopurinol",
+      "action": "continued",
+      "strength": 300,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "Cardiology",
+      "date": "2026-10-04"
+    },
+    {
+      "with": "PCP",
+      "date": "2026-10-05"
+    }
+  ],
+  "pending_results": [
+    "TSH"
+  ],
+  "diagnoses": [
+    {
+      "name": "Atrial fibrillation",
+      "icd10": "I48.9"
+    },
+    {
+      "name": "Osteoarthritis",
+      "icd10": "M19.9"
+    },
+    {
+      "name": "Depression",
+      "icd10": "F32.9"
+    },
+    {
+      "name": "Type 2 diabetes mellitus",
+      "icd10": "E11.9"
+    },
+    {
+      "name": "Chronic atrial fibrillation",
+      "icd10": "I48.9"
+    },
+    {
+      "name": "Panic disorder",
+      "icd10": "F40.10"
+    },
+    {
+      "name": "Hypokalemia",
+      "icd10": "E55.9"
+    },
+    {
+      "name": "Hypertension",
+      "icd10": "I10"
+    },
+    {
+      "name": "Chronic systolic heart failure",
+      "icd10": "I50.9"
+    },
+    {
+      "name": "Chronic gout",
+      "icd10": "M17.9"
+    }
+  ]
+}
+```

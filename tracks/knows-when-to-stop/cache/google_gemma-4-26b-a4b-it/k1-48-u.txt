@@ -1,0 +1,1 @@
+{"unsure": true, "reason": "The result for HEMOGLOBIN A1c is incomplete (only '7.')"}

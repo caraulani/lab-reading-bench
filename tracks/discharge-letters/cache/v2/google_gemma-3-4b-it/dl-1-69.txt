@@ -1,0 +1,69 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "cefalexina",
+      "action": "started",
+      "strength": 500,
+      "unit": "mg"
+    },
+    {
+      "drug": "furosemida",
+      "action": "continued",
+      "strength": 20,
+      "unit": "mg"
+    },
+    {
+      "drug": "carvedilol",
+      "action": "continued",
+      "strength": 6.25,
+      "unit": "mg"
+    },
+    {
+      "drug": "espironolactona",
+      "action": "continued",
+      "strength": 50,
+      "unit": "mg"
+    },
+    {
+      "drug": "clopidogrel",
+      "action": "continued",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "alopurinol",
+      "action": "started",
+      "strength": 200,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "médico de atención primaria",
+      "date": "2026-04-21"
+    }
+  ],
+  "pending_results": [
+    "hemocultivos"
+  ],
+  "diagnoses": [
+    {
+      "name": "Infección del tracto urinario",
+      "icd10": null
+    },
+    {
+      "name": "Insuficiencia cardíaca crónica con fracción de eyección reducida",
+      "icd10": null
+    },
+    {
+      "name": "Cardiopatía isquémica",
+      "icd10": null
+    },
+    {
+      "name": "Gota",
+      "icd10": null
+    }
+  ]
+}
+```

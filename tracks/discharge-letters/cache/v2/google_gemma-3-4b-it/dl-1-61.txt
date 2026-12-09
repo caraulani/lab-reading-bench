@@ -1,0 +1,163 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "metoprolol",
+      "action": "started",
+      "strength": 50,
+      "unit": "mg"
+    },
+    {
+      "drug": "clopidogrel",
+      "action": "continued",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "potassium chloride",
+      "action": "continued",
+      "strength": 20,
+      "unit": "mmol"
+    },
+    {
+      "drug": "ibuprofen",
+      "action": "continued",
+      "strength": 800,
+      "unit": "mg"
+    },
+    {
+      "drug": "warfarina",
+      "action": "continued",
+      "strength": 3,
+      "unit": "mg"
+    },
+    {
+      "drug": "digoxina",
+      "action": "continued",
+      "strength": 0.25,
+      "unit": "mg"
+    },
+    {
+      "drug": "omeprazol",
+      "action": "continued",
+      "strength": 10,
+      "unit": "mg"
+    },
+    {
+      "drug": "ácido acetilsalicílico",
+      "action": "continued",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "alopurinol",
+      "action": "continued",
+      "strength": 300,
+      "unit": "mg"
+    },
+    {
+      "drug": "amlodipino",
+      "action": "continued",
+      "strength": 2.5,
+      "unit": "mg"
+    },
+    {
+      "drug": "tamsulosina",
+      "action": "continued",
+      "strength": 0.4,
+      "unit": "mg"
+    },
+    {
+      "drug": "clonazepam",
+      "action": "continued",
+      "strength": 0.5,
+      "unit": "mg"
+    },
+    {
+      "drug": "simvastatina",
+      "action": "continued",
+      "strength": 40,
+      "unit": "mg"
+    },
+    {
+      "drug": "levotiroxina",
+      "action": "continued",
+      "strength": 125,
+      "unit": "mcg"
+    },
+    {
+      "drug": "glibenclamida",
+      "action": "continued",
+      "strength": 1.25,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "Cardiología",
+      "date": "2026-08-01"
+    },
+    {
+      "with": "médico de cabecera",
+      "date": "2026-08-21"
+    }
+  ],
+  "pending_results": [
+    "HbA1c"
+  ],
+  "diagnoses": [
+    {
+      "name": "Infarto agudo de miocardio sin elevación del ST",
+      "icd10": "I21.1"
+    },
+    {
+      "name": "Hipopotasemia",
+      "icd10": "E78.2"
+    },
+    {
+      "name": "Artrosis",
+      "icd10": "M19.9"
+    },
+    {
+      "name": "Fibrilación auricular permanente",
+      "icd10": "I47.9"
+    },
+    {
+      "name": "Enfermedad por reflujo gastroesofágico",
+      "icd10": "K20.9"
+    },
+    {
+      "name": "Cardiopatía isquémica",
+      "icd10": "I25.9"
+    },
+    {
+      "name": "Gota",
+      "icd10": "M79.2"
+    },
+    {
+      "name": "Hipertensión arterial",
+      "icd10": "I10"
+    },
+    {
+      "name": "Hiperplasia benigna de próstata",
+      "icd10": "N30.0"
+    },
+    {
+      "name": "Trastorno de pánico",
+      "icd10": "F41.9"
+    },
+    {
+      "name": "Hiperlipidemia",
+      "icd10": "E78.5"
+    },
+    {
+      "name": "Hipotiroidismo",
+      "icd10": "E03.9"
+    },
+    {
+      "name": "Diabetes mellitus tipo 2",
+      "icd10": "E11.9"
+    }
+  ]
+}
+```

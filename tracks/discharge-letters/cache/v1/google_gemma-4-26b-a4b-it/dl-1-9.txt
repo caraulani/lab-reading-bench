@@ -1,0 +1,81 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "furosemide",
+      "action": "changed",
+      "strength": 80,
+      "unit": "mg"
+    },
+    {
+      "drug": "carvedilol",
+      "action": "started",
+      "strength": 12.5,
+      "unit": "mg"
+    },
+    {
+      "drug": "aspirin",
+      "action": "continued",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "allopurinol",
+      "action": "continued",
+      "strength": 300,
+      "unit": "mg"
+    },
+    {
+      "drug": "glipizide",
+      "action": "continued",
+      "strength": 10,
+      "unit": "mg"
+    },
+    {
+      "drug": "warfarin",
+      "action": "stopped",
+      "strength": 5,
+      "unit": "mg"
+    },
+    {
+      "drug": "spironolactone",
+      "action": "continued",
+      "strength": 25,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "Cardiology clinic",
+      "date": "2026-09-09"
+    }
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {
+      "name": "Acute on chronic heart failure with reduced ejection fraction",
+      "icd10": null
+    },
+    {
+      "name": "Heart failure with reduced ejection fraction",
+      "icd10": null
+    },
+    {
+      "name": "Ischaemic heart disease",
+      "icd10": null
+    },
+    {
+      "name": "Gout",
+      "icd10": null
+    },
+    {
+      "name": "Type 2 diabetes",
+      "icd10": null
+    },
+    {
+      "name": "Permanent atrial fibrillation",
+      "icd10": null
+    }
+  ]
+}
+```

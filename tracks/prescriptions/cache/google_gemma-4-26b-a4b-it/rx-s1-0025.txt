@@ -1,0 +1,7 @@
+{"drug": "pravastatin", "strength": 30, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "biw", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "allopurinol", "strength": 300, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "bid", "duration": null, "dose": 2, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "furosemide", "strength": 8, "unit": "mg/mL", "form": "oral solution", "route": "oral", "frequency": "tid", "duration": null, "dose": 20, "dose_unit": "mL", "max_per_day": null, "taper": null}
+{"drug": "ropinirole", "strength": 2, "unit": "mg", "form": "extended-release capsule", "route": "oral", "frequency": "qhs", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "risperidone", "strength": 4, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "daily", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "losartan / hydrochlorothiazide", "strength": [25, 100], "unit": "mg", "form": "tablet", "route": "oral", "frequency": "daily", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "apixaban", "strength": 5, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "qod", "duration": null, "dose": 0.5, "dose_unit": "tablet", "max_per_day": null, "taper": null}

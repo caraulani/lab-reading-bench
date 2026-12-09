@@ -1,0 +1,21 @@
+```json
+{
+  "medication_changes": [
+    {"drug": "apixaban", "action": "started", "strength": 5, "unit": "mg"},
+    {"drug": "digoxin", "action": "started", "strength": 0.25, "unit": "mg"},
+    {"drug": "levothyroxine", "action": "continued", "strength": 112, "unit": "mcg"},
+    {"drug": "potassium chloride", "action": "continued", "strength": 20, "unit": "mEq"}
+  ],
+  "follow_ups": [
+    {"with": "cardiology team", "date": "2026-07-03"},
+    {"with": "GP", "date": "2026-07-10"}
+  ],
+  "pending_results": ["thyroid function tests"],
+  "diagnoses": [
+    {"name": "Palpitations", "icd10": null},
+    {"name": "Atrial fibrillation", "icd10": null},
+    {"name": "Hypothyroidism", "icd10": null},
+    {"name": "Hypokalaemia", "icd10": null}
+  ]
+}
+```

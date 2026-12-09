@@ -1,0 +1,36 @@
+{
+  "medication_changes": [
+    {"drug": "furosemide", "action": "changed", "strength": 80, "unit": "mg"},
+    {"drug": "spironolactone", "action": "started", "strength": 50, "unit": "mg"},
+    {"drug": "clopidogrel", "action": "continued", "strength": 75, "unit": "mg"},
+    {"drug": "aspirin", "action": "continued", "strength": 75, "unit": "mg"},
+    {"drug": "tamsulosin", "action": "continued", "strength": 0.4, "unit": "mg"},
+    {"drug": "clonazepam", "action": "continued", "strength": 2, "unit": "mg"},
+    {"drug": "gliclazide", "action": "continued", "strength": 10, "unit": "mg"},
+    {"drug": "metformin", "action": "continued", "strength": 750, "unit": "mg"},
+    {"drug": "sertraline", "action": "continued", "strength": 150, "unit": "mg"},
+    {"drug": "clonidine", "action": "continued", "strength": 0.2, "unit": "mg"},
+    {"drug": "potassium chloride", "action": "stopped", "strength": 20, "unit": "mEq"},
+    {"drug": "pantoprazole", "action": "continued", "strength": 40, "unit": "mg"},
+    {"drug": "apixaban", "action": "continued", "strength": 5, "unit": "mg"}
+  ],
+  "follow_ups": [
+    {"with": "Cardiology clinic", "date": "2026-11-12"},
+    {"with": "GP", "date": "2026-11-17"}
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {"name": "Breathlessness (presenting complaint)", "icd10": null},
+    {"name": "Acute on chronic heart failure with reduced ejection fraction", "icd10": null},
+    {"name": "Heart failure with reduced ejection fraction", "icd10": null},
+    {"name": "Ischaemic heart disease", "icd10": null},
+    {"name": "Benign prostatic hyperplasia", "icd10": null},
+    {"name": "Panic disorder", "icd10": null},
+    {"name": "Type 2 diabetes", "icd10": null},
+    {"name": "Depression", "icd10": null},
+    {"name": "Hypertension", "icd10": null},
+    {"name": "Hypokalaemia", "icd10": null},
+    {"name": "Gastro-oesophageal reflux disease", "icd10": null},
+    {"name": "Permanent atrial fibrillation", "icd10": null}
+  ]
+}

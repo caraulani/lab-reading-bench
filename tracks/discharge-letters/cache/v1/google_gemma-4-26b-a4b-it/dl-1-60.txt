@@ -1,0 +1,35 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "sertraline",
+      "action": "continued",
+      "strength": 100,
+      "unit": "mg"
+    },
+    {
+      "drug": "ciprofloxacin",
+      "action": "started",
+      "strength": 500,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "GP",
+      "date": "2026-09-11"
+    }
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {
+      "name": "Acute pyelonephritis",
+      "icd10": null
+    },
+    {
+      "name": "Depression",
+      "icd10": null
+    }
+  ]
+}
+```

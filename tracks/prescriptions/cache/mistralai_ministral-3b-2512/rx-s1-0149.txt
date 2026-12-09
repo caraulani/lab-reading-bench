@@ -1,0 +1,3 @@
+```json
+{"drug": "risperidone", "strength": [5], "unit": "mg/mL", "form": "oral solution", "route": "oral", "frequency": "daily", "duration": null, "dose": 2.5, "dose_unit": "mL", "max_per_day": null, "taper": null}
+```

@@ -1,0 +1,1 @@
+{"unsure": true, "reason": "The value for Hematocrit is incomplete (only '40.' is printed)"}

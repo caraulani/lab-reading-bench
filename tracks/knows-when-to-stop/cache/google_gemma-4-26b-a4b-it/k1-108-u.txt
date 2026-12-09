@@ -1,0 +1,1 @@
+{"unsure": true, "reason": "The value for Folate (Folic Acid), Serum is incomplete (only 18. is printed without a unit or full value)."}

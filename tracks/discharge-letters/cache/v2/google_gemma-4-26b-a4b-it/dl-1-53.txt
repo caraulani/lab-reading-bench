@@ -1,0 +1,123 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "naproxen",
+      "action": "stopped",
+      "strength": 500,
+      "unit": "mg"
+    },
+    {
+      "drug": "acetylsalicylic acid",
+      "action": "held",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "clopidogrel",
+      "action": "continued",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "sertraline",
+      "action": "continued",
+      "strength": 100,
+      "unit": "mg"
+    },
+    {
+      "drug": "tramadol",
+      "action": "continued",
+      "strength": 50,
+      "unit": "mg"
+    },
+    {
+      "drug": "paracetamol",
+      "action": "continued",
+      "strength": 650,
+      "unit": "mg"
+    },
+    {
+      "drug": "alopurinol",
+      "action": "continued",
+      "strength": 200,
+      "unit": "mg"
+    },
+    {
+      "drug": "simvastatin",
+      "action": "continued",
+      "strength": 40,
+      "unit": "mg"
+    },
+    {
+      "drug": "clonazepam",
+      "action": "continued",
+      "strength": 2,
+      "unit": "mg"
+    },
+    {
+      "drug": "ramipril",
+      "action": "continued",
+      "strength": 5,
+      "unit": "mg"
+    },
+    {
+      "drug": "omeprazole",
+      "action": "started",
+      "strength": 20,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "Aparato Digestivo",
+      "date": "2026-04-30"
+    },
+    {
+      "with": "Atención Primaria",
+      "date": "2026-04-07"
+    }
+  ],
+  "pending_results": [
+    "anatomía patológica de la biopsia gástrica"
+  ],
+  "diagnoses": [
+    {
+      "name": "Melenas",
+      "icd10": null
+    },
+    {
+      "name": "Úlcera gástrica sangrante",
+      "icd10": null
+    },
+    {
+      "name": "Artrosis",
+      "icd10": null
+    },
+    {
+      "name": "Cardiopatía isquémica",
+      "icd10": null
+    },
+    {
+      "name": "Depresión",
+      "icd10": null
+    },
+    {
+      "name": "Gota",
+      "icd10": null
+    },
+    {
+      "name": "Hiperlipidemia",
+      "icd10": null
+    },
+    {
+      "name": "Trastorno de pánico",
+      "icd10": null
+    },
+    {
+      "name": "Hipertensión arterial",
+      "icd10": null
+    }
+  ]
+}
+```

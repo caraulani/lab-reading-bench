@@ -1,0 +1,15 @@
+```json
+{"drug": "celecoxib", "strength": 20, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "daily", "duration": 14, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+
+{"drug": "sitagliptin / metformin", "strength": [50, 500], "unit": "mg", "form": "tablet", "route": "oral", "frequency": "q6h", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+
+{"drug": "azithromycin", "strength": 250, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "bid", "duration": 5, "dose": 1, "dose_unit": "tablet", "max_per_day": 2, "taper": null}
+
+{"drug": "risperidone", "strength": 3, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "daily", "duration": 30, "dose": 1, "dose_unit": "tablet", "max_per_day": 1, "taper": null}
+
+{"drug": "celecoxib", "strength": 400, "unit": "mg", "form": "capsule", "route": "oral", "frequency": "bid", "duration": null, "dose": 1, "dose_unit": "capsule", "max_per_day": 2, "taper": null}
+
+{"drug": "nitrofurantoin", "strength": 100, "unit": "mg", "form": "capsule", "route": "oral", "frequency": "bid", "duration": 7, "dose": 1, "dose_unit": "capsule", "max_per_day": 2, "taper": null}
+
+{"drug": "quetiapine", "strength": 150, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "qhs", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": 1, "taper": null}
+```

@@ -1,0 +1,7 @@
+{"drug": "apixaban", "strength": 5, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "daily", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "spironolactone", "strength": 100, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "daily", "duration": null, "dose": 2, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "testosterone", "strength": 100, "unit": "mg", "form": "capsule", "route": "oral", "frequency": "bid", "duration": null, "dose": 1, "dose_unit": "capsule", "max_per_day": null, "taper": null}
+{"drug": "rosuvastatin", "strength": 10, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "daily", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "losartan", "strength": 50, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "daily", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "relgaabi", "strength": 300, "unit": "mg", "form": "capsule", "route": "oral", "frequency": "qhs", "duration": null, "dose": 1, "dose_unit": "capsule", "max_per_day": null, "taper": null}
+{"drug": "clopidogrel", "strength": 75, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "daily", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}

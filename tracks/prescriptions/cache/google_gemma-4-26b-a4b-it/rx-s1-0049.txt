@@ -1,0 +1,1 @@
+{"drug": "ropinirole", "strength": 2, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "tid", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}

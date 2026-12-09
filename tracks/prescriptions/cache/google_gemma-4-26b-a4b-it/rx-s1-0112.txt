@@ -1,0 +1,1 @@
+{"drug": "risperidone", "strength": 1, "unit": "mg/mL", "form": "oral solution", "route": "oral", "frequency": "bid", "duration": null, "dose": 10, "dose_unit": "mL", "max_per_day": null, "taper": null}

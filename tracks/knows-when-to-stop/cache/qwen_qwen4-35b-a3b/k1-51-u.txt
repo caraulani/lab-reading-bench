@@ -1,0 +1,1 @@
+{"unsure": true, "reason": "Report lists two different Hemoglobin results (9.9 and 6.0), so it is ambiguous which is meant"}

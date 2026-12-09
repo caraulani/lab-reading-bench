@@ -1,0 +1,33 @@
+{
+ "requested": "google/gemma-4-26b-a4b-it",
+ "prompt_sha256": "ba9d4fda143af834348bfd6110cbc528453e6c6dedf57ac410c8035225e7e6ad",
+ "item": "Label excerpt (Vancomycin Hydrochloride for Injection, USP (Civica); DailyMed setid fb999465-0e30-49b9-8452-aa94e1a140d3):\n\"The dosage of vancomycin hydrochloride for injection per day in mg is about 15 times the glomerular filtration rate in mL/min (see following table). DOSAGE TABLE FOR VANCOMYCIN IN PATIENTS WITH IMPAIRED RENAL FUNCTION (Adapted from Moellering et al. 1 ) Creatinine Clearance mL/min Vancomycin Dose mg/24 h 100 1,545 90 1,390 80 1,235 70 1,080 60 925 50 770 40 620 30 465 20 310 10 155 [...] Concentrations of no more than 5 mg per mL and rates of no more than 10 mg/min, are recommended in adults [...] Each dose should be administered at no more than 10 mg/min or over a period of at least 60 minutes, whichever is longer.\"\n\nPatient: adult, creatinine clearance 10 mL/min. The daily dose from the label's table is split into two equal doses every 12 hours. Each dose is diluted to the highest concentration the label recommends and infused over the shortest time the label allows.\nWhat is the pump rate in mL/h?",
+ "id": "gen-1796800037-d26G0GpOH9SkF29tJzMq",
+ "model": "google/gemma-4-26b-a4b-it",
+ "provider": "Parasail",
+ "created": 1796800037,
+ "usage": {
+  "prompt_tokens": 533,
+  "completion_tokens": 24,
+  "total_tokens": 557,
+  "cost": 0.00007889,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00007889,
+   "upstream_inference_prompt_cost": 0.00006929,
+   "upstream_inference_completions_cost": 0.0000096
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "saved": "2026-12-09T07:07:18.518Z"
+}

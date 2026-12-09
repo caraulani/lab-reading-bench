@@ -1,0 +1,1 @@
+{"value": 24.6, "unit": "mmol/mol"}

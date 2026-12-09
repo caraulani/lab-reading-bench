@@ -1,0 +1,31 @@
+```json
+{
+  "answers": {
+    "q1": "yes",
+    "q2": "left",
+    "q3": 7,
+    "q4": 5,
+    "q5": "yes",
+    "q6": [3, 6],
+    "q7": "yes",
+    "q8": "right",
+    "q9": 45,
+    "q10": "yes",
+    "q11": [6, null],  // 6 months, then annually for a minimum of 5 years (first follow-up at 6 months)
+    "q12": "yes",
+    "q13": "bilateral",
+    "q14": 43,
+    "q15": 4,
+    "q16": "right",
+    "q17": "yes",
+    "q18": 25,
+    "q19": "no",
+    "q20": "yes",
+    "q21": "yes",
+    "q22": "no",
+    "q23": "yes",
+    "q24": "yes",
+    "q25": "right"
+  }
+}
+```

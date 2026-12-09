@@ -1,0 +1,40 @@
+```json
+{
+  "medication_changes": [
+    {"drug": "ibuprofeno", "action": "stopped", "strength": 400, "unit": "mg"},
+    {"drug": "losartán", "action": "held", "strength": 50, "unit": "mg"},
+    {"drug": "metformina", "action": "changed", "strength": 500, "unit": "mg"},
+    {"drug": "glibenclamida", "action": "continued", "strength": 5, "unit": "mg"},
+    {"drug": "clopidogrel", "action": "continued", "strength": 75, "unit": "mg"},
+    {"drug": "ácido acetilsalicílico", "action": "continued", "strength": 75, "unit": "mg"},
+    {"drug": "amlodipino", "action": "continued", "strength": 10, "unit": "mg"},
+    {"drug": "digoxina", "action": "continued", "strength": 0.125, "unit": "mg"},
+    {"drug": "hidroxizina", "action": "continued", "strength": 25, "unit": "mg"},
+    {"drug": "simvastatina", "action": "continued", "strength": 20, "unit": "mg"},
+    {"drug": "levotiroxina", "action": "continued", "strength": 125, "unit": "mcg"},
+    {"drug": "omeprazol", "action": "continued", "strength": 20, "unit": "mg"},
+    {"drug": "sertralina", "action": "continued", "strength": 150, "unit": "mg"}
+  ],
+  "follow_ups": [
+    {"with": "Nefrología", "date": "2026-08-08"},
+    {"with": "Atención Primaria", "date": "2026-07-27"}
+  ],
+  "pending_results": [
+    "Renal ultrasound report (informe de la ecografía renal) not available at discharge"
+  ],
+  "diagnoses": [
+    {"name": "Dehydration (reason for admission)", "icd10": null},
+    {"name": "Acute renal failure", "icd10": null},
+    {"name": "Osteoarthritis (artrosis)", "icd10": null},
+    {"name": "Hypertension", "icd10": null},
+    {"name": "Type 2 diabetes mellitus", "icd10": null},
+    {"name": "Ischaemic heart disease", "icd10": null},
+    {"name": "Permanent atrial fibrillation", "icd10": null},
+    {"name": "Anxiety disorder", "icd10": null},
+    {"name": "Hyperlipidaemia", "icd10": null},
+    {"name": "Hypothyroidism", "icd10": null},
+    {"name": "Gastro-oesophageal reflux disease", "icd10": null},
+    {"name": "Depression", "icd10": null}
+  ]
+}
+```

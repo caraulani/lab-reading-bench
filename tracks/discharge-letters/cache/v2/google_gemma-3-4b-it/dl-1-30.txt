@@ -1,0 +1,69 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "hydrochlorothiazide",
+      "action": "stopped",
+      "strength": null,
+      "unit": null
+    },
+    {
+      "drug": "prednisone",
+      "action": "continued",
+      "strength": 20,
+      "unit": "mg"
+    },
+    {
+      "drug": "clonidine",
+      "action": "continued",
+      "strength": 0.1,
+      "unit": "mg"
+    },
+    {
+      "drug": "clonazepam",
+      "action": "continued",
+      "strength": 0.5,
+      "unit": "mg"
+    },
+    {
+      "drug": "sertraline",
+      "action": "continued",
+      "strength": 150,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "Rheumatology",
+      "date": "2026-04-03"
+    },
+    {
+      "with": "your primary care physician",
+      "date": "2026-04-27"
+    }
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {
+      "name": "Right ankle pain",
+      "icd10": "M25.571"
+    },
+    {
+      "name": "Acute gout flare",
+      "icd10": "M10.9"
+    },
+    {
+      "name": "Hypertension",
+      "icd10": "I10"
+    },
+    {
+      "name": "Panic disorder",
+      "icd10": "F41.0"
+    },
+    {
+      "name": "Depression",
+      "icd10": "F32.A"
+    }
+  ]
+}
+```

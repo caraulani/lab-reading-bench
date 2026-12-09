@@ -1,0 +1,90 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "Ciprofloxacin",
+      "action": "started",
+      "strength": 500,
+      "unit": "mg"
+    },
+    {
+      "drug": "Naproxen",
+      "action": "continued",
+      "strength": 250,
+      "unit": "mg"
+    },
+    {
+      "drug": "Tramadol",
+      "action": "continued",
+      "strength": 100,
+      "unit": "mg"
+    },
+    {
+      "drug": "Hydroxyzin",
+      "action": "continued",
+      "strength": 50,
+      "unit": "mg"
+    },
+    {
+      "drug": "Levothyroxin",
+      "action": "continued",
+      "strength": 112,
+      "unit": "µg"
+    },
+    {
+      "drug": "Allopurinol",
+      "action": "continued",
+      "strength": 100,
+      "unit": "mg"
+    },
+    {
+      "drug": "Warfarin",
+      "action": "continued",
+      "strength": 5,
+      "unit": "mg"
+    },
+    {
+      "drug": "Digoxin",
+      "action": "continued",
+      "strength": 0.125,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "Hausarzt (GP)",
+      "date": "2026-06-16"
+    }
+  ],
+  "pending_results": [
+    "Blutkulturen",
+    "Urinkultur"
+  ],
+  "diagnoses": [
+    {
+      "name": "Akute Pyelonephritis",
+      "icd10": null
+    },
+    {
+      "name": "Arthrose",
+      "icd10": null
+    },
+    {
+      "name": "Angststörung",
+      "icd10": null
+    },
+    {
+      "name": "Hypothyreose",
+      "icd10": null
+    },
+    {
+      "name": "Gicht",
+      "icd10": null
+    },
+    {
+      "name": "Permanentes Vorhofflimmern",
+      "icd10": null
+    }
+  ]
+}
+```

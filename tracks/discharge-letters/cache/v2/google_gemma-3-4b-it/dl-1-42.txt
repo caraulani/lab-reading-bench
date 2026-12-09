@@ -1,0 +1,127 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "doxycycline",
+      "action": "started",
+      "strength": 100,
+      "unit": "mg"
+    },
+    {
+      "drug": "hydrALAZINE",
+      "action": "continued",
+      "strength": 100,
+      "unit": "mg"
+    },
+    {
+      "drug": "hydrOXYzine",
+      "action": "continued",
+      "strength": 50,
+      "unit": "mg"
+    },
+    {
+      "drug": "losartan",
+      "action": "continued",
+      "strength": 25,
+      "unit": "mg"
+    },
+    {
+      "drug": "aspirin",
+      "action": "continued",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "clopidogrel",
+      "action": "continued",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "levothyroxine",
+      "action": "continued",
+      "strength": 112,
+      "unit": "mcg"
+    },
+    {
+      "drug": "traZODone",
+      "action": "continued",
+      "strength": 50,
+      "unit": "mg"
+    },
+    {
+      "drug": "digoxin",
+      "action": "continued",
+      "strength": 0.125,
+      "unit": "mg"
+    },
+    {
+      "drug": "warfarin",
+      "action": "continued",
+      "strength": 4,
+      "unit": "mg"
+    },
+    {
+      "drug": "hydrALAZINE",
+      "action": "stopped",
+      "strength": 100,
+      "unit": "mg"
+    },
+    {
+      "drug": "hydrOXYzine",
+      "action": "stopped",
+      "strength": 50,
+      "unit": "mg"
+    },
+    {
+      "drug": "clopidogrel",
+      "action": "stopped",
+      "strength": 75,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "GP",
+      "date": "2026-06-17"
+    }
+  ],
+  "pending_results": [
+    "blood cultures"
+  ],
+  "diagnoses": [
+    {
+      "name": "community-acquired pneumonia",
+      "icd10": "J18.9"
+    },
+    {
+      "name": "hypertension",
+      "icd10": "I10"
+    },
+    {
+      "name": "anxiety",
+      "icd10": "F41.9"
+    },
+    {
+      "name": "ischemic heart disease",
+      "icd10": "I25.9"
+    },
+    {
+      "name": "gout",
+      "icd10": "M25.9"
+    },
+    {
+      "name": "hypothyroidism",
+      "icd10": "E03.9"
+    },
+    {
+      "name": "depression",
+      "icd10": "F32.9"
+    },
+    {
+      "name": "permanent atrial fibrillation",
+      "icd10": "I48.9"
+    }
+  ]
+}
+```

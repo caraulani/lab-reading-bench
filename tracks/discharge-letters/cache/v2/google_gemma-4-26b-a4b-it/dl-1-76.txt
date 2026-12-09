@@ -1,0 +1,149 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "Ramipril",
+      "action": "changed",
+      "strength": 10,
+      "unit": "mg"
+    },
+    {
+      "drug": "Tramadol",
+      "action": "continued",
+      "strength": 50,
+      "unit": "mg"
+    },
+    {
+      "drug": "Trazodon",
+      "action": "continued",
+      "strength": 50,
+      "unit": "mg"
+    },
+    {
+      "drug": "Paracetamol",
+      "action": "continued",
+      "strength": 325,
+      "unit": "mg"
+    },
+    {
+      "drug": "Levothyroxin",
+      "action": "continued",
+      "strength": 112,
+      "unit": "µg"
+    },
+    {
+      "drug": "Clopidogrel",
+      "action": "continued",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "Spironolacton",
+      "action": "continued",
+      "strength": 50,
+      "unit": "mg"
+    },
+    {
+      "drug": "Furosemid",
+      "action": "continued",
+      "strength": 80,
+      "unit": "mg"
+    },
+    {
+      "drug": "Carvedilol",
+      "action": "continued",
+      "strength": 6.25,
+      "unit": "mg"
+    },
+    {
+      "drug": "Omeprazol",
+      "action": "continued",
+      "strength": 10,
+      "unit": "mg"
+    },
+    {
+      "drug": "Glibenclamid",
+      "action": "continued",
+      "strength": 2.5,
+      "unit": "mg"
+    },
+    {
+      "drug": "Metformin",
+      "action": "continued",
+      "strength": 1000,
+      "unit": "mg"
+    },
+    {
+      "drug": "Digoxin",
+      "action": "continued",
+      "strength": 0.25,
+      "unit": "mg"
+    },
+    {
+      "drug": "Hydrochlorothiazid",
+      "action": "started",
+      "strength": 25,
+      "unit": "mg"
+    },
+    {
+      "drug": "Amlodipin",
+      "action": "started",
+      "strength": 10,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "Hausarzt (GP)",
+      "date": "2026-07-01"
+    }
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {
+      "name": "Kopfschmerzen",
+      "icd10": null
+    },
+    {
+      "name": "Hypertensive Entgleisung",
+      "icd10": null
+    },
+    {
+      "name": "Arterielle Hypertonie",
+      "icd10": null
+    },
+    {
+      "name": "Arthrose",
+      "icd10": null
+    },
+    {
+      "name": "Depression",
+      "icd10": null
+    },
+    {
+      "name": "Hypothyreose",
+      "icd10": null
+    },
+    {
+      "name": "Koronare Herzkrankheit",
+      "icd10": null
+    },
+    {
+      "name": "Chronische Herzinsuffizienz mit reduzierter Ejektionsfraktion",
+      "icd10": null
+    },
+    {
+      "name": "Gastroösophageale Refluxkrankheit",
+      "icd10": null
+    },
+    {
+      "name": "Diabetes mellitus Typ 2",
+      "icd10": null
+    },
+    {
+      "name": "Permanentes Vorhofflimmern",
+      "icd10": null
+    }
+  ]
+}
+```

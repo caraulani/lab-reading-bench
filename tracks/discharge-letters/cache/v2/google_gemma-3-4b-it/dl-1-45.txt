@@ -1,0 +1,75 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "carvedilol",
+      "action": "stopped",
+      "strength": 6.25,
+      "unit": "mg"
+    },
+    {
+      "drug": "amlodipine",
+      "action": "changed",
+      "strength": 2.5,
+      "unit": "mg"
+    },
+    {
+      "drug": "furosemide",
+      "action": "changed",
+      "strength": 20,
+      "unit": "mg"
+    },
+    {
+      "drug": "potassium chloride",
+      "action": "started",
+      "strength": 20,
+      "unit": "mEq"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "primary care provider",
+      "date": "2026-04-15"
+    }
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {
+      "name": "syncope",
+      "icd10": "R55"
+    },
+    {
+      "name": "hypotension",
+      "icd10": "I95.9"
+    },
+    {
+      "name": "chronic systolic heart failure",
+      "icd10": "I50.22"
+    },
+    {
+      "name": "hypertension",
+      "icd10": "I10"
+    },
+    {
+      "name": "depression",
+      "icd10": "F32.A"
+    },
+    {
+      "name": "chronic gout",
+      "icd10": "M1A.9XX0"
+    },
+    {
+      "name": "coronary artery disease",
+      "icd10": "I25.10"
+    },
+    {
+      "name": "hypokalemia",
+      "icd10": "E87.6"
+    },
+    {
+      "name": "gastroesophageal reflux disease",
+      "icd10": "K21.9"
+    }
+  ]
+}
+```

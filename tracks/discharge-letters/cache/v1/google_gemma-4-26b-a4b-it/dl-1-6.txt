@@ -1,0 +1,61 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "furosemide",
+      "action": "changed",
+      "strength": 80,
+      "unit": "mg"
+    },
+    {
+      "drug": "carvedilol",
+      "action": "started",
+      "strength": 25,
+      "unit": "mg"
+    },
+    {
+      "drug": "spironolactone",
+      "action": "started",
+      "strength": 50,
+      "unit": "mg"
+    },
+    {
+      "drug": "naproxen",
+      "action": "continued",
+      "strength": 250,
+      "unit": "mg"
+    },
+    {
+      "drug": "sertraline",
+      "action": "continued",
+      "strength": 100,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "Cardiology",
+      "date": "2026-07-07"
+    }
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {
+      "name": "Acute on chronic systolic heart failure",
+      "icd10": "I50.23"
+    },
+    {
+      "name": "Chronic systolic heart failure",
+      "icd10": "I50.22"
+    },
+    {
+      "name": "Osteoarthritis",
+      "icd10": "M19.90"
+    },
+    {
+      "name": "Depression",
+      "icd10": "F32.A"
+    }
+  ]
+}
+```

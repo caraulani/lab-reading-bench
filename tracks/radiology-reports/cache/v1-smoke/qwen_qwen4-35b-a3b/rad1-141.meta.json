@@ -1,0 +1,32 @@
+{
+ "requested": "qwen/qwen4-35b-a3b",
+ "prompt": "prompt.md 2026-12-09",
+ "id": "gen-1796799380-R6UDro8iZT9y8dHJI1tL",
+ "model": "qwen/qwen4-35b-a3b",
+ "provider": "Alibaba",
+ "created": 1796799380,
+ "usage": {
+  "prompt_tokens": 694,
+  "completion_tokens": 116,
+  "total_tokens": 810,
+  "cost": 0.000068808,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000068808,
+   "upstream_inference_prompt_cost": 0.000027048,
+   "upstream_inference_completions_cost": 0.00004176
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 69,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "saved": "2026-12-09T06:56:22.688Z"
+}

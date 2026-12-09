@@ -1,0 +1,1 @@
+{"unsure": true, "reason": "erythrocyte value is truncated in the report"}

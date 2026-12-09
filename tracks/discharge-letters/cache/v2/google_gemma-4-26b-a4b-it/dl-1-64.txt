@@ -1,0 +1,73 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "nitrofurantoin",
+      "action": "started",
+      "strength": 100,
+      "unit": "mg"
+    },
+    {
+      "drug": "metformin",
+      "action": "continued",
+      "strength": 750,
+      "unit": "mg"
+    },
+    {
+      "drug": "glipizide",
+      "action": "continued",
+      "strength": 2.5,
+      "unit": "mg"
+    },
+    {
+      "drug": "amlodipine",
+      "action": "continued",
+      "strength": 2.5,
+      "unit": "mg"
+    },
+    {
+      "drug": "losartan",
+      "action": "continued",
+      "strength": 25,
+      "unit": "mg"
+    },
+    {
+      "drug": "allopurinol",
+      "action": "continued",
+      "strength": 200,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "primary care provider",
+      "date": "2026-09-01"
+    }
+  ],
+  "pending_results": [
+    "blood cultures"
+  ],
+  "diagnoses": [
+    {
+      "name": "Fever",
+      "icd10": "R50.9"
+    },
+    {
+      "name": "Urinary tract infection",
+      "icd10": "N39.0"
+    },
+    {
+      "name": "Type 2 diabetes mellitus",
+      "icd10": "E11.9"
+    },
+    {
+      "name": "Hypertension",
+      "icd10": "I10"
+    },
+    {
+      "name": "Chronic gout",
+      "icd10": "M1A.9XX0"
+    }
+  ]
+}
+```

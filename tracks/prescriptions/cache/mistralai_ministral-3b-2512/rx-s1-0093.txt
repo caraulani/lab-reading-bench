@@ -1,0 +1,15 @@
+```json
+{"drug": "quetiapine", "strength": 300, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "bid", "duration": null, "dose": 2, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+
+{"drug": "prednisolone", "strength": 5, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "daily", "duration": 4, "dose": 30, "dose_unit": "mg", "max_per_day": null, "taper": {"first_mg": 30, "last_mg": 10}}
+
+{"drug": "triamterene / hydrochlorothiazide", "strength": [25, 37.5], "unit": "mg", "form": "tablet", "route": "oral", "frequency": "q6PM", "duration": null, "dose": 2, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+
+{"drug": "insulin glargine", "strength": 100, "unit": "units/mL", "form": "injection", "route": "subcutaneous", "frequency": "daily", "duration": null, "dose": 15, "dose_unit": "units", "max_per_day": null, "taper": null}
+
+{"drug": "olanzapine", "strength": 10, "unit": "mg", "form": "orally disintegrating tablet", "route": "oral", "frequency": "qn", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+
+{"drug": "lisinopril", "strength": 2.5, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "daily", "duration": null, "dose": 0.5, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+
+{"drug": "tamsulosin", "strength": 400, "unit": "mcg", "form": "capsule", "route": "oral", "frequency": "qn", "duration": null, "dose": 1, "dose_unit": "capsule", "max_per_day": null, "taper": null}
+```

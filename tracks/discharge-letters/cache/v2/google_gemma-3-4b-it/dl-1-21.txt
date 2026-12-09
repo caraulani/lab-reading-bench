@@ -1,0 +1,133 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "apixaban",
+      "action": "started",
+      "strength": 5,
+      "unit": "mg"
+    },
+    {
+      "drug": "clopidogrel",
+      "action": "continued",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "omeprazole",
+      "action": "continued",
+      "strength": 10,
+      "unit": "mg"
+    },
+    {
+      "drug": "clonazepam",
+      "action": "continued",
+      "strength": 0.5,
+      "unit": "mg"
+    },
+    {
+      "drug": "allopurinol",
+      "action": "continued",
+      "strength": 300,
+      "unit": "mg"
+    },
+    {
+      "drug": "digoxin",
+      "action": "continued",
+      "strength": 0.25,
+      "unit": "mg"
+    },
+    {
+      "drug": "glibenclamide",
+      "action": "continued",
+      "strength": 1.25,
+      "unit": "mg"
+    },
+    {
+      "drug": "atorvastatin",
+      "action": "continued",
+      "strength": 40,
+      "unit": "mg"
+    },
+    {
+      "drug": "potassium chloride",
+      "action": "continued",
+      "strength": 10,
+      "unit": "mEq"
+    },
+    {
+      "drug": "losartan",
+      "action": "continued",
+      "strength": 25,
+      "unit": "mg"
+    },
+    {
+      "drug": "hydralazine",
+      "action": "continued",
+      "strength": 100,
+      "unit": "mg"
+    },
+    {
+      "drug": "clopidogrel",
+      "action": "stopped",
+      "strength": 75,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "Cardiology clinic",
+      "date": "2026-06-02"
+    },
+    {
+      "with": "GP",
+      "date": "2026-05-27"
+    }
+  ],
+  "pending_results": [
+    "thyroid function tests"
+  ],
+  "diagnoses": [
+    {
+      "name": "atrial fibrillation",
+      "icd10": "I45"
+    },
+    {
+      "name": "ischemic heart disease",
+      "icd10": "I25"
+    },
+    {
+      "name": "gastro-oesophageal reflux disease",
+      "icd10": "K20"
+    },
+    {
+      "name": "panic disorder",
+      "icd10": "F41.9"
+    },
+    {
+      "name": "gout",
+      "icd10": "M10"
+    },
+    {
+      "name": "type 2 diabetes",
+      "icd10": "E11"
+    },
+    {
+      "name": "hyperlipidaemia",
+      "icd10": "E78"
+    },
+    {
+      "name": "hypokalaemia",
+      "icd10": "E55"
+    },
+    {
+      "name": "hypothyroidism",
+      "icd10": "E03"
+    },
+    {
+      "name": "hypertension",
+      "icd10": "I10"
+    }
+  ]
+}
+```

@@ -1,0 +1,42 @@
+```json
+{
+  "medication_changes": [
+    {"drug": "metformin", "action": "stopped", "strength": 850, "unit": "mg"},
+    {"drug": "lisinopril", "action": "held", "strength": 30, "unit": "mg"},
+    {"drug": "naproxen", "action": "stopped", "strength": 500, "unit": "mg"},
+    {"drug": "metoprolol tartrate", "action": "continued", "strength": 75, "unit": "mg"},
+    {"drug": "tramadol", "action": "continued", "strength": 100, "unit": "mg"},
+    {"drug": "acetaminophen", "action": "continued", "strength": 325, "unit": "mg"},
+    {"drug": "glyburide", "action": "continued", "strength": 2.5, "unit": "mg"},
+    {"drug": "tamsulosin", "action": "continued", "strength": 0.4, "unit": "mg"},
+    {"drug": "levothyroxine", "action": "continued", "strength": 125, "unit": "mcg"},
+    {"drug": "potassium chloride", "action": "continued", "strength": 20, "unit": "mEq"},
+    {"drug": "clonazepam", "action": "continued", "strength": 2, "unit": "mg"},
+    {"drug": "pantoprazole", "action": "continued", "strength": 40, "unit": "mg"},
+    {"drug": "hydralazine", "action": "stopped", "strength": 50, "unit": "mg"},
+    {"drug": "sertraline", "action": "continued", "strength": 100, "unit": "mg"},
+    {"drug": "simvastatin", "action": "continued", "strength": 20, "unit": "mg"}
+  ],
+  "follow_ups": [
+    {"with": "Nephrology clinic", "date": "2026-10-09"},
+    {"with": "Primary care provider", "date": "2026-10-14"}
+  ],
+  "pending_results": [
+    "Renal ultrasound report"
+  ],
+  "diagnoses": [
+    {"name": "Dehydration", "icd10": "E86.0"},
+    {"name": "Acute kidney injury", "icd10": "N17.9"},
+    {"name": "Type 2 diabetes mellitus", "icd10": "E11.9"},
+    {"name": "Hypertension", "icd10": "I10"},
+    {"name": "Osteoarthritis", "icd10": "M19.90"},
+    {"name": "Benign prostatic hyperplasia", "icd10": "N40.0"},
+    {"name": "Hypothyroidism", "icd10": "E03.9"},
+    {"name": "Hypokalemia", "icd10": "E87.6"},
+    {"name": "Panic disorder", "icd10": "F41.0"},
+    {"name": "Gastroesophageal reflux disease", "icd10": "K21.9"},
+    {"name": "Depression", "icd10": "F32.A"},
+    {"name": "Hyperlipidemia", "icd10": "E78.5"}
+  ]
+}
+```

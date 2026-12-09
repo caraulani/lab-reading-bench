@@ -1,0 +1,1 @@
+{"unsure": true, "reason": "Two different 'Protein, Total' results are printed (12.7 and 18.5), so the report does not identify a single value."}

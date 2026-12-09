@@ -1,0 +1,13 @@
+```json
+{"drug": "prednisone", "strength": 5, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "daily", "duration": 2, "dose": 4, "dose_unit": "tablet", "max_per_day": null, "taper": {"first_mg": 20, "last_mg": 10}}
+
+{"drug": "prednisone", "strength": 5, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "daily", "duration": 2, "dose": 2, "dose_unit": "tablet", "max_per_day": null, "taper": {"first_mg": 10, "last_mg": 0}}
+
+{"drug": "norliqua", "strength": [5, 5], "unit": [mg, "mL"], "form": "oral solution", "route": "oral", "frequency": "daily", "duration": null, "dose": 5, "dose_unit": "mL", "max_per_day": null, "taper": null}
+
+{"drug": "provera", "strength": 2.5, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "q6h", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+
+{"drug": "methotrexate", "strength": 7.5, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "weekly", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+
+{"drug": "propranolol", "strength": 20, "unit": "mg/mL", "form": "oral solution", "route": "oral", "frequency": "bid", "duration": null, "dose": 40, "dose_unit": "mg", "max_per_day": 80, "taper": null}
+```

@@ -1,0 +1,1 @@
+{"drug": "ondansetron", "strength": 8, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "tid", "duration": 14, "dose": 2, "dose_unit": "tablet", "max_per_day": null, "taper": null}

@@ -1,0 +1,135 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "Atorvastatin",
+      "action": "started",
+      "strength": 40,
+      "unit": "mg"
+    },
+    {
+      "drug": "Clopidogrel",
+      "action": "started",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "Levothyroxin",
+      "action": "continued",
+      "strength": 100,
+      "unit": "µg"
+    },
+    {
+      "drug": "Warfarin",
+      "action": "continued",
+      "strength": null,
+      "unit": null
+    },
+    {
+      "drug": "Acetylsalicylsäure",
+      "action": "continued",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "Glipizid",
+      "action": "continued",
+      "strength": 2.5,
+      "unit": "mg"
+    },
+    {
+      "drug": "Carvedilol",
+      "action": "continued",
+      "strength": 12.5,
+      "unit": "mg"
+    },
+    {
+      "drug": "Furosemid",
+      "action": "continued",
+      "strength": 80,
+      "unit": "mg"
+    },
+    {
+      "drug": "Clonazepam",
+      "action": "continued",
+      "strength": 1,
+      "unit": "mg"
+    },
+    {
+      "drug": "Paracetamol",
+      "action": "continued",
+      "strength": 325,
+      "unit": "mg"
+    },
+    {
+      "drug": "Tramadol",
+      "action": "continued",
+      "strength": 100,
+      "unit": "mg"
+    },
+    {
+      "drug": "Naproxen",
+      "action": "continued",
+      "strength": 250,
+      "unit": "mg"
+    },
+    {
+      "drug": "Hydrochlorothiazid",
+      "action": "continued",
+      "strength": 12.5,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "kardiologische Ambulanz",
+      "date": "2026-02-08"
+    },
+    {
+      "with": "Hausarzt",
+      "date": "2026-05-03"
+    }
+  ],
+  "pending_results": [
+    "HbA1c"
+  ],
+  "diagnoses": [
+    {
+      "name": "Nicht-ST-Hebungsinfarkt (NSTEMI)",
+      "icd10": "I21.0"
+    },
+    {
+      "name": "Hypothyreose",
+      "icd10": "E03.9"
+    },
+    {
+      "name": "Permanentes Vorhofflimmern",
+      "icd10": "I48.9"
+    },
+    {
+      "name": "Koronare Herzkrankheit",
+      "icd10": "I25.9"
+    },
+    {
+      "name": "Diabetes mellitus Typ 2",
+      "icd10": "E11.9"
+    },
+    {
+      "name": "Chronische Herzinsuffizienz mit reduzierter Ejektionsfraktion",
+      "icd10": "I50.9"
+    },
+    {
+      "name": "Panikstörung",
+      "icd10": "F41.9"
+    },
+    {
+      "name": "Arthrose",
+      "icd10": "M19.90"
+    },
+    {
+      "name": "Arterielle Hypertonie",
+      "icd10": "I10"
+    }
+  ]
+}
+```

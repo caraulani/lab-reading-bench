@@ -1,0 +1,1 @@
+{"unsure": true, "reason": "The report lists two different values for MCV (121.7 and 170.0)."}

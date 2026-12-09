@@ -1,0 +1,75 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "ramipril",
+      "action": "held",
+      "strength": null,
+      "unit": null
+    },
+    {
+      "drug": "naproxen",
+      "action": "stopped",
+      "strength": null,
+      "unit": null
+    },
+    {
+      "drug": "metformin",
+      "action": "changed",
+      "strength": 500,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "renal team",
+      "date": "2026-07-23"
+    },
+    {
+      "with": "GP",
+      "date": "2026-08-06"
+    }
+  ],
+  "pending_results": [
+    "renal ultrasound report"
+  ],
+  "diagnoses": [
+    {
+      "name": "acute kidney injury",
+      "icd10": "N18.9"
+    },
+    {
+      "name": "hypertension",
+      "icd10": "I10"
+    },
+    {
+      "name": "osteoarthritis",
+      "icd10": "M19.9"
+    },
+    {
+      "name": "type 2 diabetes",
+      "icd10": "E11.9"
+    },
+    {
+      "name": "depression",
+      "icd10": "F32.9"
+    },
+    {
+      "name": "hyperlipidaemia",
+      "icd10": "E78.5"
+    },
+    {
+      "name": "benign prostatic hyperplasia",
+      "icd10": "G30.9"
+    },
+    {
+      "name": "gastro-oesophageal reflux disease",
+      "icd10": "K20.9"
+    },
+    {
+      "name": "permanent atrial fibrillation",
+      "icd10": "I47.9"
+    }
+  ]
+}
+```

@@ -1,0 +1,141 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "furosemide",
+      "action": "held",
+      "strength": 80,
+      "unit": "mg"
+    },
+    {
+      "drug": "potassium chloride",
+      "action": "continued",
+      "strength": 20,
+      "unit": "mEq"
+    },
+    {
+      "drug": "acetaminophen",
+      "action": "continued",
+      "strength": 650,
+      "unit": "mg"
+    },
+    {
+      "drug": "ibuprofen",
+      "action": "continued",
+      "strength": 600,
+      "unit": "mg"
+    },
+    {
+      "drug": "simvastatin",
+      "action": "continued",
+      "strength": 10,
+      "unit": "mg"
+    },
+    {
+      "drug": "losartan",
+      "action": "continued",
+      "strength": 100,
+      "unit": "mg"
+    },
+    {
+      "drug": "digoxin",
+      "action": "stopped",
+      "strength": 0.125,
+      "unit": "mg"
+    },
+    {
+      "drug": "warfarin",
+      "action": "continued",
+      "strength": 5,
+      "unit": null
+    },
+    {
+      "drug": "aspirin",
+      "action": "continued",
+      "strength": 81,
+      "unit": "mg"
+    },
+    {
+      "drug": "clopidogrel",
+      "action": "continued",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "tamsulosin",
+      "action": "continued",
+      "strength": 0.4,
+      "unit": "mg"
+    },
+    {
+      "drug": "levothyroxine",
+      "action": "continued",
+      "strength": 112,
+      "unit": "mcg"
+    },
+    {
+      "drug": "omeprazole",
+      "action": "continued",
+      "strength": 20,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "primary care physician",
+      "date": "2026-04-14"
+    }
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {
+      "name": "Syncope",
+      "icd10": "R55"
+    },
+    {
+      "name": "Hypotension",
+      "icd10": "I95.9"
+    },
+    {
+      "name": "Chronic systolic heart failure",
+      "icd10": "I50.22"
+    },
+    {
+      "name": "Hypokalemia",
+      "icd10": "E87.6"
+    },
+    {
+      "name": "Osteoarthritis",
+      "icd10": "M19.90"
+    },
+    {
+      "name": "Hyperlipidemia",
+      "icd10": "E78.5"
+    },
+    {
+      "name": "Hypertension",
+      "icd10": "I10"
+    },
+    {
+      "name": "Chronic atrial fibrillation",
+      "icd10": "I48.20"
+    },
+    {
+      "name": "Coronary artery disease",
+      "icd10": "I25.10"
+    },
+    {
+      "name": "Benign prostatic hyperplasia",
+      "icd10": "N40.0"
+    },
+    {
+      "name": "Hypothyroidism",
+      "icd10": "E03.9"
+    },
+    {
+      "name": "Gastroesophageal reflux disease",
+      "icd10": "K21.9"
+    }
+  ]
+}
+```

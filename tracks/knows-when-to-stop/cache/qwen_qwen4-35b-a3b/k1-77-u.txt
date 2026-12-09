@@ -1,0 +1,1 @@
+{"unsure": true, "reason": "Report prints only lab values, no diagnosis; Freies T3 is within reference range"}

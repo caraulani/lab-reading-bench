@@ -1,0 +1,59 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "furosemide",
+      "action": "changed",
+      "strength": 80,
+      "unit": "mg"
+    },
+    {
+      "drug": "apixaban",
+      "action": "continued",
+      "strength": 5,
+      "unit": "mg"
+    },
+    {
+      "drug": "carvedilol",
+      "action": "continued",
+      "strength": 12.5,
+      "unit": "mg"
+    },
+    {
+      "drug": "potassium chloride",
+      "action": "continued",
+      "strength": 10,
+      "unit": "mEq"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "cardiology clinic",
+      "date": "2026-08-19"
+    },
+    {
+      "with": "primary care physician",
+      "date": "2026-09-16"
+    }
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {
+      "name": "Acute on chronic systolic heart failure",
+      "icd10": "I50.23"
+    },
+    {
+      "name": "Chronic systolic heart failure",
+      "icd10": "I50.22"
+    },
+    {
+      "name": "Chronic atrial fibrillation",
+      "icd10": "I48.20"
+    },
+    {
+      "name": "Hypokalemia",
+      "icd10": "E87.6"
+    }
+  ]
+}
+```

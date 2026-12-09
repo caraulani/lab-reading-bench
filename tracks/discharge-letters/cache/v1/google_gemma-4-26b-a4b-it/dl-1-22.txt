@@ -1,0 +1,59 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "apixaban",
+      "action": "started",
+      "strength": 5,
+      "unit": "mg"
+    },
+    {
+      "drug": "potassium chloride",
+      "action": "continued",
+      "strength": 20,
+      "unit": "mEq"
+    },
+    {
+      "drug": "pantoprazole",
+      "action": "continued",
+      "strength": 20,
+      "unit": "mg"
+    },
+    {
+      "drug": "allopurinol",
+      "action": "continued",
+      "strength": 200,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "Anticoagulation clinic",
+      "date": "2026-01-26"
+    },
+    {
+      "with": "GP",
+      "date": "2026-02-08"
+    }
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {
+      "name": "Left leg deep vein thrombosis",
+      "icd10": null
+    },
+    {
+      "name": "Hypokalaemia",
+      "icd10": null
+    },
+    {
+      "name": "Gastro-oesophageal reflux disease",
+      "icd10": null
+    },
+    {
+      "name": "Gout",
+      "icd10": null
+    }
+  ]
+}
+```

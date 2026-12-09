@@ -1,0 +1,33 @@
+{
+ "requested": "google/gemma-4-26b-a4b-it",
+ "prompt_sha256": "ba9d4fda143af834348bfd6110cbc528453e6c6dedf57ac410c8035225e7e6ad",
+ "item": "Label excerpt (Ceftriaxone for Injection, USP, Pharmacy Bulk Package (Hospira); DailyMed setid 36c07ebf-b091-483e-b2c4-f0fc0c2b4186):\n\"For the treatment of skin and skin structure infections, the recommended total daily dose is 50 to 75 mg/kg given once a day (or in equally divided doses twice a day). The total daily dose should not exceed 2 grams. For the treatment of serious miscellaneous infections other than meningitis, the recommended total daily dose is 50 to 75 mg/kg, given in divided doses every 12 hours. The total daily dose should not exceed 2 grams. In the treatment of meningitis, it is recommended that the initial therapeutic dose be 100 mg/kg (not to exceed 4 grams). Thereafter, a total daily dose of 100 mg/kg/day (not to exceed 4 grams daily) is recommended. The daily dose may be administered once a day (or in equally divided doses every 12 hours). The usual duration of therapy is 7 to 14 days.\"\n\nPatient: child, 40,8 kg, skin and skin structure infection. Order: ceftriaxone at the top of the label's daily range per kg, given once a day.\nWhat is the daily dose in mg?",
+ "id": "gen-1796800050-m5Qd4o4P16IzMyjFoDMX",
+ "model": "google/gemma-4-26b-a4b-it",
+ "provider": "Darkbloom",
+ "created": 1796800050,
+ "usage": {
+  "prompt_tokens": 502,
+  "completion_tokens": 21,
+  "total_tokens": 523,
+  "cost": 0.00002579445,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00002579445,
+   "upstream_inference_prompt_cost": 0.0000223641,
+   "upstream_inference_completions_cost": 0.00000343035
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "saved": "2026-12-09T07:07:30.816Z"
+}

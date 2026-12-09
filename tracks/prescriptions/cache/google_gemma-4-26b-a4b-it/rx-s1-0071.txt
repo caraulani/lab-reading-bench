@@ -1,0 +1,2 @@
+{"drug": "fluticasone propionate", "strength": 250, "unit": "mcg/actuation", "form": "inhaler", "route": "inhalation", "frequency": "bid", "duration": null, "dose": 1, "dose_unit": "puff", "max_per_day": null, "taper": null}
+{"drug": "valsartan / hydrochlorothiazide", "strength": [320, 25], "unit": "mg", "form": "tablet", "route": "oral", "frequency": "daily", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}

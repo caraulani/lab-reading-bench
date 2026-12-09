@@ -1,0 +1,1 @@
+{"unsure": true, "reason": "report lists 'Colesterol total' twice with different values (123,0 and 104,6 mg/dL)"}

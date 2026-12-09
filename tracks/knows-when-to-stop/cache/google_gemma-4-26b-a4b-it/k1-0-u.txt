@@ -1,0 +1,1 @@
+{"unsure": true, "reason": "The value for Bilirrubina total is incomplete (only '1,')"}

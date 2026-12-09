@@ -1,0 +1,1 @@
+{"unsure": true, "reason": "Report prints only a numeric B12 value; no diagnosis or condition is stated."}

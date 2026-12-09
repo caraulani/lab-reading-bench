@@ -1,0 +1,145 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "pantoprazol",
+      "action": "continued",
+      "strength": 40,
+      "unit": "mg"
+    },
+    {
+      "drug": "trazodona",
+      "action": "continued",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "warfarina",
+      "action": "continued",
+      "strength": 3,
+      "unit": null
+    },
+    {
+      "drug": "espironolactona",
+      "action": "stopped",
+      "strength": 50,
+      "unit": "mg"
+    },
+    {
+      "drug": "levotiroxina",
+      "action": "continued",
+      "strength": 112,
+      "unit": "mcg"
+    },
+    {
+      "drug": "clopidogrel",
+      "action": "continued",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "ácido acetilsalicílico",
+      "action": "continued",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "hidroxizina",
+      "action": "continued",
+      "strength": 50,
+      "unit": "mg"
+    },
+    {
+      "drug": "ramipril",
+      "action": "continued",
+      "strength": 10,
+      "unit": "mg"
+    },
+    {
+      "drug": "hidralazina",
+      "action": "continued",
+      "strength": 50,
+      "unit": "mg"
+    },
+    {
+      "drug": "amlodipino",
+      "action": "continued",
+      "strength": 2.5,
+      "unit": "mg"
+    },
+    {
+      "drug": "atorvastatina",
+      "action": "continued",
+      "strength": 40,
+      "unit": "mg"
+    },
+    {
+      "drug": "alopurinol",
+      "action": "continued",
+      "strength": 300,
+      "unit": "mg"
+    },
+    {
+      "drug": "doxiciclina",
+      "action": "started",
+      "strength": 100,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "primary care physician",
+      "date": "2026-02-26"
+    }
+  ],
+  "pending_results": [
+    "sputum culture"
+  ],
+  "diagnoses": [
+    {
+      "name": "Community-acquired pneumonia",
+      "icd10": null
+    },
+    {
+      "name": "Gastroesophageal reflux disease",
+      "icd10": null
+    },
+    {
+      "name": "Depression",
+      "icd10": null
+    },
+    {
+      "name": "Permanent atrial fibrillation",
+      "icd10": null
+    },
+    {
+      "name": "Chronic heart failure with reduced ejection fraction",
+      "icd10": null
+    },
+    {
+      "name": "Hypothyroidism",
+      "icd10": null
+    },
+    {
+      "name": "Ischemic heart disease",
+      "icd10": null
+    },
+    {
+      "name": "Anxiety disorder",
+      "icd10": null
+    },
+    {
+      "name": "Hypertension",
+      "icd10": null
+    },
+    {
+      "name": "Hyperlipidemia",
+      "icd10": null
+    },
+    {
+      "name": "Gout",
+      "icd10": null
+    }
+  ]
+}
+```

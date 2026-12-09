@@ -1,0 +1,5 @@
+{"drug": "prednisolone", "strength": 4, "unit": "mg/mL", "form": "oral solution", "route": "oral", "frequency": "qid", "duration": 5, "dose": 2.5, "dose_unit": "mL", "max_per_day": null, "taper": null}
+{"drug": "trazodone", "strength": 25, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "qid", "duration": null, "dose": 0.5, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "tramadol", "strength": 200, "unit": "mg", "form": "extended-release tablet", "route": "oral", "frequency": "bid", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "bucapsol", "strength": 10, "unit": "mg", "form": "capsule", "route": "oral", "frequency": "bid", "duration": null, "dose": 1, "dose_unit": "capsule", "max_per_day": null, "taper": null}
+{"drug": "nitrofurantoin", "strength": 5, "unit": "mg/mL", "form": "oral suspension", "route": "oral", "frequency": "bid", "duration": 10, "dose": 5, "dose_unit": "mL", "max_per_day": null, "taper": null}

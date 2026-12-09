@@ -1,0 +1,47 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "cephalexin",
+      "action": "started",
+      "strength": 500,
+      "unit": "mg"
+    },
+    {
+      "drug": "carvedilol",
+      "action": "continued",
+      "strength": 25,
+      "unit": "mg"
+    },
+    {
+      "drug": "allopurinol",
+      "action": "continued",
+      "strength": 300,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "PCP",
+      "date": "2026-08-09"
+    }
+  ],
+  "pending_results": [
+    "Blood cultures"
+  ],
+  "diagnoses": [
+    {
+      "name": "Cellulitis of the right lower leg",
+      "icd10": null
+    },
+    {
+      "name": "Chronic systolic heart failure",
+      "icd10": null
+    },
+    {
+      "name": "Chronic gout",
+      "icd10": null
+    }
+  ]
+}
+```

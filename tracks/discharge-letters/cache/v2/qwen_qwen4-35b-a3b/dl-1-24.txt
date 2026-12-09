@@ -1,0 +1,40 @@
+```json
+{
+  "medication_changes": [
+    {"drug": "glyburide", "action": "stopped", "strength": 2.5, "unit": "mg"},
+    {"drug": "clonidine", "action": "continued", "strength": 0.1, "unit": "mg"},
+    {"drug": "clonazepam", "action": "continued", "strength": 0.5, "unit": "mg"},
+    {"drug": "losartan", "action": "continued", "strength": 25, "unit": "mg"},
+    {"drug": "levothyroxine (Levoxyl)", "action": "continued", "strength": 112, "unit": "mcg"},
+    {"drug": "carvedilol", "action": "continued", "strength": 12.5, "unit": "mg"},
+    {"drug": "sertraline", "action": "continued", "strength": 100, "unit": "mg"},
+    {"drug": "tamsulosin", "action": "continued", "strength": 0.4, "unit": "mg"},
+    {"drug": "naproxen (Naprosyn)", "action": "continued", "strength": 375, "unit": "mg"},
+    {"drug": "acetaminophen (APAP)", "action": "continued", "strength": 500, "unit": "mg"},
+    {"drug": "metformin", "action": "continued", "strength": 850, "unit": "mg"},
+    {"drug": "aspirin", "action": "continued", "strength": 81, "unit": "mg"},
+    {"drug": "potassium chloride (Klor-Con)", "action": "continued", "strength": 10, "unit": "mEq"}
+  ],
+  "follow_ups": [
+    {"with": "diabetes clinic", "date": "2026-11-24"},
+    {"with": "PCP", "date": "2026-11-13"}
+  ],
+  "pending_results": [
+    "Hemoglobin A1c"
+  ],
+  "diagnoses": [
+    {"name": "Low blood sugar (hypoglycemia)", "icd10": "E16.2"},
+    {"name": "Hypoglycemia due to type 2 diabetes", "icd10": "E11.649"},
+    {"name": "Type 2 diabetes mellitus", "icd10": "E11.9"},
+    {"name": "Hypertension", "icd10": "I10"},
+    {"name": "Panic disorder", "icd10": "F41.0"},
+    {"name": "Hypothyroidism", "icd10": "E03.9"},
+    {"name": "Chronic systolic heart failure", "icd10": "I50.22"},
+    {"name": "Depression", "icd10": "F32.A"},
+    {"name": "Benign prostatic hyperplasia", "icd10": "N40.0"},
+    {"name": "Osteoarthritis", "icd10": "M19.90"},
+    {"name": "Coronary artery disease", "icd10": "I25.10"},
+    {"name": "Hypokalemia", "icd10": "E87.6"}
+  ]
+}
+```

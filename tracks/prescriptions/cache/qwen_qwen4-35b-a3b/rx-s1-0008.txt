@@ -1,0 +1,5 @@
+{"drug": "prednisone", "strength": 5, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "daily", "duration": 4, "dose": 4, "dose_unit": "tablet", "max_per_day": null, "taper": {"first_mg": 20, "last_mg": 10}}
+{"drug": "norliqva", "strength": 1, "unit": "mg/mL", "form": "oral solution", "route": "oral", "frequency": "daily", "duration": null, "dose": 5, "dose_unit": "mL", "max_per_day": null, "taper": null}
+{"drug": "medroxyprogesterone", "strength": 2.5, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "daily", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "methotrexate", "strength": 7.5, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "weekly", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "propranolol", "strength": 4, "unit": "mg/mL", "form": "oral solution", "route": "oral", "frequency": "bid", "duration": null, "dose": 10, "dose_unit": "mL", "max_per_day": null, "taper": null}

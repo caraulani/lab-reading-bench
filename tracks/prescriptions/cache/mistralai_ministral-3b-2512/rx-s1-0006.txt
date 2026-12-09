@@ -1,0 +1,5 @@
+```jsonl
+{"drug": "glyburide", "strength": 6, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "daily", "duration": 14, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+
+{"drug": "atorvastatin", "strength": [20, 5], "unit": "mg/mL", "form": "oral suspension", "route": "oral", "frequency": "daily", "duration": null, "dose": 30, "dose_unit": "mg", "max_per_day": null, "taper": null}
+```

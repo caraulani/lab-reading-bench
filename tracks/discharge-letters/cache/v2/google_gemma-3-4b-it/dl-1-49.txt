@@ -1,0 +1,117 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "atorvastatin",
+      "action": "held",
+      "strength": null,
+      "unit": null
+    },
+    {
+      "drug": "clopidogrel",
+      "action": "continued",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "hydroxyzine",
+      "action": "continued",
+      "strength": 50,
+      "unit": "mg"
+    },
+    {
+      "drug": "furosemide",
+      "action": "continued",
+      "strength": 80,
+      "unit": "mg"
+    },
+    {
+      "drug": "carvedilol",
+      "action": "continued",
+      "strength": 12.5,
+      "unit": "mg"
+    },
+    {
+      "drug": "spironolactone",
+      "action": "continued",
+      "strength": 50,
+      "unit": "mg"
+    },
+    {
+      "drug": "allopurinol",
+      "action": "continued",
+      "strength": 300,
+      "unit": "mg"
+    },
+    {
+      "drug": "omeprazole",
+      "action": "continued",
+      "strength": 40,
+      "unit": "mg"
+    },
+    {
+      "drug": "sertraline",
+      "action": "continued",
+      "strength": 150,
+      "unit": "mg"
+    },
+    {
+      "drug": "glipizide",
+      "action": "continued",
+      "strength": 5,
+      "unit": "mg"
+    },
+    {
+      "drug": "metformin",
+      "action": "continued",
+      "strength": 1000,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "GP",
+      "date": "2026-11-01"
+    }
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {
+      "name": "Rhabdomyolysis",
+      "icd10": "M66.9"
+    },
+    {
+      "name": "Hyperlipidaemia",
+      "icd10": "E78.5"
+    },
+    {
+      "name": "Ischaemic heart disease",
+      "icd10": "I25.9"
+    },
+    {
+      "name": "Anxiety",
+      "icd10": "F41.9"
+    },
+    {
+      "name": "Heart failure with reduced ejection fraction",
+      "icd10": "I50.9"
+    },
+    {
+      "name": "Gout",
+      "icd10": "M19.9"
+    },
+    {
+      "name": "Gastro-oesophageal reflux disease",
+      "icd10": "K20.9"
+    },
+    {
+      "name": "Depression",
+      "icd10": "F32.9"
+    },
+    {
+      "name": "Type 2 diabetes",
+      "icd10": "E11.9"
+    }
+  ]
+}
+```

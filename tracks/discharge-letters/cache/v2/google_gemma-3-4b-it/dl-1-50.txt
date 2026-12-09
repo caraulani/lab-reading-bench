@@ -1,0 +1,71 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "amlodipine",
+      "action": "continued",
+      "strength": 2.5,
+      "unit": "mg"
+    },
+    {
+      "drug": "furosemide",
+      "action": "continued",
+      "strength": 80,
+      "unit": "mg"
+    },
+    {
+      "drug": "hydralazine",
+      "action": "continued",
+      "strength": 100,
+      "unit": "mg"
+    },
+    {
+      "drug": "spironolactone",
+      "action": "continued",
+      "strength": 25,
+      "unit": "mg"
+    },
+    {
+      "drug": "hydrochlorothiazide",
+      "action": "continued",
+      "strength": 25,
+      "unit": "mg"
+    },
+    {
+      "drug": "clonidine",
+      "action": "continued",
+      "strength": 0.1,
+      "unit": "mg"
+    },
+    {
+      "drug": "ramipril",
+      "action": "held"
+    },
+    {
+      "drug": "carvedilol",
+      "action": "stopped"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "GP",
+      "date": "2026-08-13"
+    }
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {
+      "name": "Hypotension",
+      "icd10": null
+    },
+    {
+      "name": "Heart failure with reduced ejection fraction",
+      "icd10": "I50.9"
+    },
+    {
+      "name": "Hypertension",
+      "icd10": "I10"
+    }
+  ]
+}
+```

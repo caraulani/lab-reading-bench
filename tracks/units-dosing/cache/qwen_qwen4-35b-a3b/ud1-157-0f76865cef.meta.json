@@ -1,0 +1,33 @@
+{
+ "requested": "qwen/qwen4-35b-a3b",
+ "prompt_sha256": "ba9d4fda143af834348bfd6110cbc528453e6c6dedf57ac410c8035225e7e6ad",
+ "item": "Label excerpt (Digoxin Injection, USP 250 mcg/mL (Hikma, repackaged by Henry Schein); DailyMed setid 98d2ad5b-9ffa-4456-9a01-567636c3a4d2):\n\"Digoxin Injection: 500 mcg/2 mL (250 mcg/mL) single-dose ampuls.\"\n\nOrder: digoxin 0,125 mg IV.\nHow many ml of the injection should be given?",
+ "id": "gen-1796800058-OTKgKM36paO2I4Uyndys",
+ "model": "qwen/qwen4-35b-a3b",
+ "provider": "AkashML",
+ "created": 1796800058,
+ "usage": {
+  "prompt_tokens": 324,
+  "completion_tokens": 51,
+  "total_tokens": 375,
+  "cost": 0.0000378,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0000378,
+   "upstream_inference_prompt_cost": 0.00001944,
+   "upstream_inference_completions_cost": 0.00001836
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 34,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "saved": "2026-12-09T07:07:39.212Z"
+}

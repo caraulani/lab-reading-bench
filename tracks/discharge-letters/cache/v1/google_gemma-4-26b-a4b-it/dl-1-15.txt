@@ -1,0 +1,65 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "sertraline",
+      "action": "held",
+      "strength": 150,
+      "unit": "mg"
+    },
+    {
+      "drug": "potassium chloride",
+      "action": "continued",
+      "strength": 20,
+      "unit": "mEq"
+    },
+    {
+      "drug": "warfarin",
+      "action": "continued",
+      "strength": 4,
+      "unit": "mg"
+    },
+    {
+      "drug": "simvastatin",
+      "action": "stopped",
+      "strength": 10,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "GP",
+      "date": "2026-09-17"
+    }
+  ],
+  "pending_results": [
+    "thyroid function tests"
+  ],
+  "diagnoses": [
+    {
+      "name": "Confusion",
+      "icd10": null
+    },
+    {
+      "name": "Hyponatraemia",
+      "icd10": null
+    },
+    {
+      "name": "Depression",
+      "icd10": null
+    },
+    {
+      "name": "Hypokalaemia",
+      "icd10": null
+    },
+    {
+      "name": "Permanent atrial fibrillation",
+      "icd10": null
+    },
+    {
+      "name": "Hyperlipidaemia",
+      "icd10": null
+    }
+  ]
+}
+```

@@ -1,0 +1,63 @@
+```json
+{
+  "results": {
+    "hs-crp": {
+      "value": 6.0,
+      "unit": "mg/L"
+    },
+    "total-bilirubin": {
+      "value": 0.5,
+      "unit": "mg/dL"
+    },
+    "alt": {
+      "value": 27,
+      "unit": "U/L"
+    },
+    "ast": {
+      "value": 32,
+      "unit": "U/L"
+    },
+    "alp": {
+      "value": 122,
+      "unit": "U/L"
+    },
+    "ggt": {
+      "value": 57,
+      "unit": "U/L"
+    },
+    "rbc": {
+      "value": 5.82,
+      "unit": "mil./µL"
+    },
+    "mcv": {
+      "value": 85.2,
+      "unit": "fL"
+    },
+    "mch": {
+      "value": 27.8,
+      "unit": "pg"
+    },
+    "mchc": {
+      "value": 33.5,
+      "unit": "g/dL"
+    },
+    "serum-iron": {
+      "value": 155,
+      "unit": "µg/dL"
+    },
+    "ferritin": {
+      "value": 275,
+      "unit": "ng/ml"
+    },
+    "transferrin-saturation": {
+      "value": 38,
+      "unit": "%"
+    },
+    "free-t4": {
+      "value": 1.37,
+      "unit": "ng/dL"
+    }
+  },
+  "collection_date": "2026-12-27"
+}
+```

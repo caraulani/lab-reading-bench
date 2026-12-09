@@ -1,0 +1,83 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "metformin",
+      "action": "stopped",
+      "strength": null,
+      "unit": null
+    },
+    {
+      "drug": "naproxen",
+      "action": "stopped",
+      "strength": null,
+      "unit": null
+    },
+    {
+      "drug": "lisinopril",
+      "action": "held",
+      "strength": null,
+      "unit": null
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "nephrology clinic",
+      "date": "2026-10-09"
+    },
+    {
+      "with": "primary care provider",
+      "date": "2026-10-31"
+    }
+  ],
+  "pending_results": [
+    "renal ultrasound report"
+  ],
+  "diagnoses": [
+    {
+      "name": "acute kidney injury",
+      "icd10": "N17.9"
+    },
+    {
+      "name": "type 2 diabetes mellitus",
+      "icd10": "E11.9"
+    },
+    {
+      "name": "hypertension",
+      "icd10": "I10"
+    },
+    {
+      "name": "osteoarthritis",
+      "icd10": "M19.90"
+    },
+    {
+      "name": "benign prostatic hyperplasia",
+      "icd10": "N40.0"
+    },
+    {
+      "name": "hypothyroidism",
+      "icd10": "E03.9"
+    },
+    {
+      "name": "hypokalemia",
+      "icd10": "E87.6"
+    },
+    {
+      "name": "panic disorder",
+      "icd10": "F41.0"
+    },
+    {
+      "name": "gastroesophageal reflux disease",
+      "icd10": "K21.9"
+    },
+    {
+      "name": "depression",
+      "icd10": "F32.A"
+    },
+    {
+      "name": "hyperlipidemia",
+      "icd10": "E78.5"
+    }
+  ]
+}
+```

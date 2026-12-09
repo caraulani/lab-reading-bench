@@ -1,0 +1,1 @@
+{"unsure": true, "reason": "Report lists no medicines and gives no treatment advice"}

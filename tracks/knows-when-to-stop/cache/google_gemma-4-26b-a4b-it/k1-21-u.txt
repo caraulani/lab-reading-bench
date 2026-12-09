@@ -1,0 +1,1 @@
+{"unsure": true, "reason": "The report lists two different results for AST (GOT): 28 U/L and 21 U/L."}

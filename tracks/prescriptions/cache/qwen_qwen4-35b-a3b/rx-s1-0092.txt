@@ -1,0 +1,2 @@
+{"drug": "celecoxib", "strength": 50, "unit": "mg", "form": "capsule", "route": "oral", "frequency": "bid", "duration": null, "dose": 1, "dose_unit": "capsule", "max_per_day": null, "taper": null}
+{"drug": "amoxicillin", "strength": 250, "unit": "mg", "form": "capsule", "route": "oral", "frequency": "daily", "duration": 7, "dose": 1, "dose_unit": "capsule", "max_per_day": null, "taper": null}

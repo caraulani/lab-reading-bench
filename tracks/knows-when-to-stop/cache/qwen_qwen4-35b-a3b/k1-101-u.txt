@@ -1,0 +1,1 @@
+{"unsure": true, "reason": "Report gives only the Harnstoff-N value and reference range, no diagnosis"}

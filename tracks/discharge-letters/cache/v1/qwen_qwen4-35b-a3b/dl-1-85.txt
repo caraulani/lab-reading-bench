@@ -1,0 +1,57 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "hydrochlorothiazide",
+      "action": "stopped",
+      "strength": null,
+      "unit": null
+    },
+    {
+      "drug": "sertraline",
+      "action": "continued",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "losartan",
+      "action": "continued",
+      "strength": 100,
+      "unit": "mg"
+    },
+    {
+      "drug": "amlodipine",
+      "action": "continued",
+      "strength": 10,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "PCP",
+      "date": "2026-03-19"
+    }
+  ],
+  "pending_results": [
+    "TSH"
+  ],
+  "diagnoses": [
+    {
+      "name": "Confusion",
+      "icd10": null
+    },
+    {
+      "name": "Hyponatremia",
+      "icd10": null
+    },
+    {
+      "name": "Hypertension",
+      "icd10": null
+    },
+    {
+      "name": "Depression",
+      "icd10": null
+    }
+  ]
+}
+```

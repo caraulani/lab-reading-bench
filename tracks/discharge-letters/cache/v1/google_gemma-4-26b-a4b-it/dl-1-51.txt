@@ -1,0 +1,49 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "carvedilol",
+      "action": "held",
+      "strength": 6.25,
+      "unit": "mg"
+    },
+    {
+      "drug": "allopurinol",
+      "action": "continued",
+      "strength": 100,
+      "unit": "mg"
+    },
+    {
+      "drug": "aspirin",
+      "action": "continued",
+      "strength": 75,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "GP",
+      "date": "2026-08-21"
+    }
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {
+      "name": "Hypotension",
+      "icd10": null
+    },
+    {
+      "name": "Heart failure with reduced ejection fraction",
+      "icd10": null
+    },
+    {
+      "name": "Gout",
+      "icd10": null
+    },
+    {
+      "name": "Ischaemic heart disease",
+      "icd10": null
+    }
+  ]
+}
+```

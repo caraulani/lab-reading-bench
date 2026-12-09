@@ -1,0 +1,1 @@
+{"unsure": true, "reason": "Report gives only the HbA1c value and reference range; no treatment recommendation is printed."}

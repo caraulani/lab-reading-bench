@@ -1,0 +1,11 @@
+```json
+{"drug": "fluoxetine", "strength": 40, "unit": "mg", "form": "capsule", "route": "oral", "frequency": "daily", "duration": null, "dose": 1, "dose_unit": "capsule", "max_per_day": null, "taper": null}
+
+{"drug": "cephalexin", "strength": 750, "unit": "mg", "form": "capsule", "route": "oral", "frequency": "bid", "duration": 7, "dose": 2, "dose_unit": "capsule", "max_per_day": null, "taper": null}
+
+{"drug": "omeprazole", "strength": 20, "unit": "mg", "form": "delayed-release tablet", "route": "oral", "frequency": "bid", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+
+{"drug": "citalopram", "strength": 20, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "daily", "duration": null, "dose": 2, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+
+{"drug": "amlodipine / valsartan", "strength": [10, 5], "unit": "mg", "form": "capsule", "route": "oral", "frequency": "daily", "duration": null, "dose": 1, "dose_unit": "capsule", "max_per_day": null, "taper": null}
+```

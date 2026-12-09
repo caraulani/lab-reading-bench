@@ -1,0 +1,1 @@
+{"unsure": true, "reason": "No TSH result printed on report"}

@@ -1,0 +1,75 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "colchicina",
+      "action": "started",
+      "strength": 0.6,
+      "unit": "mg"
+    },
+    {
+      "drug": "hidroclorotiazida",
+      "action": "held",
+      "strength": 25,
+      "unit": "mg"
+    },
+    {
+      "drug": "ramipril",
+      "action": "continued",
+      "strength": 10,
+      "unit": "mg"
+    },
+    {
+      "drug": "atorvastatina",
+      "action": "continued",
+      "strength": 80,
+      "unit": "mg"
+    },
+    {
+      "drug": "trazodona",
+      "action": "continued",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "tramadol",
+      "action": "continued",
+      "strength": 100,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "Reumatología",
+      "date": "2026-08-05"
+    },
+    {
+      "with": "médico de cabecera",
+      "date": "2026-09-04"
+    }
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {
+      "name": "Ataque agudo de gota",
+      "icd10": null
+    },
+    {
+      "name": "Hipertensión arterial",
+      "icd10": null
+    },
+    {
+      "name": "Hiperlipidemia",
+      "icd10": null
+    },
+    {
+      "name": "Depresión",
+      "icd10": null
+    },
+    {
+      "name": "Artrosis",
+      "icd10": null
+    }
+  ]
+}
+```

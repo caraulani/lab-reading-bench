@@ -1,0 +1,24 @@
+```json
+{
+  "answers": {
+    "q1": "yes",
+    "q2": "left",
+    "q3": 1,
+    "q4": "new",
+    "q5": "yes",
+    "q6": "bilateral",
+    "q7": "increased",
+    "q8": "no",
+    "q9": "no",
+    "q10": "no",
+    "q11": "yes",
+    "q12": "new",
+    "q13": "yes",
+    "q14": "right",
+    "q15": "stable",
+    "q16": "yes",
+    "q17": "increased",
+    "q18": ["a", "c", "e"]
+  }
+}
+```

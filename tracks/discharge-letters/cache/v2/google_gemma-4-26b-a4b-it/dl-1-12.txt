@@ -1,0 +1,143 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "Amlodipin",
+      "action": "changed",
+      "strength": 5,
+      "unit": "mg"
+    },
+    {
+      "drug": "Hydrochlorothiazid",
+      "action": "started",
+      "strength": 12.5,
+      "unit": "mg"
+    },
+    {
+      "drug": "Clonidin",
+      "action": "continued",
+      "strength": 0.1,
+      "unit": "mg"
+    },
+    {
+      "drug": "Clonazepam",
+      "action": "stopped",
+      "strength": 2,
+      "unit": "mg"
+    },
+    {
+      "drug": "Losartan",
+      "action": "continued",
+      "strength": 25,
+      "unit": "mg"
+    },
+    {
+      "drug": "Acetylsalicylsäure",
+      "action": "continued",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "Clopidogrel",
+      "action": "continued",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "Metoprolol",
+      "action": "continued",
+      "strength": 37.5,
+      "unit": "mg"
+    },
+    {
+      "drug": "Pantoprazol",
+      "action": "continued",
+      "strength": 20,
+      "unit": "mg"
+    },
+    {
+      "drug": "Furosemid",
+      "action": "continued",
+      "strength": 40,
+      "unit": "mg"
+    },
+    {
+      "drug": "Allopurinol",
+      "action": "continued",
+      "strength": 300,
+      "unit": "mg"
+    },
+    {
+      "drug": "Glibenclamid",
+      "action": "continued",
+      "strength": 2.5,
+      "unit": "mg"
+    },
+    {
+      "drug": "Atorvastatin",
+      "action": "continued",
+      "strength": 80,
+      "unit": "mg"
+    },
+    {
+      "drug": "Digoxin",
+      "action": "continued",
+      "strength": 0.25,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "Hausarzt",
+      "date": "2026-07-21"
+    }
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {
+      "name": "Kopfschmerzen",
+      "icd10": null
+    },
+    {
+      "name": "Hypertensive Entgleisung",
+      "icd10": null
+    },
+    {
+      "name": "Arterielle Hypertonie",
+      "icd10": null
+    },
+    {
+      "name": "Panikstörung",
+      "icd10": null
+    },
+    {
+      "name": "Koronare Herzkrankheit",
+      "icd10": null
+    },
+    {
+      "name": "Gastroösophageale Refluxkrankheit",
+      "icd10": null
+    },
+    {
+      "name": "Chronische Herzinsuffizienz mit reduzierter Ejektionsfraktion",
+      "icd10": null
+    },
+    {
+      "name": "Gicht",
+      "icd10": null
+    },
+    {
+      "name": "Diabetes mellitus Typ 2",
+      "icd10": null
+    },
+    {
+      "name": "Hyperlipidämie",
+      "icd10": null
+    },
+    {
+      "name": "Permanentes Vorhofflimmern",
+      "icd10": null
+    }
+  ]
+}
+```

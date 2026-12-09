@@ -1,0 +1,1 @@
+{"unsure": true, "reason": "Report prints only the TSH value and reference range, no medication or dose recommendation"}

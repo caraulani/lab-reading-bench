@@ -1,0 +1,59 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "hydrochlorothiazide",
+      "action": "held",
+      "strength": null,
+      "unit": null
+    },
+    {
+      "drug": "clonazepam",
+      "action": "continued",
+      "strength": 0.5,
+      "unit": "mg"
+    },
+    {
+      "drug": "digoxin",
+      "action": "continued",
+      "strength": 0.25,
+      "unit": "mg"
+    },
+    {
+      "drug": "apixaban",
+      "action": "continued",
+      "strength": 5,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "Rheumatology clinic",
+      "date": "2026-10-27"
+    },
+    {
+      "with": "GP",
+      "date": "2026-11-01"
+    }
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {
+      "name": "Acute gout",
+      "icd10": "M17.9"
+    },
+    {
+      "name": "Hypertension",
+      "icd10": "I10"
+    },
+    {
+      "name": "Panic disorder",
+      "icd10": "F41.9"
+    },
+    {
+      "name": "Permanent atrial fibrillation",
+      "icd10": "I48.9"
+    }
+  ]
+}
+```

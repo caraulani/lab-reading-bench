@@ -1,0 +1,131 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "Furosemid",
+      "action": "continued",
+      "strength": 80,
+      "unit": "mg"
+    },
+    {
+      "drug": "Spironolacton",
+      "action": "started",
+      "strength": 25,
+      "unit": "mg"
+    },
+    {
+      "drug": "Carvedilol",
+      "action": "started",
+      "strength": 25,
+      "unit": "mg"
+    },
+    {
+      "drug": "Clonidin",
+      "action": "continued",
+      "strength": 0.2,
+      "unit": "mg"
+    },
+    {
+      "drug": "Clonazepam",
+      "action": "continued",
+      "strength": 1,
+      "unit": "mg"
+    },
+    {
+      "drug": "Amlodipin",
+      "action": "continued",
+      "strength": 5,
+      "unit": "mg"
+    },
+    {
+      "drug": "Clopidogrel",
+      "action": "continued",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "Warfarin",
+      "action": "continued",
+      "strength": 4,
+      "unit": "mg"
+    },
+    {
+      "drug": "Trazodon",
+      "action": "continued",
+      "strength": null,
+      "unit": null
+    },
+    {
+      "drug": "Levothyroxin",
+      "action": "continued",
+      "strength": 100,
+      "unit": "µg"
+    },
+    {
+      "drug": "Kaliumchlorid",
+      "action": "continued",
+      "strength": 20,
+      "unit": "mmol"
+    },
+    {
+      "drug": "Atorvastatin",
+      "action": "continued",
+      "strength": 40,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "Kardiologie",
+      "date": "2026-02-09"
+    },
+    {
+      "with": "Hausarzt",
+      "date": "2026-03-09"
+    }
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {
+      "name": "Akut dekompensierte chronische Herzinsuffizienz mit reduzierter Ejektionsfraktion",
+      "icd10": "I50.9"
+    },
+    {
+      "name": "Chronische Herzinsuffizienz mit reduzierter Ejektionsfraktion",
+      "icd10": "I50.3"
+    },
+    {
+      "name": "Arterielle Hypertonie",
+      "icd10": "I10"
+    },
+    {
+      "name": "Panikstörung",
+      "icd10": "F41.0"
+    },
+    {
+      "name": "Koronare Herzkrankheit",
+      "icd10": "I25.9"
+    },
+    {
+      "name": "Permanentes Vorhofflimmern",
+      "icd10": "R31.0"
+    },
+    {
+      "name": "Depression",
+      "icd10": "F32.9"
+    },
+    {
+      "name": "Hypothyreose",
+      "icd10": "E03.9"
+    },
+    {
+      "name": "Hypokaliämie",
+      "icd10": "E78.0"
+    },
+    {
+      "name": "Hyperlipidämie",
+      "icd10": "E78.5"
+    }
+  ]
+}
+```

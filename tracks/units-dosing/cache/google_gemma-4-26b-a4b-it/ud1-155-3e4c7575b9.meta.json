@@ -1,0 +1,33 @@
+{
+ "requested": "google/gemma-4-26b-a4b-it",
+ "prompt_sha256": "ba9d4fda143af834348bfd6110cbc528453e6c6dedf57ac410c8035225e7e6ad",
+ "item": "Label excerpt (CALDOLOR (ibuprofen) injection; DailyMed setid 1eaa7790-f1a1-4f51-b10a-cbbaf033f684):\n\"Ages 12 to 17 years The dose is 400 mg intravenously every 4 to 6 hours as necessary. Infusion time must be at least 10 minutes. Maximum daily dose is 40 mg/kg or 2,400 mg, whichever is less. [...] Ages 6 months to less than 12 years The dose is 10 mg/kg intravenously up to a maximum single dose of 400 mg every 4 to 6 hours as necessary. Infusion time must be at least 10 minutes. Maximum daily dose is 40 mg/kg or 2,400 mg, whichever is less.\"\n\nPatient: 15-year-old, 92,6 kg, pain.\nWhat is the maximum daily dose of IV ibuprofen in mg?",
+ "id": "gen-1796800046-pOZLQXStreuZv3EWu5YQ",
+ "model": "google/gemma-4-26b-a4b-it",
+ "provider": "Makora",
+ "created": 1796800046,
+ "usage": {
+  "prompt_tokens": 422,
+  "completion_tokens": 16,
+  "total_tokens": 438,
+  "cost": 0.000037052,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 128,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000037052,
+   "upstream_inference_prompt_cost": 0.000032732,
+   "upstream_inference_completions_cost": 0.00000432
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "saved": "2026-12-09T07:07:26.773Z"
+}

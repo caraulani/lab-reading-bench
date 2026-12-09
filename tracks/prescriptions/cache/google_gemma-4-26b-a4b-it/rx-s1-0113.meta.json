@@ -1,0 +1,32 @@
+{
+ "requested": "google/gemma-4-26b-a4b-it",
+ "prompt": "v2",
+ "id": "gen-1796802564-MlrAjSzlwexN1EOZnrQB",
+ "model": "google/gemma-4-26b-a4b-it",
+ "provider": "Makora",
+ "created": 1796802564,
+ "usage": {
+  "prompt_tokens": 1066,
+  "completion_tokens": 227,
+  "total_tokens": 1293,
+  "cost": 0.000125742,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000125742,
+   "upstream_inference_prompt_cost": 0.000064452,
+   "upstream_inference_completions_cost": 0.00006129
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "saved": "2026-12-09T07:49:24.788Z"
+}

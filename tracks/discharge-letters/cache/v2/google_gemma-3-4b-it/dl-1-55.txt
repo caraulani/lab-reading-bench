@@ -1,0 +1,89 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "cephalexin",
+      "action": "started",
+      "strength": 500,
+      "unit": "mg"
+    },
+    {
+      "drug": "aspirin",
+      "action": "continued",
+      "strength": 81,
+      "unit": "mg"
+    },
+    {
+      "drug": "clopidogrel",
+      "action": "continued",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "hydrochlorothiazide",
+      "action": "continued",
+      "strength": 12.5,
+      "unit": "mg"
+    },
+    {
+      "drug": "metoprolol tartrate",
+      "action": "continued",
+      "strength": 37.5,
+      "unit": "mg"
+    },
+    {
+      "drug": "losartan",
+      "action": "continued",
+      "strength": 50,
+      "unit": "mg"
+    },
+    {
+      "drug": "naproxen",
+      "action": "continued",
+      "strength": 375,
+      "unit": "mg"
+    },
+    {
+      "drug": "spironolactone",
+      "action": "continued",
+      "strength": 25,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "primary care provider",
+      "date": "2026-08-04"
+    }
+  ],
+  "pending_results": [
+    "blood cultures"
+  ],
+  "diagnoses": [
+    {
+      "name": "Right leg swelling",
+      "icd10": "R22.41"
+    },
+    {
+      "name": "Cellulitis of the right lower leg",
+      "icd10": "L03.115"
+    },
+    {
+      "name": "Coronary artery disease",
+      "icd10": "I25.10"
+    },
+    {
+      "name": "Hypertension",
+      "icd10": "I10"
+    },
+    {
+      "name": "Osteoarthritis",
+      "icd10": "M19.90"
+    },
+    {
+      "name": "Chronic systolic heart failure",
+      "icd10": "I50.22"
+    }
+  ]
+}
+```

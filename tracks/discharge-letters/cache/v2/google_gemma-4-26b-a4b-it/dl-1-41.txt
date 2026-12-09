@@ -1,0 +1,55 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "cefalexin",
+      "action": "started",
+      "strength": 500,
+      "unit": "mg"
+    },
+    {
+      "drug": "losartan",
+      "action": "continued",
+      "strength": 100,
+      "unit": "mg"
+    },
+    {
+      "drug": "digoxin",
+      "action": "continued",
+      "strength": 0.125,
+      "unit": "mg"
+    },
+    {
+      "drug": "atorvastatin",
+      "action": "continued",
+      "strength": 80,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "GP",
+      "date": "2026-03-06"
+    }
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {
+      "name": "Urinary tract infection",
+      "icd10": null
+    },
+    {
+      "name": "Hypertension",
+      "icd10": null
+    },
+    {
+      "name": "Permanent atrial fibrillation",
+      "icd10": null
+    },
+    {
+      "name": "Hyperlipidaemia",
+      "icd10": null
+    }
+  ]
+}
+```

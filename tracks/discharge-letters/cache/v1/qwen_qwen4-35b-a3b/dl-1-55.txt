@@ -1,0 +1,22 @@
+```json
+{
+  "medication_changes": [
+    {"drug": "simvastatin", "action": "stopped", "strength": null, "unit": null},
+    {"drug": "metformin", "action": "continued", "strength": 750, "unit": "mg"},
+    {"drug": "pantoprazole", "action": "continued", "strength": 40, "unit": "mg"},
+    {"drug": "clopidogrel", "action": "continued", "strength": 75, "unit": "mg"}
+  ],
+  "follow_ups": [
+    {"with": "primary care provider", "date": "2026-03-22"}
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {"name": "Muscle pain", "icd10": null},
+    {"name": "Rhabdomyolysis", "icd10": "M62.82"},
+    {"name": "Hyperlipidemia", "icd10": "E78.5"},
+    {"name": "Type 2 diabetes mellitus", "icd10": "E11.9"},
+    {"name": "Gastroesophageal reflux disease", "icd10": "K21.9"},
+    {"name": "Coronary artery disease", "icd10": "I25.10"}
+  ]
+}
+```

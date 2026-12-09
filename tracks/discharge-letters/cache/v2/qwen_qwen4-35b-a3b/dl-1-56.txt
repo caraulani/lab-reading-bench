@@ -1,0 +1,39 @@
+```json
+{
+  "medication_changes": [
+    {"drug": "naproxen", "action": "stopped", "strength": 500, "unit": "mg"},
+    {"drug": "metformin", "action": "held", "strength": 850, "unit": "mg"},
+    {"drug": "hydralazine", "action": "continued", "strength": 100, "unit": "mg"},
+    {"drug": "hydroxyzine", "action": "stopped", "strength": 25, "unit": "mg"},
+    {"drug": "lisinopril", "action": "continued", "strength": 30, "unit": "mg"},
+    {"drug": "glipizide", "action": "continued", "strength": 2.5, "unit": "mg"},
+    {"drug": "tramadol", "action": "continued", "strength": 100, "unit": "mg"},
+    {"drug": "simvastatin", "action": "continued", "strength": 20, "unit": "mg"},
+    {"drug": "clopidogrel", "action": "continued", "strength": 75, "unit": "mg"},
+    {"drug": "sertraline", "action": "continued", "strength": 100, "unit": "mg"},
+    {"drug": "omeprazole", "action": "continued", "strength": 40, "unit": "mg"},
+    {"drug": "carvedilol", "action": "continued", "strength": 25, "unit": "mg"},
+    {"drug": "spironolactone", "action": "continued", "strength": 25, "unit": "mg"}
+  ],
+  "follow_ups": [
+    {"with": "Nephrology", "date": "2026-04-04"},
+    {"with": "Primary care provider", "date": "2026-04-03"}
+  ],
+  "pending_results": [
+    "Renal ultrasound report"
+  ],
+  "diagnoses": [
+    {"name": "Dehydration", "icd10": null},
+    {"name": "Acute kidney injury", "icd10": null},
+    {"name": "Osteoarthritis", "icd10": null},
+    {"name": "Type 2 diabetes mellitus", "icd10": null},
+    {"name": "Hypertension", "icd10": null},
+    {"name": "Anxiety disorder", "icd10": null},
+    {"name": "Hyperlipidemia", "icd10": null},
+    {"name": "Coronary artery disease", "icd10": null},
+    {"name": "Depression", "icd10": null},
+    {"name": "Gastroesophageal reflux disease", "icd10": null},
+    {"name": "Chronic systolic heart failure", "icd10": null}
+  ]
+}
+```

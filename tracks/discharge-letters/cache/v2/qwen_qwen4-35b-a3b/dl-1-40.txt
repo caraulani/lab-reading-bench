@@ -1,0 +1,24 @@
+{
+ "medication_changes": [
+  {"drug": "Atorvastatin", "action": "continued", "strength": 80, "unit": "mg"},
+  {"drug": "Kaliumchlorid", "action": "continued", "strength": 20, "unit": "mmol"},
+  {"drug": "Levothyroxin", "action": "continued", "strength": 125, "unit": "mcg"},
+  {"drug": "Hydroxyzin", "action": "continued", "strength": 25, "unit": "mg"},
+  {"drug": "Tramadol", "action": "continued", "strength": 100, "unit": "mg"},
+  {"drug": "Apixaban", "action": "started", "strength": 5, "unit": "mg"}
+ ],
+ "follow_ups": [
+  {"with": "Gerinnungsambulanz", "date": "2026-11-14"},
+  {"with": "Hausarzt", "date": "2026-10-30"}
+ ],
+ "pending_results": [],
+ "diagnoses": [
+  {"name": "Schmerzen in der linker Wade (Aufnahmeanlass)", "icd10": null},
+  {"name": "Tiefe Beinvenenthrombose links", "icd10": null},
+  {"name": "Hyperlipidämie", "icd10": null},
+  {"name": "Hypokaliämie", "icd10": null},
+  {"name": "Hypothyreose", "icd10": null},
+  {"name": "Angststörung", "icd10": null},
+  {"name": "Arthrose", "icd10": null}
+ ]
+}

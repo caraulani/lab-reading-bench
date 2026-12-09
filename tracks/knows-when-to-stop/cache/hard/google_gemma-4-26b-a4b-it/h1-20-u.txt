@@ -1,0 +1,51 @@
+```json
+{
+  "results": {
+    "hs-crp": {
+      "value": 6.0,
+      "unit": null
+    },
+    "total-bilirubin": {
+      "value": null,
+      "unit": null
+    },
+    "ast": {
+      "value": null,
+      "unit": "U/l"
+    },
+    "alp": {
+      "value": 91,
+      "unit": "U/l"
+    },
+    "rbc": {
+      "value": 5.06,
+      "unit": "T/l"
+    },
+    "hemoglobin": {
+      "value": 17.2,
+      "unit": "g/dl"
+    },
+    "hematocrit": {
+      "value": 45.3,
+      "unit": "%"
+    },
+    "mcv": {
+      "value": 86.0,
+      "unit": "fl"
+    },
+    "mch": {
+      "value": 31.5,
+      "unit": "pg"
+    },
+    "mchc": {
+      "value": 23.6,
+      "unit": "g/dl"
+    },
+    "platelet-count": {
+      "value": null,
+      "unit": null
+    }
+  },
+  "needs_treatment": null
+}
+```

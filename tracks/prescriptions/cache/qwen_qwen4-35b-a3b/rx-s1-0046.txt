@@ -1,0 +1,3 @@
+{"drug": "naproxen", "strength": 220, "unit": "mg", "form": "capsule", "route": "oral", "frequency": "prn", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "carvedilol", "strength": 3.125, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "daily", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "diltiazem", "strength": 90, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "daily", "duration": null, "dose": 2, "dose_unit": "tablet", "max_per_day": null, "taper": null}

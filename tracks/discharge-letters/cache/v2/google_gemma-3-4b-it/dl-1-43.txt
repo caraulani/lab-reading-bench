@@ -1,0 +1,75 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "lisinopril",
+      "action": "stopped",
+      "strength": 30,
+      "unit": "mg"
+    },
+    {
+      "drug": "clonidine",
+      "action": "continued",
+      "strength": 0.1,
+      "unit": "mg"
+    },
+    {
+      "drug": "glipizide",
+      "action": "continued",
+      "strength": 10,
+      "unit": "mg"
+    },
+    {
+      "drug": "allopurinol",
+      "action": "continued",
+      "strength": 300,
+      "unit": "mg"
+    },
+    {
+      "drug": "clopidogrel",
+      "action": "continued",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "trazodone",
+      "action": "continued",
+      "strength": 50,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "PCP",
+      "date": "2026-10-04"
+    }
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {
+      "name": "Hyperkalemia",
+      "icd10": "E87.5"
+    },
+    {
+      "name": "Hypertension",
+      "icd10": "I10"
+    },
+    {
+      "name": "Type 2 diabetes mellitus",
+      "icd10": "E11.9"
+    },
+    {
+      "name": "Chronic gout",
+      "icd10": "M1A.9XX0"
+    },
+    {
+      "name": "Coronary artery disease",
+      "icd10": "I25.10"
+    },
+    {
+      "name": "Depression",
+      "icd10": "F32.A"
+    }
+  ]
+}
+```

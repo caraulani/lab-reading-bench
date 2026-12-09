@@ -1,0 +1,81 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "furosemida",
+      "action": "continued",
+      "strength": 80,
+      "unit": "mg"
+    },
+    {
+      "drug": "carvedilol",
+      "action": "started",
+      "strength": 6.25,
+      "unit": "mg"
+    },
+    {
+      "drug": "espironolactona",
+      "action": "started",
+      "strength": 50,
+      "unit": "mg"
+    },
+    {
+      "drug": "apixabán",
+      "action": "continued",
+      "strength": 5,
+      "unit": "mg"
+    },
+    {
+      "drug": "ácido acetilsalicílico",
+      "action": "continued",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "clopidogrel",
+      "action": "continued",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "alopurinol",
+      "action": "continued",
+      "strength": 100,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "Cardiología",
+      "date": "2026-09-06"
+    },
+    {
+      "with": "médico de cabecera",
+      "date": "2026-09-06"
+    }
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {
+      "name": "Insuficiencia cardíaca crónica agudizada con fracción de eyección reducida",
+      "icd10": "I50.9"
+    },
+    {
+      "name": "Fibrilación auricular permanente",
+      "icd10": "I47.9"
+    },
+    {
+      "name": "Cardiopatía isquémica",
+      "icd10": "I25"
+    },
+    {
+      "name": "Gota",
+      "icd10": "M79.0"
+    },
+    {
+      "name": "Hiperlipidemia",
+      "icd10": "E78.5"
+    }
+  ]
+}
+```

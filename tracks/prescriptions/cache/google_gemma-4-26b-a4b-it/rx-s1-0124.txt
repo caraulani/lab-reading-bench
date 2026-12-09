@@ -1,0 +1,6 @@
+{"drug": "risperidone", "strength": 1, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "daily", "duration": 14, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "quetiapine", "strength": 150, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "bid", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "atorvastatin", "strength": 20, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "bid", "duration": 30, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "acetaminophen / hydrocodone", "strength": [300, 10], "unit": "mg", "form": "tablet", "route": "oral", "frequency": "q6h prn", "duration": 5, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "warfarin", "strength": 3, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "qhs", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "allopurinol", "strength": 100, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "bid", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}

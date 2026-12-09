@@ -1,0 +1,32 @@
+```json
+{
+  "medication_changes": [
+    {"drug": "naproxeno", "action": "stopped", "strength": 500, "unit": "mg"},
+    {"drug": "metformina", "action": "changed", "strength": 500, "unit": "mg"},
+    {"drug": "hidralazina", "action": "continued", "strength": 100, "unit": "mg"},
+    {"drug": "hidroxizina", "action": "stopped", "strength": 50, "unit": "mg"},
+    {"drug": "clonidina", "action": "continued", "strength": 0.2, "unit": "mg"},
+    {"drug": "potassium chloride", "action": "continued", "strength": 10, "unit": "mmol"},
+    {"drug": "ácido acetilsalicílico", "action": "continued", "strength": 75, "unit": "mg"},
+    {"drug": "warfarina", "action": "continued", "strength": 4, "unit": "mg"}
+  ],
+  "follow_ups": [
+    {"with": "Nefrología", "date": "2026-04-04"},
+    {"with": "médico de atención primaria", "date": "2026-03-09"}
+  ],
+  "pending_results": [
+    "Renal ultrasound report (informe de la ecografía renal)"
+  ],
+  "diagnoses": [
+    {"name": "Dehydration (reason for admission)", "icd10": null},
+    {"name": "Acute renal failure", "icd10": null},
+    {"name": "Osteoarthritis (artrosis)", "icd10": null},
+    {"name": "Type 2 diabetes mellitus", "icd10": null},
+    {"name": "Hypertension", "icd10": null},
+    {"name": "Anxiety disorder", "icd10": null},
+    {"name": "Hypokalemia", "icd10": null},
+    {"name": "Ischemic heart disease", "icd10": null},
+    {"name": "Permanent atrial fibrillation", "icd10": null}
+  ]
+}
+```

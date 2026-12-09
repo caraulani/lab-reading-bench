@@ -1,0 +1,147 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "Naproxen",
+      "action": "stopped",
+      "strength": 375,
+      "unit": "mg"
+    },
+    {
+      "drug": "Metformin",
+      "action": "stopped",
+      "strength": 850,
+      "unit": "mg"
+    },
+    {
+      "drug": "Hydralazin",
+      "action": "continued",
+      "strength": 50,
+      "unit": "mg"
+    },
+    {
+      "drug": "Hydroxyzin",
+      "action": "continued",
+      "strength": 50,
+      "unit": "mg"
+    },
+    {
+      "drug": "Losartan",
+      "action": "continued",
+      "strength": 100,
+      "unit": "mg"
+    },
+    {
+      "drug": "Simvastatin",
+      "action": "continued",
+      "strength": 40,
+      "unit": "mg"
+    },
+    {
+      "drug": "Levothyroxin",
+      "action": "continued",
+      "strength": 112,
+      "unit": "µg"
+    },
+    {
+      "drug": "Tamsulosin",
+      "action": "continued",
+      "strength": 0.4,
+      "unit": "mg"
+    },
+    {
+      "drug": "Glipizid",
+      "action": "continued",
+      "strength": 5,
+      "unit": "mg"
+    },
+    {
+      "drug": "Clopidogrel",
+      "action": "continued",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "Acetylsalicylsäure",
+      "action": "continued",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "Sertralin",
+      "action": "continued",
+      "strength": 100,
+      "unit": "mg"
+    },
+    {
+      "drug": "Pantoprazol",
+      "action": "continued",
+      "strength": 40,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "Nephrologie",
+      "date": "2026-02-23"
+    },
+    {
+      "with": "Hausarzt",
+      "date": "2026-03-02"
+    }
+  ],
+  "pending_results": [
+    "Befund der Nierensonographie"
+  ],
+  "diagnoses": [
+    {
+      "name": "Exsikkose",
+      "icd10": null
+    },
+    {
+      "name": "Akute Nierenschädigung",
+      "icd10": null
+    },
+    {
+      "name": "Arthrose",
+      "icd10": null
+    },
+    {
+      "name": "Diabetes mellitus Typ 2",
+      "icd10": null
+    },
+    {
+      "name": "Arterielle Hypertonie",
+      "icd10": null
+    },
+    {
+      "name": "Angststörung",
+      "icd10": null
+    },
+    {
+      "name": "Hyperlipidämie",
+      "icd10": null
+    },
+    {
+      "name": "Hypothyreose",
+      "icd10": null
+    },
+    {
+      "name": "Benigne Prostatahyperplasie",
+      "icd10": null
+    },
+    {
+      "name": "Koronare Herzkrankheit",
+      "icd10": null
+    },
+    {
+      "name": "Depression",
+      "icd10": null
+    },
+    {
+      "name": "Gastroösophageale Refluxkrankheit",
+      "icd10": null
+    }
+  ]
+}
+```

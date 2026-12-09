@@ -1,0 +1,123 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "furosemide",
+      "action": "changed",
+      "strength": 80,
+      "unit": "mg"
+    },
+    {
+      "drug": "carvedilol",
+      "action": "started",
+      "strength": 6.25,
+      "unit": "mg"
+    },
+    {
+      "drug": "hydralazine",
+      "action": "continued",
+      "strength": 50,
+      "unit": "mg"
+    },
+    {
+      "drug": "hydroxyzine",
+      "action": "continued",
+      "strength": 25,
+      "unit": "mg"
+    },
+    {
+      "drug": "losartan",
+      "action": "continued",
+      "strength": 50,
+      "unit": "mg"
+    },
+    {
+      "drug": "aspirin",
+      "action": "continued",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "clonidine",
+      "action": "continued",
+      "strength": 0.3,
+      "unit": "mg"
+    },
+    {
+      "drug": "spironolactone",
+      "action": "continued",
+      "strength": 50,
+      "unit": "mg"
+    },
+    {
+      "drug": "atorvastatin",
+      "action": "continued",
+      "strength": 40,
+      "unit": "mg"
+    },
+    {
+      "drug": "potassium chloride",
+      "action": "continued",
+      "strength": 10,
+      "unit": "mEq"
+    },
+    {
+      "drug": "pantoprazole",
+      "action": "continued",
+      "strength": 40,
+      "unit": "mg"
+    },
+    {
+      "drug": "warfarin",
+      "action": "continued",
+      "strength": 5,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "cardiology team",
+      "date": "2026-03-31"
+    },
+    {
+      "with": "GP",
+      "date": "2026-05-03"
+    }
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {
+      "name": "acute on chronic heart failure with reduced ejection fraction",
+      "icd10": "I50.9"
+    },
+    {
+      "name": "hypertension",
+      "icd10": "I10"
+    },
+    {
+      "name": "anxiety",
+      "icd10": "F41.9"
+    },
+    {
+      "name": "ischemic heart disease",
+      "icd10": "I25.9"
+    },
+    {
+      "name": "hyperlipidaemia",
+      "icd10": "E78.5"
+    },
+    {
+      "name": "hypokalaemia",
+      "icd10": "E74.3"
+    },
+    {
+      "name": "gastro-oesophageal reflux disease",
+      "icd10": "K20.9"
+    },
+    {
+      "name": "permanent atrial fibrillation",
+      "icd10": "I41.0"
+    }
+  ]
+}
+```

@@ -1,0 +1,2 @@
+{"drug": "insulin glargine", "strength": 300, "unit": "units/mL", "form": "pen injector", "route": "subcutaneous", "frequency": "qhs", "duration": null, "dose": 24, "dose_unit": "units", "max_per_day": null, "taper": null}
+{"drug": "latanoprost", "strength": 50, "unit": "mcg/mL", "form": "eye drops", "route": "ophthalmic", "frequency": "qhs", "duration": null, "dose": 1, "dose_unit": "drop", "max_per_day": null, "taper": null}

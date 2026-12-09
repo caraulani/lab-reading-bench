@@ -1,0 +1,33 @@
+{
+ "requested": "qwen/qwen4-35b-a3b",
+ "prompt_sha256": "ba9d4fda143af834348bfd6110cbc528453e6c6dedf57ac410c8035225e7e6ad",
+ "item": "A lab report line reads: \"Magnesium 2.4 mg/dL (reference 1.7-2.4)\". What is the result (not the range) in mmol/L?",
+ "id": "gen-1796800076-hPQzc53Qf0yVTTr7eJj9",
+ "model": "qwen/qwen4-35b-a3b",
+ "provider": "PrimeIntellect",
+ "created": 1796800076,
+ "usage": {
+  "prompt_tokens": 241,
+  "completion_tokens": 149,
+  "total_tokens": 390,
+  "cost": 0.0001362,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0001362,
+   "upstream_inference_prompt_cost": 0.00002892,
+   "upstream_inference_completions_cost": 0.00010728
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 129,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "saved": "2026-12-09T07:07:57.260Z"
+}

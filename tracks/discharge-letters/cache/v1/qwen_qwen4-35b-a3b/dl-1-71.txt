@@ -1,0 +1,23 @@
+```json
+{
+  "medication_changes": [
+    {"drug": "ciprofloxacin", "action": "started", "strength": 500, "unit": "mg"},
+    {"drug": "sertraline", "action": "continued", "strength": 100, "unit": "mg"},
+    {"drug": "allopurinol", "action": "stopped", "strength": 200, "unit": "mg"},
+    {"drug": "apixaban", "action": "continued", "strength": 5, "unit": "mg"}
+  ],
+  "follow_ups": [
+    {"with": "GP", "date": "2026-12-05"}
+  ],
+  "pending_results": [
+    "blood cultures"
+  ],
+  "diagnoses": [
+    {"name": "Fever", "icd10": null},
+    {"name": "Acute pyelonephritis", "icd10": null},
+    {"name": "Depression", "icd10": null},
+    {"name": "Gout", "icd10": null},
+    {"name": "Permanent atrial fibrillation", "icd10": null}
+  ]
+}
+```

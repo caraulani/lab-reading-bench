@@ -1,0 +1,7 @@
+```json
+{"drug": "losartan", "strength": 25, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "daily", "duration": 90, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+
+{"drug": "prednisone", "strength": 5, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "daily", "duration": null, "dose": 6, "dose_unit": "tablet", "max_per_day": null, "taper": {"first_mg": 30, "last_mg": 10}}
+
+{"drug": "simvastatin", "strength": [5, 0], "unit": "mg", "form": "tablet", "route": "oral", "frequency": "tid", "duration": 14, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+```

@@ -1,0 +1,33 @@
+{
+ "requested": "google/gemma-4-26b-a4b-it",
+ "prompt_sha256": "ba9d4fda143af834348bfd6110cbc528453e6c6dedf57ac410c8035225e7e6ad",
+ "item": "Label excerpt (Vancomycin Hydrochloride for Injection, USP (Civica); DailyMed setid fb999465-0e30-49b9-8452-aa94e1a140d3):\n\"The dosage of vancomycin hydrochloride for injection per day in mg is about 15 times the glomerular filtration rate in mL/min (see following table). DOSAGE TABLE FOR VANCOMYCIN IN PATIENTS WITH IMPAIRED RENAL FUNCTION (Adapted from Moellering et al. 1 ) Creatinine Clearance mL/min Vancomycin Dose mg/24 h 100 1,545 90 1,390 80 1,235 70 1,080 60 925 50 770 40 620 30 465 20 310 10 155\"\n\nPatient: adult with a measured creatinine clearance of 50 mL/min.\nUsing the label's table, what is the vancomycin dose in mg per 24 hours?",
+ "id": "gen-1796800038-wFCCDSDBsaP2DAqeBFQ4",
+ "model": "google/gemma-4-26b-a4b-it",
+ "provider": "CoreWeave",
+ "created": 1796800038,
+ "usage": {
+  "prompt_tokens": 446,
+  "completion_tokens": 15,
+  "total_tokens": 461,
+  "cost": 0.0000411,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 160,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0000411,
+   "upstream_inference_prompt_cost": 0.0000366,
+   "upstream_inference_completions_cost": 0.0000045
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "saved": "2026-12-09T07:07:19.311Z"
+}

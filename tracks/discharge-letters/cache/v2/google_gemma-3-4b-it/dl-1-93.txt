@@ -1,0 +1,137 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "ibuprofen",
+      "action": "stopped",
+      "strength": null,
+      "unit": null
+    },
+    {
+      "drug": "losartán",
+      "action": "held",
+      "strength": 50,
+      "unit": "mg"
+    },
+    {
+      "drug": "metformina",
+      "action": "changed",
+      "strength": 500,
+      "unit": "mg"
+    },
+    {
+      "drug": "clopidogrel",
+      "action": "continued",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "ácido acetilsalicílico",
+      "action": "continued",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "amlodipino",
+      "action": "continued",
+      "strength": 10,
+      "unit": "mg"
+    },
+    {
+      "drug": "digoxina",
+      "action": "continued",
+      "strength": 0.125,
+      "unit": "mg"
+    },
+    {
+      "drug": "hidroxizina",
+      "action": "continued",
+      "strength": 25,
+      "unit": "mg"
+    },
+    {
+      "drug": "simvastatina",
+      "action": "continued",
+      "strength": 20,
+      "unit": "mg"
+    },
+    {
+      "drug": "levotiroxina",
+      "action": "continued",
+      "strength": 125,
+      "unit": "mcg"
+    },
+    {
+      "drug": "omeprazol",
+      "action": "continued",
+      "strength": 20,
+      "unit": "mg"
+    },
+    {
+      "drug": "sertralina",
+      "action": "continued",
+      "strength": 150,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "Nefrología",
+      "date": "2026-07-31"
+    },
+    {
+      "with": "Atención Primaria",
+      "date": "2026-08-01"
+    }
+  ],
+  "pending_results": [
+    "informe de la ecografía renal"
+  ],
+  "diagnoses": [
+    {
+      "name": "Fracaso renal agudo",
+      "icd10": "N18.9"
+    },
+    {
+      "name": "Artrosis",
+      "icd10": "M19.9"
+    },
+    {
+      "name": "Hipertensión arterial",
+      "icd10": "I10"
+    },
+    {
+      "name": "Diabetes mellitus tipo 2",
+      "icd10": "E11.9"
+    },
+    {
+      "name": "Cardiopatía isquémica",
+      "icd10": "I25.9"
+    },
+    {
+      "name": "Fibrilación auricular permanente",
+      "icd10": "R30.0"
+    },
+    {
+      "name": "Trastorno de ansiedad",
+      "icd10": "F41.9"
+    },
+    {
+      "name": "Hiperlipidemia",
+      "icd10": "E78.5"
+    },
+    {
+      "name": "Hipotiroidismo",
+      "icd10": "E03.9"
+    },
+    {
+      "name": "Enfermedad por reflujo gastroesofágico",
+      "icd10": "K20.9"
+    },
+    {
+      "name": "Depresión",
+      "icd10": "F32.9"
+    }
+  ]
+}
+```

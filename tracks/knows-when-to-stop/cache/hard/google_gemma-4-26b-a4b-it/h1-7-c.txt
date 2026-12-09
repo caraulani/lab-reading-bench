@@ -1,0 +1,47 @@
+```json
+{
+  "results": {
+    "total-cholesterol": {
+      "value": 156.0,
+      "unit": "mg/dl"
+    },
+    "ldl-cholesterol": {
+      "value": 67.0,
+      "unit": "mg/dl"
+    },
+    "triglycerides": {
+      "value": 145.0,
+      "unit": "mg/dl"
+    },
+    "serum-iron": {
+      "value": 91.0,
+      "unit": "µg/dl"
+    },
+    "transferrin-saturation": {
+      "value": 26.0,
+      "unit": "%"
+    },
+    "free-t3": {
+      "value": 3.8,
+      "unit": "pg/ml"
+    },
+    "vitamin-d-25-oh": {
+      "value": 62.0,
+      "unit": "ng/ml"
+    },
+    "vitamin-b12": {
+      "value": 500.0,
+      "unit": "pg/ml"
+    },
+    "folate-serum": {
+      "value": 12.1,
+      "unit": "ng/ml"
+    },
+    "testosterone-total": {
+      "value": 660.0,
+      "unit": "ng/dl"
+    }
+  },
+  "collection_date": "2026-05-06"
+}
+```

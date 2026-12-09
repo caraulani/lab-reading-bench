@@ -1,0 +1,1 @@
+{"unsure": true, "reason": "Report prints only lab values and reference ranges, no medication or dose"}

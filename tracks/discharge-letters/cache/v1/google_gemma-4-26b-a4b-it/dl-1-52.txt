@@ -1,0 +1,45 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "apixaban",
+      "action": "started",
+      "strength": 5,
+      "unit": "mg"
+    },
+    {
+      "drug": "metformin",
+      "action": "continued",
+      "strength": 750,
+      "unit": "mg"
+    },
+    {
+      "drug": "metoprolol tartrate",
+      "action": "continued",
+      "strength": 50,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "Anticoagulation clinic",
+      "date": "2026-08-23"
+    }
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {
+      "name": "Left leg deep vein thrombosis",
+      "icd10": null
+    },
+    {
+      "name": "Type 2 diabetes",
+      "icd10": null
+    },
+    {
+      "name": "Hypertension",
+      "icd10": null
+    }
+  ]
+}
+```

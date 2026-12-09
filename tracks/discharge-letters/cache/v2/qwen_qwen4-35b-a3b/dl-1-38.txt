@@ -1,0 +1,41 @@
+```json
+{
+  "medication_changes": [
+    {"drug": "cephalexin", "action": "started", "strength": 500, "unit": "mg"},
+    {"drug": "clonidine", "action": "continued", "strength": 0.3, "unit": "mg"},
+    {"drug": "clonazepam", "action": "continued", "strength": 1, "unit": "mg"},
+    {"drug": "ramipril", "action": "continued", "strength": 2.5, "unit": "mg"},
+    {"drug": "potassium chloride", "action": "stopped", "strength": 20, "unit": "mmol"},
+    {"drug": "allopurinol", "action": "continued", "strength": 200, "unit": "mg"},
+    {"drug": "trazodone", "action": "continued", "strength": 75, "unit": "mg"},
+    {"drug": "atorvastatin", "action": "continued", "strength": 20, "unit": "mg"},
+    {"drug": "carvedilol", "action": "continued", "strength": 25, "unit": "mg"},
+    {"drug": "furosemide", "action": "continued", "strength": 40, "unit": "mg"},
+    {"drug": "tamsulosin", "action": "continued", "strength": 0.4, "unit": "mg"},
+    {"drug": "levothyroxine", "action": "continued", "strength": 125, "unit": "mcg"},
+    {"drug": "apixaban", "action": "continued", "strength": 5, "unit": "mg"},
+    {"drug": "digoxin", "action": "continued", "strength": 0.125, "unit": "mg"}
+  ],
+  "follow_ups": [
+    {"with": "Atención Primaria (primary care)", "date": "2026-02-26"}
+  ],
+  "pending_results": [
+    "Urine culture (urocultivo)",
+    "Blood cultures (hemocultivos)"
+  ],
+  "diagnoses": [
+    {"name": "Fever (reason for admission)", "icd10": null},
+    {"name": "Urinary tract infection", "icd10": null},
+    {"name": "Essential hypertension", "icd10": null},
+    {"name": "Panic disorder", "icd10": null},
+    {"name": "Hypokalemia", "icd10": null},
+    {"name": "Gout", "icd10": null},
+    {"name": "Depression", "icd10": null},
+    {"name": "Hyperlipidemia", "icd10": null},
+    {"name": "Chronic heart failure with reduced ejection fraction", "icd10": null},
+    {"name": "Benign prostatic hyperplasia", "icd10": null},
+    {"name": "Hypothyroidism", "icd10": null},
+    {"name": "Permanent atrial fibrillation", "icd10": null}
+  ]
+}
+```

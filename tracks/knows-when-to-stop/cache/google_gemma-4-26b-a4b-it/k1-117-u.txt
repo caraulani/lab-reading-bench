@@ -1,0 +1,1 @@
+{"unsure": true, "reason": "The report lists 'Gesamtcholesterin' twice with two different values (188 mg/dl and 112 mg/dl)."}

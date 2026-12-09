@@ -1,0 +1,32 @@
+{
+ "requested": "qwen/qwen4-35b-a3b",
+ "prompt_sha256": "d76d9dce680448f8764a4e6ba33cf52be2fc1f2d6deb3f7910f451af6ebaff38",
+ "id": "gen-1796799020-7lK6k7jJeIiWr5S3wjoo",
+ "model": "qwen/qwen4-35b-a3b",
+ "provider": "Chutes",
+ "created": 1796799020,
+ "usage": {
+  "prompt_tokens": 599,
+  "completion_tokens": 36,
+  "total_tokens": 635,
+  "cost": 0.000033801,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000033801,
+   "upstream_inference_prompt_cost": 0.000023361,
+   "upstream_inference_completions_cost": 0.00001044
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 17,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "saved": "2026-12-09T06:50:22.538Z"
+}

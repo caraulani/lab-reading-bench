@@ -1,0 +1,65 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "colchicine",
+      "action": "started",
+      "strength": 0.6,
+      "unit": "mg"
+    },
+    {
+      "drug": "prednisone",
+      "action": "started",
+      "strength": 10,
+      "unit": "mg"
+    },
+    {
+      "drug": "hydrochlorothiazide",
+      "action": "stopped",
+      "strength": null,
+      "unit": null
+    },
+    {
+      "drug": "apixaban",
+      "action": "continued",
+      "strength": 5,
+      "unit": "mg"
+    },
+    {
+      "drug": "aspirin",
+      "action": "continued",
+      "strength": 81,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "Rheumatology",
+      "date": "2026-10-27"
+    }
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {
+      "name": "Right ankle pain",
+      "icd10": null
+    },
+    {
+      "name": "Acute gout flare",
+      "icd10": null
+    },
+    {
+      "name": "Hypertension",
+      "icd10": null
+    },
+    {
+      "name": "Chronic atrial fibrillation",
+      "icd10": null
+    },
+    {
+      "name": "Coronary artery disease",
+      "icd10": null
+    }
+  ]
+}
+```

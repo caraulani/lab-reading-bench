@@ -1,0 +1,8 @@
+```json
+{"drug": "fluoxetine", "strength": 20, "unit": "mg/5 mL", "form": "oral solution", "route": "oral", "frequency": "bid", "duration": null, "dose": 30, "dose_unit": "mg", "max_per_day": null, "taper": null}
+{"drug": "alprazolam", "strength": 5, "unit": "mg/5 mL", "form": "oral solution", "route": "oral", "frequency": "prn", "duration": 7, "dose": 7.5, "dose_unit": "mg", "max_per_day": 30, "taper": null}
+{"drug": "timolol", "strength": 10, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "bid", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "testosterone", "strength": 158, "unit": "mg", "form": "capsule", "route": "oral", "frequency": "bid", "duration": null, "dose": 1, "dose_unit": "capsule", "max_per_day": null, "taper": null}
+{"drug": "clonazepam", "strength": 2, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "qd", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "methotrexate", "strength": 7.5, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "qwk", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+```

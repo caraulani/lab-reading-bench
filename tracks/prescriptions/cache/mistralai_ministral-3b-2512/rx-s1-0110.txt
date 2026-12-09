@@ -1,0 +1,7 @@
+```json
+{"drug": "prednisone", "strength": 2, "unit": "mg", "form": "delayed-release tablet", "route": "oral", "frequency": "bid", "duration": 5, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+
+{"drug": "prednisolone", "strength": 5, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "qid", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": 4, "taper": null}
+
+{"drug": "nitrofurantoin", "strength": [50, 5], "unit": ["mg", "cc"], "form": "oral suspension", "route": "oral", "frequency": "q8h", "duration": 14, "dose": 25, "dose_unit": "mg", "max_per_day": 100, "taper": null}
+```

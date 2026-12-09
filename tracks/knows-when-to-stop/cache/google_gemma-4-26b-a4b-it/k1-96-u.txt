@@ -1,0 +1,1 @@
+{"unsure": true, "reason": "The value for MAGNESIUM is incomplete (printed as '1.')"}

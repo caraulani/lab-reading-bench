@@ -1,0 +1,4 @@
+{"drug": "hydralazine", "strength": 10, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "bid", "duration": null, "dose": 2, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "methotrexate", "strength": 15, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "weekly", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "hydrochlorothiazide", "strength": 50, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "bid", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "tamsulosin", "strength": 0.4, "unit": "mg", "form": "capsule", "route": "oral", "frequency": "bid", "duration": null, "dose": 1, "dose_unit": "capsule", "max_per_day": null, "taper": null}

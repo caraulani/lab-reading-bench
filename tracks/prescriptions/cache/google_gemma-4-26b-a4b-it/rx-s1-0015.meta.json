@@ -1,0 +1,32 @@
+{
+ "requested": "google/gemma-4-26b-a4b-it",
+ "prompt": "v2",
+ "id": "gen-1796802538-w6FAZ6vEXCF3R2pnoeGS",
+ "model": "google/gemma-4-26b-a4b-it",
+ "provider": "NextBit",
+ "created": 1796802538,
+ "usage": {
+  "prompt_tokens": 1005,
+  "completion_tokens": 229,
+  "total_tokens": 1234,
+  "cost": 0.00015228,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00015228,
+   "upstream_inference_prompt_cost": 0.00009045,
+   "upstream_inference_completions_cost": 0.00006183
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "saved": "2026-12-09T07:48:59.110Z"
+}

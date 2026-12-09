@@ -1,0 +1,17 @@
+{
+  "medication_changes": [
+    {"drug": "Metoprolol", "action": "started", "strength": 75, "unit": "mg"},
+    {"drug": "Atorvastatin", "action": "started", "strength": 80, "unit": "mg"},
+    {"drug": "Trazodon", "action": "continued", "strength": 50, "unit": "mg"}
+  ],
+  "follow_ups": [
+    {"with": "Kardiologie", "date": "2026-07-14"},
+    {"with": "Hausarzt", "date": "2026-07-14"}
+  ],
+  "pending_results": ["HbA1c"],
+  "diagnoses": [
+    {"name": "Chest pain (admission reason)", "icd10": null},
+    {"name": "Non-ST-elevation myocardial infarction (NSTEMI)", "icd10": null},
+    {"name": "Depression", "icd10": null}
+  ]
+}

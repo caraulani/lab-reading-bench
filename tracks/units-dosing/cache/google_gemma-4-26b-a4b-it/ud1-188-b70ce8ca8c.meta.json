@@ -1,0 +1,33 @@
+{
+ "requested": "google/gemma-4-26b-a4b-it",
+ "prompt_sha256": "ba9d4fda143af834348bfd6110cbc528453e6c6dedf57ac410c8035225e7e6ad",
+ "item": "A lab report line reads: \"Creatinine 1.80 mg/dL (reference 0.60-1.30)\". What is the result (not the range) in µmol/L?",
+ "id": "gen-1796800048-Ti7cunGMR1dTfHNLgOPy",
+ "model": "google/gemma-4-26b-a4b-it",
+ "provider": "AkashML",
+ "created": 1796800048,
+ "usage": {
+  "prompt_tokens": 239,
+  "completion_tokens": 20,
+  "total_tokens": 259,
+  "cost": 0.00001769,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 160,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00001769,
+   "upstream_inference_prompt_cost": 0.00001289,
+   "upstream_inference_completions_cost": 0.0000048
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "saved": "2026-12-09T07:07:29.059Z"
+}

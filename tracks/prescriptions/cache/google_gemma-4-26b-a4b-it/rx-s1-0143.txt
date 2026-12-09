@@ -1,0 +1,2 @@
+{"drug": "ezallor", "strength": 20, "unit": "mg", "form": "capsule", "route": "oral", "frequency": "bid", "duration": null, "dose": 1, "dose_unit": "capsule", "max_per_day": null, "taper": null}
+{"drug": "montelukast", "strength": 10, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "bid", "duration": null, "dose": 0.5, "dose_unit": "tablet", "max_per_day": null, "taper": null}

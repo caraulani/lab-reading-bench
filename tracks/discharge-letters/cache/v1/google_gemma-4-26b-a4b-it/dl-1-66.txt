@@ -1,0 +1,57 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "cefalexin",
+      "action": "started",
+      "strength": 500,
+      "unit": "mg"
+    },
+    {
+      "drug": "naproxen",
+      "action": "continued",
+      "strength": 375,
+      "unit": "mg"
+    },
+    {
+      "drug": "omeprazole",
+      "action": "continued",
+      "strength": 10,
+      "unit": "mg"
+    },
+    {
+      "drug": "carvedilol",
+      "action": "continued",
+      "strength": 12.5,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "GP",
+      "date": "2026-06-13"
+    }
+  ],
+  "pending_results": [
+    "Blood cultures"
+  ],
+  "diagnoses": [
+    {
+      "name": "Right lower leg cellulitis",
+      "icd10": null
+    },
+    {
+      "name": "Osteoarthritis",
+      "icd10": null
+    },
+    {
+      "name": "Gastro-oesophageal reflux disease",
+      "icd10": null
+    },
+    {
+      "name": "Heart failure with reduced ejection fraction",
+      "icd10": null
+    }
+  ]
+}
+```

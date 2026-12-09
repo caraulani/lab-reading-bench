@@ -1,0 +1,3 @@
+```json
+{"drug": "testosterone", "strength": 100, "unit": "mg/mL", "form": "injection", "route": "intramuscular", "frequency": "weekly", "duration": 5, "dose": 1, "dose_unit": "mL", "max_per_day": null, "taper": null}
+```

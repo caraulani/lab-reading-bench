@@ -1,0 +1,67 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "clopidogrel",
+      "action": "started",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "metoprolol tartrate",
+      "action": "started",
+      "strength": 50,
+      "unit": "mg"
+    },
+    {
+      "drug": "spironolactone",
+      "action": "continued",
+      "strength": 25,
+      "unit": "mg"
+    },
+    {
+      "drug": "potassium chloride",
+      "action": "continued",
+      "strength": 10,
+      "unit": "mEq"
+    },
+    {
+      "drug": "glipizide",
+      "action": "continued",
+      "strength": 2.5,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "Cardiology",
+      "date": "2026-06-24"
+    },
+    {
+      "with": "PCP",
+      "date": "2026-06-08"
+    }
+  ],
+  "pending_results": [
+    "Hemoglobin A1c"
+  ],
+  "diagnoses": [
+    {
+      "name": "Non-ST elevation myocardial infarction (NSTEMI)",
+      "icd10": null
+    },
+    {
+      "name": "Chronic systolic heart failure",
+      "icd10": null
+    },
+    {
+      "name": "Hypokalemia",
+      "icd10": null
+    },
+    {
+      "name": "Type 2 diabetes mellitus",
+      "icd10": null
+    }
+  ]
+}
+```

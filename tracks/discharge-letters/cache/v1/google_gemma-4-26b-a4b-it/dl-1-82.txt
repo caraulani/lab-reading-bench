@@ -1,0 +1,57 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "naproxen",
+      "action": "stopped",
+      "strength": 500,
+      "unit": "mg"
+    },
+    {
+      "drug": "paracetamol",
+      "action": "continued",
+      "strength": 650,
+      "unit": "mg"
+    },
+    {
+      "drug": "potassium chloride",
+      "action": "continued",
+      "strength": 10,
+      "unit": "mEq"
+    },
+    {
+      "drug": "omeprazole",
+      "action": "started",
+      "strength": 10,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "gastroenterology team",
+      "date": "2026-08-28"
+    },
+    {
+      "with": "GP",
+      "date": "2026-08-14"
+    }
+  ],
+  "pending_results": [
+    "gastric biopsy histology"
+  ],
+  "diagnoses": [
+    {
+      "name": "Bleeding gastric ulcer",
+      "icd10": null
+    },
+    {
+      "name": "Osteoarthritis",
+      "icd10": null
+    },
+    {
+      "name": "Hypokalaemia",
+      "icd10": null
+    }
+  ]
+}
+```

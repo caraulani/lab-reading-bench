@@ -1,0 +1,127 @@
+```json
+{
+  "results": {
+    "glucose-fasting": {
+      "value": 97,
+      "unit": "mg/dL"
+    },
+    "creatinine-serum": {
+      "value": 0.66,
+      "unit": "mg/dL"
+    },
+    "blood-urea-nitrogen": {
+      "value": 11,
+      "unit": "mg/dL"
+    },
+    "egfr": {
+      "value": 88,
+      "unit": "mL/min/1.73m2"
+    },
+    "uric-acid": {
+      "value": 7.6,
+      "unit": "mg/dL"
+    },
+    "sodium-serum": {
+      "value": 139,
+      "unit": "mmol/L"
+    },
+    "chloride-serum": {
+      "value": 114,
+      "unit": "mmol/L"
+    },
+    "calcium-total": {
+      "value": 9.2,
+      "unit": "mg/dL"
+    },
+    "magnesium-serum": {
+      "value": 1.8,
+      "unit": "mg/dL"
+    },
+    "total-protein": {
+      "value": 6.6,
+      "unit": "g/dL"
+    },
+    "albumin-serum": {
+      "value": 4.5,
+      "unit": "g/dL"
+    },
+    "hs-crp": {
+      "value": 3.7,
+      "unit": "mg/L"
+    },
+    "total-bilirubin": {
+      "value": 0.9,
+      "unit": "mg/dL"
+    },
+    "ast": {
+      "value": 13,
+      "unit": "U/L"
+    },
+    "alp": {
+      "value": 142,
+      "unit": "U/L"
+    },
+    "ggt": {
+      "value": 12,
+      "unit": "U/L"
+    },
+    "total-cholesterol": {
+      "value": 154,
+      "unit": "mg/dL"
+    },
+    "ldl-cholesterol": {
+      "value": 209,
+      "unit": "mg/dL"
+    },
+    "hdl-cholesterol": {
+      "value": 73,
+      "unit": "mg/dL"
+    },
+    "triglycerides": {
+      "value": 112,
+      "unit": "mg/dL"
+    },
+    "wbc": {
+      "value": 2.1,
+      "unit": "Thousand/uL"
+    },
+    "rbc": {
+      "value": 5.72,
+      "unit": "x10E6/uL"
+    },
+    "hemoglobin": {
+      "value": 10.1,
+      "unit": "g/dL"
+    },
+    "hematocrit": {
+      "value": 46.0,
+      "unit": "%"
+    },
+    "mcv": {
+      "value": null,
+      "unit": "fL"
+    },
+    "mch": {
+      "value": 32.5,
+      "unit": "pg"
+    },
+    "platelet-count": {
+      "value": 198,
+      "unit": "K/uL"
+    },
+    "vitamin-d-25-oh": {
+      "value": null,
+      "unit": null
+    },
+    "vitamin-b12": {
+      "value": 242,
+      "unit": "pg/mL"
+    },
+    "testosterone-total": {
+      "value": null,
+      "unit": null
+    }
+  },
+  "medicine": null
+}
+```

@@ -1,0 +1,1 @@
+{"unsure": true, "reason": "FREE T3 is listed twice with different values (5.8 and 4.5), so the report does not give a single clear result"}

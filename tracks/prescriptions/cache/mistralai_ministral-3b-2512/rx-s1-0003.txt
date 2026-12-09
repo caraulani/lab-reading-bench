@@ -1,0 +1,5 @@
+```jsonl
+{"drug": "bupropion", "strength": 100, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "daily", "duration": 14, "dose": 0.5, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+
+{"drug": "buspirone", "strength": 30, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "once a day", "duration": 14, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+```

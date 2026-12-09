@@ -1,0 +1,32 @@
+{
+ "requested": "mistralai/ministral-8b-2512",
+ "prompt": "prompt.md v3 2026-12-09",
+ "id": "gen-1796800659-pFylUweLGIPxld1zB5Wo",
+ "model": "mistralai/ministral-8b-2512",
+ "provider": "Mistral",
+ "created": 1796800659,
+ "usage": {
+  "prompt_tokens": 1091,
+  "completion_tokens": 180,
+  "total_tokens": 1271,
+  "cost": 0.00013881,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 384,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00013881,
+   "upstream_inference_prompt_cost": 0.00011181,
+   "upstream_inference_completions_cost": 0.000027
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "saved": "2026-12-09T07:17:42.483Z"
+}

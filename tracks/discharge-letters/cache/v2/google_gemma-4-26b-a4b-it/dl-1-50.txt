@@ -1,0 +1,75 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "Ramipril",
+      "action": "held",
+      "strength": null,
+      "unit": null
+    },
+    {
+      "drug": "Amlodipine",
+      "action": "changed",
+      "strength": 2.5,
+      "unit": "mg"
+    },
+    {
+      "drug": "Carvedilol",
+      "action": "held",
+      "strength": null,
+      "unit": null
+    },
+    {
+      "drug": "furosemide",
+      "action": "continued",
+      "strength": 80,
+      "unit": "mg"
+    },
+    {
+      "drug": "hydralazine",
+      "action": "continued",
+      "strength": 100,
+      "unit": "mg"
+    },
+    {
+      "drug": "spironolactone",
+      "action": "continued",
+      "strength": 25,
+      "unit": "mg"
+    },
+    {
+      "drug": "hydrochlorothiazide",
+      "action": "continued",
+      "strength": 25,
+      "unit": "mg"
+    },
+    {
+      "drug": "clonidine",
+      "action": "continued",
+      "strength": 0.1,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "GP",
+      "date": "2026-08-11"
+    }
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {
+      "name": "Hypotension",
+      "icd10": null
+    },
+    {
+      "name": "Heart failure with reduced ejection fraction",
+      "icd10": null
+    },
+    {
+      "name": "Hypertension",
+      "icd10": null
+    }
+  ]
+}
+```

@@ -1,0 +1,89 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "naproxen",
+      "action": "stopped",
+      "strength": null,
+      "unit": null
+    },
+    {
+      "drug": "metformin",
+      "action": "held",
+      "strength": null,
+      "unit": null
+    },
+    {
+      "drug": "lisinopril",
+      "action": "continued",
+      "strength": 30,
+      "unit": "mg"
+    },
+    {
+      "drug": "aldactone",
+      "action": "continued",
+      "strength": 25,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "Nephrology",
+      "date": "2026-04-04"
+    },
+    {
+      "with": "primary care provider",
+      "date": "2026-04-05"
+    }
+  ],
+  "pending_results": [
+    "Renal ultrasound report"
+  ],
+  "diagnoses": [
+    {
+      "name": "Dehydration",
+      "icd10": null
+    },
+    {
+      "name": "Acute kidney injury",
+      "icd10": "N18.9"
+    },
+    {
+      "name": "Osteoarthritis",
+      "icd10": "M19.9"
+    },
+    {
+      "name": "Type 2 diabetes mellitus",
+      "icd10": "E11.9"
+    },
+    {
+      "name": "Hypertension",
+      "icd10": "I10"
+    },
+    {
+      "name": "Anxiety disorder",
+      "icd10": "F41.9"
+    },
+    {
+      "name": "Hyperlipidemia",
+      "icd10": "E78.5"
+    },
+    {
+      "name": "Coronary artery disease",
+      "icd10": "I25.9"
+    },
+    {
+      "name": "Depression",
+      "icd10": "D25.9"
+    },
+    {
+      "name": "Gastroesophageal reflux disease",
+      "icd10": "K20.9"
+    },
+    {
+      "name": "Chronic systolic heart failure",
+      "icd10": "I50.9"
+    }
+  ]
+}
+```

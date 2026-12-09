@@ -1,0 +1,33 @@
+{
+ "requested": "qwen/qwen4-35b-a3b",
+ "prompt_sha256": "ba9d4fda143af834348bfd6110cbc528453e6c6dedf57ac410c8035225e7e6ad",
+ "item": "A lab report line reads: \"Hematocrit 31.2 %\". What is this value in L/L?",
+ "id": "gen-1796800040-ags1SuqX65JXdnRtiIcN",
+ "model": "qwen/qwen4-35b-a3b",
+ "provider": "PrimeIntellect",
+ "created": 1796800040,
+ "usage": {
+  "prompt_tokens": 226,
+  "completion_tokens": 55,
+  "total_tokens": 281,
+  "cost": 0.00003336,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00003336,
+   "upstream_inference_prompt_cost": 0.00001356,
+   "upstream_inference_completions_cost": 0.0000198
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 36,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "saved": "2026-12-09T07:07:20.900Z"
+}

@@ -1,0 +1,1 @@
+{"unsure": true, "reason": "The result for HbA1c is printed as an asterisk and does not provide a numerical value."}

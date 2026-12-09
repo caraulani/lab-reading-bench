@@ -1,0 +1,7 @@
+```json
+{"drug": "olanzapine", "strength": 20, "unit": "mg", "form": "orally disintegrating tablet", "route": "oral", "frequency": "bid", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+
+{"drug": "quetiapine", "strength": 200, "unit": "mg", "form": "extended-release tablet", "route": "oral", "frequency": "bid", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+
+{"drug": "sitagliptin / metformin", "strength": [50, 1000], "unit": "mg", "form": "tablet", "route": "oral", "frequency": "daily", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+```

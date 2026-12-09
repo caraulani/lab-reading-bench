@@ -1,0 +1,5 @@
+```json
+{"drug": "glipizide", "strength": 10, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "daily", "duration": 60, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+
+{"drug": "bupropion", "strength": 75, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "daily", "duration": 30, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+```

@@ -1,0 +1,22 @@
+```json
+{
+  "medication_changes": [
+    {"drug": "aspirin", "action": "continued", "strength": 75, "unit": "mg"},
+    {"drug": "tamsulosin", "action": "continued", "strength": 0.4, "unit": "mg"},
+    {"drug": "spironolactone", "action": "continued", "strength": 25, "unit": "mg"},
+    {"drug": "amlodipine", "action": "held", "strength": null, "unit": null}
+  ],
+  "follow_ups": [
+    {"with": "GP", "date": "2026-02-19"}
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {"name": "Collapse (presenting complaint)", "icd10": null},
+    {"name": "Hypotension", "icd10": null},
+    {"name": "Hypertension", "icd10": null},
+    {"name": "Ischaemic heart disease", "icd10": null},
+    {"name": "Benign prostatic hyperplasia", "icd10": null},
+    {"name": "Heart failure with reduced ejection fraction", "icd10": null}
+  ]
+}
+```

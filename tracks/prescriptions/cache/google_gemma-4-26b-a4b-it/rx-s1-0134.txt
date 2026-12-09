@@ -1,0 +1,6 @@
+{"drug": "insulin glargine", "strength": 300, "unit": "units/mL", "form": "prefilled syringe", "route": "subcutaneous", "frequency": "daily", "duration": null, "dose": 10, "dose_unit": "units", "max_per_day": null, "taper": null}
+{"drug": "ondansetron", "strength": 16, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "q4h prn", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "gabapentin", "strength": 50, "unit": "mg/mL", "form": "oral solution", "route": "oral", "frequency": "daily", "duration": null, "dose": 2.5, "dose_unit": "mL", "max_per_day": null, "taper": null}
+{"drug": "hydrochlorothiazide", "strength": 10, "unit": "mg/mL", "form": "oral solution", "route": "oral", "frequency": "daily", "duration": null, "dose": 7.5, "dose_unit": "mL", "max_per_day": null, "taper": null}
+{"drug": "doxycycline", "strength": 20, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "bid", "duration": 5, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "amlodipine", "strength": 1, "unit": "mg/mL", "form": "oral suspension", "route": "oral", "frequency": "daily", "duration": null, "dose": 10, "dose_unit": "mL", "max_per_day": null, "taper": null}

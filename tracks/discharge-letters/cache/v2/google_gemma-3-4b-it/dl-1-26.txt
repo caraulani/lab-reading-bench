@@ -1,0 +1,91 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "Klor-Con",
+      "action": "stopped",
+      "strength": 10,
+      "unit": "mEq"
+    },
+    {
+      "drug": "spironolactone",
+      "action": "stopped",
+      "strength": 25,
+      "unit": "mg"
+    },
+    {
+      "drug": "furosemide",
+      "action": "continued",
+      "strength": 20,
+      "unit": "mg"
+    },
+    {
+      "drug": "Lipitor",
+      "action": "continued",
+      "strength": 20,
+      "unit": "mg"
+    },
+    {
+      "drug": "clonazepam",
+      "action": "continued",
+      "strength": 2,
+      "unit": "mg"
+    },
+    {
+      "drug": "glyburide",
+      "action": "continued",
+      "strength": 1.25,
+      "unit": "mg"
+    },
+    {
+      "drug": "metformin",
+      "action": "continued",
+      "strength": 750,
+      "unit": "mg"
+    },
+    {
+      "drug": "levothyroxine",
+      "action": "continued",
+      "strength": 125,
+      "unit": "mcg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "primary care physician",
+      "date": "2026-01-22"
+    }
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {
+      "name": "Hyperkalemia",
+      "icd10": null
+    },
+    {
+      "name": "Hypokalemia",
+      "icd10": null
+    },
+    {
+      "name": "Chronic systolic heart failure",
+      "icd10": null
+    },
+    {
+      "name": "Hyperlipidemia",
+      "icd10": null
+    },
+    {
+      "name": "Panic disorder",
+      "icd10": null
+    },
+    {
+      "name": "Type 2 diabetes mellitus",
+      "icd10": null
+    },
+    {
+      "name": "Hypothyroidism",
+      "icd10": null
+    }
+  ]
+}
+```

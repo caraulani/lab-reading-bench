@@ -1,0 +1,161 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "digoxin",
+      "action": "continued",
+      "strength": 0.25,
+      "unit": "mg"
+    },
+    {
+      "drug": "clonazepam",
+      "action": "continued",
+      "strength": 1,
+      "unit": "mg"
+    },
+    {
+      "drug": "Eliquis",
+      "action": "continued",
+      "strength": 5,
+      "unit": "mg"
+    },
+    {
+      "drug": "atorvastatin",
+      "action": "continued",
+      "strength": 40,
+      "unit": "mg"
+    },
+    {
+      "drug": "allopurinol",
+      "action": "continued",
+      "strength": 300,
+      "unit": "mg"
+    },
+    {
+      "drug": "carvedilol",
+      "action": "continued",
+      "strength": 25,
+      "unit": "mg"
+    },
+    {
+      "drug": "furosemide",
+      "action": "continued",
+      "strength": 40,
+      "unit": "mg"
+    },
+    {
+      "drug": "spironolactone",
+      "action": "continued",
+      "strength": 50,
+      "unit": "mg"
+    },
+    {
+      "drug": "pantoprazole",
+      "action": "continued",
+      "strength": 20,
+      "unit": "mg"
+    },
+    {
+      "drug": "aspirin",
+      "action": "continued",
+      "strength": 81,
+      "unit": "mg"
+    },
+    {
+      "drug": "clopidogrel",
+      "action": "continued",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "potassium chloride",
+      "action": "continued",
+      "strength": 20,
+      "unit": "mEq"
+    },
+    {
+      "drug": "levothyroxine",
+      "action": "continued",
+      "strength": 100,
+      "unit": "mcg"
+    },
+    {
+      "drug": "Glucophage",
+      "action": "continued",
+      "strength": 1000,
+      "unit": "mg"
+    },
+    {
+      "drug": "glipizide",
+      "action": "continued",
+      "strength": 10,
+      "unit": "mg"
+    },
+    {
+      "drug": "digoxin",
+      "action": "started",
+      "strength": 0.25,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "Cardiology",
+      "date": "2026-01-22"
+    },
+    {
+      "with": "primary care physician",
+      "date": "2026-01-23"
+    }
+  ],
+  "pending_results": [
+    "TSH"
+  ],
+  "diagnoses": [
+    {
+      "name": "Atrial fibrillation",
+      "icd10": "I48.91"
+    },
+    {
+      "name": "Panic disorder",
+      "icd10": "F41.0"
+    },
+    {
+      "name": "Chronic atrial fibrillation",
+      "icd10": "I48.20"
+    },
+    {
+      "name": "Hyperlipidemia",
+      "icd10": "E78.5"
+    },
+    {
+      "name": "Chronic gout",
+      "icd10": "M1A.9XX0"
+    },
+    {
+      "name": "Chronic systolic heart failure",
+      "icd10": "I50.22"
+    },
+    {
+      "name": "Gastroesophageal reflux disease",
+      "icd10": "K21.9"
+    },
+    {
+      "name": "Coronary artery disease",
+      "icd10": "I25.10"
+    },
+    {
+      "name": "Hypokalemia",
+      "icd10": "E87.6"
+    },
+    {
+      "name": "Hypothyroidism",
+      "icd10": "E03.9"
+    },
+    {
+      "name": "Type 2 diabetes mellitus",
+      "icd10": "E11.9"
+    }
+  ]
+}
+```

@@ -1,0 +1,53 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "hydrochlorothiazide",
+      "action": "stopped",
+      "strength": null,
+      "unit": null
+    },
+    {
+      "drug": "sertraline",
+      "action": "held",
+      "strength": null,
+      "unit": null
+    },
+    {
+      "drug": "allopurinol",
+      "action": "continued",
+      "strength": 300,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "Primary care physician",
+      "date": "2026-06-24"
+    }
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {
+      "name": "Confusion",
+      "icd10": "R41.0"
+    },
+    {
+      "name": "Hyponatremia",
+      "icd10": "E87.1"
+    },
+    {
+      "name": "Hypertension",
+      "icd10": "I10"
+    },
+    {
+      "name": "Depression",
+      "icd10": "F32.A"
+    },
+    {
+      "name": "Chronic gout",
+      "icd10": "M1A.9XX0"
+    }
+  ]
+}
+```

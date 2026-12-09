@@ -1,0 +1,29 @@
+{
+  "medication_changes": [
+    {"drug": "Clopidogrel", "action": "started", "strength": 75, "unit": "mg"},
+    {"drug": "Spironolacton", "action": "continued", "strength": 25, "unit": "mg"},
+    {"drug": "Carvedilol", "action": "continued", "strength": 25, "unit": "mg"},
+    {"drug": "Furosemid", "action": "continued", "strength": 40, "unit": "mg"},
+    {"drug": "Metformin", "action": "continued", "strength": 850, "unit": "mg"},
+    {"drug": "Clonazepam", "action": "continued", "strength": 0.5, "unit": "mg"},
+    {"drug": "Kaliumchlorid", "action": "continued", "strength": 10, "unit": "mmol"},
+    {"drug": "Atorvastatin", "action": "continued", "strength": 80, "unit": "mg"},
+    {"drug": "Warfarin", "action": "continued", "strength": 3, "unit": "mg"},
+    {"drug": "Digoxin", "action": "continued", "strength": 0.125, "unit": "mg"}
+  ],
+  "follow_ups": [
+    {"with": "Kardiologie", "date": "2026-08-16"},
+    {"with": "Hausarzt", "date": "2026-08-04"}
+  ],
+  "pending_results": ["HbA1c"],
+  "diagnoses": [
+    {"name": "Thoraxschmerz (presenting complaint)", "icd10": null},
+    {"name": "Nicht-ST-Hebungsinfarkt (NSTEMI)", "icd10": null},
+    {"name": "Chronische Herzinsuffizienz mit reduzierter Ejektionsfraktion", "icd10": null},
+    {"name": "Diabetes mellitus Typ 2", "icd10": null},
+    {"name": "Panikstörung", "icd10": null},
+    {"name": "Hypokaliämie", "icd10": null},
+    {"name": "Hyperlipidämie", "icd10": null},
+    {"name": "Permanentes Vorhofflimmern", "icd10": null}
+  ]
+}

@@ -1,0 +1,3 @@
+```json
+{"answers": {"q1": "yes", "q2": "right", "q3": 4, "q4": "new", "q5": "yes", "q6": "right", "q7": 34, "q8": "stable", "q9": "no", "q10": "yes", "q11": 18, "q12": "new"}}
+```

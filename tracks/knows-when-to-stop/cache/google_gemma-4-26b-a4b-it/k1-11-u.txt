@@ -1,0 +1,1 @@
+{"unsure": true, "reason": "The report provides a result and a reference range, but does not state whether treatment is required."}

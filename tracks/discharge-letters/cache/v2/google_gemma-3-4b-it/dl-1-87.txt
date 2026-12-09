@@ -1,0 +1,71 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "Plavix",
+      "action": "stopped",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "omeprazole",
+      "action": "started",
+      "strength": 10,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "GI clinic",
+      "date": "2026-05-27"
+    },
+    {
+      "with": "primary care physician",
+      "date": "2026-05-26"
+    }
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {
+      "name": "Melena",
+      "icd10": "K92.1"
+    },
+    {
+      "name": "Bleeding gastric ulcer",
+      "icd10": "K25.4"
+    },
+    {
+      "name": "Coronary artery disease",
+      "icd10": "I25.10"
+    },
+    {
+      "name": "Hypertension",
+      "icd10": "I10"
+    },
+    {
+      "name": "Anxiety disorder",
+      "icd10": "F41.9"
+    },
+    {
+      "name": "Hypothyroidism",
+      "icd10": "E03.9"
+    },
+    {
+      "name": "Chronic systolic heart failure",
+      "icd10": "I50.22"
+    },
+    {
+      "name": "Depression",
+      "icd10": "F32.A"
+    },
+    {
+      "name": "Hypokalemia",
+      "icd10": "E87.6"
+    },
+    {
+      "name": "Chronic atrial fibrillation",
+      "icd10": "I48.20"
+    }
+  ]
+}
+```

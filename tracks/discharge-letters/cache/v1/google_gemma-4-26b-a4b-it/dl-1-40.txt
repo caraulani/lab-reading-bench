@@ -1,0 +1,51 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "ciprofloxacin",
+      "action": "started",
+      "strength": 500,
+      "unit": "mg"
+    },
+    {
+      "drug": "atorvastatin",
+      "action": "continued",
+      "strength": 20,
+      "unit": "mg"
+    },
+    {
+      "drug": "metformin",
+      "action": "continued",
+      "strength": 850,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "primary care physician",
+      "date": "2026-09-13"
+    }
+  ],
+  "pending_results": [
+    "blood cultures"
+  ],
+  "diagnoses": [
+    {
+      "name": "Fever",
+      "icd10": "R50.9"
+    },
+    {
+      "name": "Acute pyelonephritis",
+      "icd10": "N10"
+    },
+    {
+      "name": "Hyperlipidemia",
+      "icd10": "E78.5"
+    },
+    {
+      "name": "Type 2 diabetes mellitus",
+      "icd10": "E11.9"
+    }
+  ]
+}
+```

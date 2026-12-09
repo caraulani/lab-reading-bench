@@ -1,0 +1,1 @@
+{"unsure": true, "reason": "Triglicéridos is not listed in the report"}

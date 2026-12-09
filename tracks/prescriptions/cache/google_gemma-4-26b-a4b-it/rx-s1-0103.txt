@@ -1,0 +1,1 @@
+{"drug": "pravastatin", "strength": 40, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "bid", "duration": 14, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}

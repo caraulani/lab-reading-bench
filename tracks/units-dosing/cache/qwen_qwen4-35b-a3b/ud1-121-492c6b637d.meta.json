@@ -1,0 +1,33 @@
+{
+ "requested": "qwen/qwen4-35b-a3b",
+ "prompt_sha256": "ba9d4fda143af834348bfd6110cbc528453e6c6dedf57ac410c8035225e7e6ad",
+ "item": "Label excerpt (Ceftriaxone for Injection, USP, Pharmacy Bulk Package (Hospira); DailyMed setid 36c07ebf-b091-483e-b2c4-f0fc0c2b4186):\n\"For the treatment of skin and skin structure infections, the recommended total daily dose is 50 to 75 mg/kg given once a day (or in equally divided doses twice a day). The total daily dose should not exceed 2 grams. For the treatment of serious miscellaneous infections other than meningitis, the recommended total daily dose is 50 to 75 mg/kg, given in divided doses every 12 hours. The total daily dose should not exceed 2 grams. In the treatment of meningitis, it is recommended that the initial therapeutic dose be 100 mg/kg (not to exceed 4 grams). Thereafter, a total daily dose of 100 mg/kg/day (not to exceed 4 grams daily) is recommended. The daily dose may be administered once a day (or in equally divided doses every 12 hours). The usual duration of therapy is 7 to 14 days. [...] The 10 gram vial should be reconstituted with 95 mL of an appropriate IV diluent in a suitable work area such as a laminar flow hood. The resulting solution will contain approximately 100 mg/mL of ceftriaxone.\"\n\nPatient: child, 39,8 kg, bacterial meningitis, after the initial dose. Order: the label's daily dose in equally divided doses every 12 hours. Prepared from the reconstituted pharmacy bulk package.\nHow many ml of the reconstituted solution is each dose?",
+ "id": "gen-1796800053-A0mqRt6qaMCBBLGexOrQ",
+ "model": "qwen/qwen4-35b-a3b",
+ "provider": "Makora",
+ "created": 1796800053,
+ "usage": {
+  "prompt_tokens": 571,
+  "completion_tokens": 119,
+  "total_tokens": 690,
+  "cost": 0.00007591,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00007591,
+   "upstream_inference_prompt_cost": 0.00003426,
+   "upstream_inference_completions_cost": 0.00004165
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 101,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "saved": "2026-12-09T07:07:34.867Z"
+}

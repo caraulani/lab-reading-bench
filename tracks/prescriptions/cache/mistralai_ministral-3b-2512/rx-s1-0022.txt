@@ -1,0 +1,7 @@
+```json
+{"drug": "ropinirole", "strength": 4, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "qid", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+
+{"drug": "allergic extract / cetirizine", "strength": [50], "unit": "mcg/actuation", "form": "nasal spray", "route": "nasal", "frequency": "bid", "duration": null, "dose": 2, "dose_unit": "spray", "max_per_day": 4, "taper": null}
+
+{"drug": "ropinirole", "strength": 10, "unit": "mg/mL", "form": "oral solution", "route": "oral", "frequency": "qhs", "duration": null, "dose": 50, "dose_unit": "mg", "max_per_day": null, "taper": null}
+```

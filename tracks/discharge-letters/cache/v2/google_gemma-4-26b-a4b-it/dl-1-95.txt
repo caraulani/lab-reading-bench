@@ -1,0 +1,69 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "colchicina",
+      "action": "started",
+      "strength": 0.6,
+      "unit": "mg"
+    },
+    {
+      "drug": "hidroclorotiazida",
+      "action": "held",
+      "strength": null,
+      "unit": null
+    },
+    {
+      "drug": "amlodipino",
+      "action": "continued",
+      "strength": 2.5,
+      "unit": "mg"
+    },
+    {
+      "drug": "hidroxizina",
+      "action": "continued",
+      "strength": 25,
+      "unit": "mg"
+    },
+    {
+      "drug": "alopurinol",
+      "action": "continued",
+      "strength": 200,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "Reumatología",
+      "date": "2026-06-09"
+    },
+    {
+      "with": "médico de cabecera",
+      "date": "2026-06-08"
+    }
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {
+      "name": "Dolor en el tobillo derecho",
+      "icd10": null
+    },
+    {
+      "name": "Ataque agudo de gota",
+      "icd10": null
+    },
+    {
+      "name": "Hipertensión arterial",
+      "icd10": null
+    },
+    {
+      "name": "Trastorno de ansiedad",
+      "icd10": null
+    },
+    {
+      "name": "Gota",
+      "icd10": null
+    }
+  ]
+}
+```

@@ -1,0 +1,33 @@
+{
+ "requested": "qwen/qwen4-35b-a3b",
+ "prompt_sha256": "ba9d4fda143af834348bfd6110cbc528453e6c6dedf57ac410c8035225e7e6ad",
+ "item": "Convert a total protein of 6.6 g/dL to g/L.",
+ "id": "gen-1796800056-6ktsK3UELGfVjAUQXp8e",
+ "model": "qwen/qwen4-35b-a3b",
+ "provider": "AkashML",
+ "created": 1796800056,
+ "usage": {
+  "prompt_tokens": 216,
+  "completion_tokens": 33,
+  "total_tokens": 249,
+  "cost": 0.00002484,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00002484,
+   "upstream_inference_prompt_cost": 0.00001296,
+   "upstream_inference_completions_cost": 0.00001188
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 17,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "saved": "2026-12-09T07:07:37.187Z"
+}

@@ -1,0 +1,143 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "furosemide",
+      "action": "changed",
+      "strength": 80,
+      "unit": "mg"
+    },
+    {
+      "drug": "spironolactone",
+      "action": "started",
+      "strength": 50,
+      "unit": "mg"
+    },
+    {
+      "drug": "furosemide",
+      "action": "stopped",
+      "strength": null,
+      "unit": null
+    },
+    {
+      "drug": "clonazePAM",
+      "action": "continued",
+      "strength": null,
+      "unit": null
+    },
+    {
+      "drug": "glipiZIDE",
+      "action": "continued",
+      "strength": null,
+      "unit": null
+    },
+    {
+      "drug": "metformin",
+      "action": "continued",
+      "strength": null,
+      "unit": null
+    },
+    {
+      "drug": "sertraline",
+      "action": "continued",
+      "strength": null,
+      "unit": null
+    },
+    {
+      "drug": "cloNIDine",
+      "action": "continued",
+      "strength": null,
+      "unit": null
+    },
+    {
+      "drug": "pantoprazole",
+      "action": "continued",
+      "strength": null,
+      "unit": null
+    },
+    {
+      "drug": "apixaban",
+      "action": "continued",
+      "strength": null,
+      "unit": null
+    },
+    {
+      "drug": "clopidogrel",
+      "action": "continued",
+      "strength": null,
+      "unit": null
+    },
+    {
+      "drug": "aspirin",
+      "action": "continued",
+      "strength": null,
+      "unit": null
+    },
+    {
+      "drug": "tamsulosin",
+      "action": "continued",
+      "strength": null,
+      "unit": null
+    },
+    {
+      "drug": "spironolactone",
+      "action": "started",
+      "strength": 25,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "Cardiology clinic",
+      "date": "2026-11-12"
+    },
+    {
+      "with": "GP",
+      "date": "2026-11-26"
+    }
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {
+      "name": "Acute on chronic heart failure with reduced ejection fraction",
+      "icd10": "I50.9"
+    },
+    {
+      "name": "Ischaemic heart disease",
+      "icd10": "I25.9"
+    },
+    {
+      "name": "Benign prostatic hyperplasia",
+      "icd10": "G01.9"
+    },
+    {
+      "name": "Panic disorder",
+      "icd10": "F41.9"
+    },
+    {
+      "name": "Type 2 diabetes",
+      "icd10": "E11.9"
+    },
+    {
+      "name": "Depression",
+      "icd10": "F32.9"
+    },
+    {
+      "name": "Hypertension",
+      "icd10": "I10"
+    },
+    {
+      "name": "Hypokalaemia",
+      "icd10": "E52.9"
+    },
+    {
+      "name": "Gastro-oesophageal reflux disease",
+      "icd10": "K20.9"
+    },
+    {
+      "name": "Permanent atrial fibrillation",
+      "icd10": "I48.9"
+    }
+  ]
+}
+```

@@ -1,0 +1,6 @@
+{"drug": "timolol", "strength": 5, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "qhs", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "celecoxib", "strength": 100, "unit": "mg", "form": "capsule", "route": "oral", "frequency": "daily", "duration": null, "dose": 1, "dose_unit": "capsule", "max_per_day": null, "taper": null}
+{"drug": "hydroxyzine", "strength": 50, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "prn", "duration": 5, "dose": 2, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "digoxin", "strength": 0.125, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "daily", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "clopidogrel", "strength": 300, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "as directed", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "insulin glargine", "strength": 300, "unit": "units/mL", "form": "pen injector", "route": "subcutaneous", "frequency": "daily", "duration": null, "dose": 24, "dose_unit": "units", "max_per_day": null, "taper": null}

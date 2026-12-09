@@ -1,0 +1,1 @@
+{"unsure": true, "reason": "FT3 appears twice with different values (2.0 and 1.7 pmol/l), so the report does not clearly identify a single result"}

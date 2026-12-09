@@ -1,0 +1,107 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "Warfarin",
+      "action": "held",
+      "strength": 3,
+      "unit": "mg"
+    },
+    {
+      "drug": "Digoxin",
+      "action": "stopped",
+      "strength": 0.125,
+      "unit": "mg"
+    },
+    {
+      "drug": "Losartan",
+      "action": "continued",
+      "strength": 50,
+      "unit": "mg"
+    },
+    {
+      "drug": "Amlodipin",
+      "action": "continued",
+      "strength": 10,
+      "unit": "mg"
+    },
+    {
+      "drug": "Tamsulosin",
+      "action": "continued",
+      "strength": 0.4,
+      "unit": "mg"
+    },
+    {
+      "drug": "Levothyroxin",
+      "action": "continued",
+      "strength": 100,
+      "unit": "µg"
+    },
+    {
+      "drug": "Clonazepam",
+      "action": "continued",
+      "strength": 2,
+      "unit": "mg"
+    },
+    {
+      "drug": "Simvastatin",
+      "action": "continued",
+      "strength": 40,
+      "unit": null
+    },
+    {
+      "drug": "Omeprazol",
+      "action": "started",
+      "strength": 40,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "Gastroenterology",
+      "date": "2026-11-16"
+    },
+    {
+      "with": "GP",
+      "date": "2026-11-27"
+    }
+  ],
+  "pending_results": [
+    "Histology of the gastric biopsy"
+  ],
+  "diagnoses": [
+    {
+      "name": "Melena",
+      "icd10": null
+    },
+    {
+      "name": "Bleeding gastric ulcer",
+      "icd10": null
+    },
+    {
+      "name": "Permanent atrial fibrillation",
+      "icd10": null
+    },
+    {
+      "name": "Arterial hypertension",
+      "icd10": null
+    },
+    {
+      "name": "Benign prostatic hyperplasia",
+      "icd10": null
+    },
+    {
+      "name": "Hypothyroidism",
+      "icd10": null
+    },
+    {
+      "name": "Panic disorder",
+      "icd10": null
+    },
+    {
+      "name": "Hyperlipidemia",
+      "icd10": null
+    }
+  ]
+}
+```

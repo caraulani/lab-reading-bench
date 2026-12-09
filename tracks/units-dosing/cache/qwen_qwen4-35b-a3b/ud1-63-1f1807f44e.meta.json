@@ -1,0 +1,33 @@
+{
+ "requested": "qwen/qwen4-35b-a3b",
+ "prompt_sha256": "ba9d4fda143af834348bfd6110cbc528453e6c6dedf57ac410c8035225e7e6ad",
+ "item": "Label excerpt (Norepinephrine Bitartrate Injection (Sandoz); DailyMed setid 728734e7-1684-4b37-980c-f1dfd408b436):\n\"Add the content of one norepinephrine bitartrate injection vial (4 mg in 4 mL) to 1,000 mL of 5% Dextrose Injection, USP or Sodium Chloride Injection solutions that contain 5% dextrose to produce a 4 mcg per mL dilution.\"\n\nA freshly made bag of the label's standard dilution (1,000 mL) runs at 8 mcg per minute.\nHow many hours will the bag last?",
+ "id": "gen-1796800045-QVV3NLkWHqRncRQ1hZcs",
+ "model": "qwen/qwen4-35b-a3b",
+ "provider": "AkashML",
+ "created": 1796800045,
+ "usage": {
+  "prompt_tokens": 364,
+  "completion_tokens": 115,
+  "total_tokens": 479,
+  "cost": 0.00006324,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00006324,
+   "upstream_inference_prompt_cost": 0.00002184,
+   "upstream_inference_completions_cost": 0.0000414
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 98,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "saved": "2026-12-09T07:07:26.402Z"
+}

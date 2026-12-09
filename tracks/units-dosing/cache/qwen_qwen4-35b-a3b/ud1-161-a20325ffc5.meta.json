@@ -1,0 +1,33 @@
+{
+ "requested": "qwen/qwen4-35b-a3b",
+ "prompt_sha256": "ba9d4fda143af834348bfd6110cbc528453e6c6dedf57ac410c8035225e7e6ad",
+ "item": "Label excerpt (Levothyroxine Sodium Tablets (Alvogen); DailyMed setid 4ddcaec1-a58f-340b-9bc1-bbe048b8c885):\n\"Table 2. Levothyroxine Sodium Tablets Dosing Guidelines for Hypothyroidism in Pediatric Patients Age Starting Daily Dosage Per Kg Body Weight* 0-3 months 10-15 mcg/kg/day 3-6 months 8-10 mcg/kg/day 6-12 months 6-8 mcg/kg/day 1-5 years 5-6 mcg/kg/day 6-12 years 4-5 mcg/kg/day Greater than 12 years but growth and puberty incomplete 2-3 mcg/kg/day Growth and puberty complete 1.6 mcg/kg/day [...] are available in the following strengths: 25 mcg, 50 mcg, 75 mcg, 88 mcg, 100 mcg, 112 mcg, 125 mcg, 137 mcg, 150 mcg, 175 mcg, 200 mcg, and 300 mcg.\"\n\nPatient: adult, growth and puberty complete, 56 kg, full replacement dose.\nWhich single tablet strength, in micrograms, is closest to the calculated daily dose?",
+ "id": "gen-1796800059-YYbnUhPEghg0Hs8cUTsJ",
+ "model": "qwen/qwen4-35b-a3b",
+ "provider": "Makora",
+ "created": 1796800059,
+ "usage": {
+  "prompt_tokens": 511,
+  "completion_tokens": 60,
+  "total_tokens": 571,
+  "cost": 0.00005166,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00005166,
+   "upstream_inference_prompt_cost": 0.00003066,
+   "upstream_inference_completions_cost": 0.000021
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 44,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "saved": "2026-12-09T07:07:39.970Z"
+}

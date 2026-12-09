@@ -1,0 +1,7 @@
+```jsonl
+{"drug": "doxycycline", "strength": 75, "unit": "mg", "form": "capsule", "route": "oral", "frequency": "daily", "duration": 5, "dose": 1, "dose_unit": "capsule", "max_per_day": null, "taper": null}
+
+{"drug": "quetiapine / quetiapine xereflo", "strength": [1, 1], "unit": "mg/mL", "form": "oral solution", "route": "oral", "frequency": "bid", "duration": null, "dose": 5, "dose_unit": "mL", "max_per_day": null, "taper": null}
+
+{"drug": "ondansetron", "strength": 8, "unit": "mg", "form": "orally disintegrating tablet", "route": "oral", "frequency": "bid", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+```

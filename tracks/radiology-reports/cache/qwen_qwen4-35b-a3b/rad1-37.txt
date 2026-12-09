@@ -1,0 +1,1 @@
+{"answers": {"q1": "yes", "q2": "right", "q3": 14, "q4": "yes", "q5": "right", "q6": "no", "q7": "yes", "q8": 8, "q9": "yes", "q10": "bilateral", "q11": 12, "q12": 13, "q13": "yes", "q14": "yes", "q15": "yes", "q16": "bilateral", "q17": 29, "q18": 34}}

@@ -1,0 +1,1 @@
+{"unsure": true, "reason": "The report lists two different values for Folate (Folic Acid), Serum: 10.3 ng/mL and 16.4 ng/mL"}

@@ -1,0 +1,8 @@
+{"drug": "propranolol", "strength": 20, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "daily", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "simvastatin", "strength": 20, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "daily", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "escitalopram", "strength": 10, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "daily", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "ibuprofen", "strength": 200, "unit": "mg", "form": "capsule", "route": "oral", "frequency": "q4h prn", "duration": null, "dose": 1, "dose_unit": "capsule", "max_per_day": 6, "taper": null}
+{"drug": "clopidogrel", "strength": 75, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "bid", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "tamsulosin", "strength": 0.4, "unit": "mg", "form": "capsule", "route": "oral", "frequency": "daily", "duration": null, "dose": 1, "dose_unit": "capsule", "max_per_day": null, "taper": null}
+{"drug": "fluoxetine", "strength": 20, "unit": "mg", "form": "capsule", "route": "oral", "frequency": "daily", "duration": null, "dose": 1, "dose_unit": "capsule", "max_per_day": null, "taper": null}
+{"drug": "fluticasone", "strength": 0.0275, "unit": "mg/actuation", "form": "nasal spray", "route": "nasal", "frequency": "daily", "duration": null, "dose": 1, "dose_unit": "spray", "max_per_day": null, "taper": null}

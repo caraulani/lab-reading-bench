@@ -1,0 +1,49 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "metformin",
+      "action": "stopped",
+      "strength": null,
+      "unit": null
+    },
+    {
+      "drug": "atorvastatin",
+      "action": "continued",
+      "strength": 20,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "nephrology clinic",
+      "date": "2026-02-26"
+    },
+    {
+      "with": "primary care provider",
+      "date": "2026-02-20"
+    }
+  ],
+  "pending_results": [
+    "renal ultrasound report"
+  ],
+  "diagnoses": [
+    {
+      "name": "Dehydration",
+      "icd10": null
+    },
+    {
+      "name": "Acute kidney injury",
+      "icd10": null
+    },
+    {
+      "name": "Type 2 diabetes mellitus",
+      "icd10": null
+    },
+    {
+      "name": "Hyperlipidemia",
+      "icd10": null
+    }
+  ]
+}
+```

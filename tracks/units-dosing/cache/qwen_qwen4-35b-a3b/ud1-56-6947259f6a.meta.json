@@ -1,0 +1,33 @@
+{
+ "requested": "qwen/qwen4-35b-a3b",
+ "prompt_sha256": "ba9d4fda143af834348bfd6110cbc528453e6c6dedf57ac410c8035225e7e6ad",
+ "item": "Label excerpt (Dopamine HCl in 5% Dextrose Injection (Hospira); DailyMed setid 08f23f6e-150d-45ea-098e-f2edf64c21a1):\n\"The recommended starting dosage in adults and pediatric patients is 2 to 5 mcg/kg/minute as a continuous intravenous infusion [see Dosage and Administration (2.3)]. Titrate the infusion rate in 5 to 10 mcg/kg/minute increments based on hemodynamic response and tolerability, up to but not more than 50 mcg/kg/minute. Infusion rates may be calculated using the following formula: Infusion Rate (mL/hour) = [Dose (mcg/kg/minute) × Weight (kg) × 60 (minutes/hour)] Concentration (mcg/mL) [...] The following strengths of Dopamine Hydrochloride in 5% Dextrose Injection, USP, are supplied in single-dose flexible plastic containers (the solutions are clear to slightly yellow in appearance): •1,600 mcg/mL (250 or 500 mL) •3,200 mcg/mL (250 mL)\"\n\nPatient: 106 kg. Dopamine 3,200 mcg/mL premix is running at 31.2 mL/h.\nWhat dose is the patient receiving, in mcg/kg/min?",
+ "id": "gen-1796800044-DxF0Isi6VzSz5r5wbKsy",
+ "model": "qwen/qwen4-35b-a3b",
+ "provider": "Makora",
+ "created": 1796800044,
+ "usage": {
+  "prompt_tokens": 515,
+  "completion_tokens": 132,
+  "total_tokens": 647,
+  "cost": 0.0000771,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0000771,
+   "upstream_inference_prompt_cost": 0.0000309,
+   "upstream_inference_completions_cost": 0.0000462
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 112,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "saved": "2026-12-09T07:07:25.482Z"
+}

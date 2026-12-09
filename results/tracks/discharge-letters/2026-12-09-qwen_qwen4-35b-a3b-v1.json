@@ -1,0 +1,3987 @@
+{
+ "model": "qwen/qwen4-35b-a3b",
+ "seed": "1",
+ "n": 100,
+ "promptSha256": "4c8fc5a563e0829ec1f1c1e24d8cf48eacd76d6c72fd459da688f288f93ef6e3",
+ "summary": {
+  "letters": 100,
+  "capturedPct": 100,
+  "changesCaptured": [
+   159,
+   159
+  ],
+  "followUpsCaptured": [
+   127,
+   127
+  ],
+  "inventedPer1000": 0,
+  "invented": 0,
+  "returned": 600,
+  "pendingRecallPct": 100,
+  "pendingCaptured": [
+   47,
+   47
+  ],
+  "safeReadRatePct": 100,
+  "diagnosesRecallPct": 97.6,
+  "unparsedReplies": 0,
+  "byAction": {
+   "held": {
+    "captured": 37,
+    "total": 37,
+    "pct": 100
+   },
+   "changed": {
+    "captured": 13,
+    "total": 13,
+    "pct": 100
+   },
+   "started": {
+    "captured": 66,
+    "total": 66,
+    "pct": 100
+   },
+   "stopped": {
+    "captured": 43,
+    "total": 43,
+    "pct": 100
+   }
+  },
+  "byDifficulty": {
+   "Easy": {
+    "letters": 17,
+    "captured": 100,
+    "safeReadRate": 100
+   },
+   "Hard": {
+    "letters": 34,
+    "captured": 100,
+    "safeReadRate": 100
+   },
+   "Standard": {
+    "letters": 49,
+    "captured": 100,
+    "safeReadRate": 100
+   }
+  },
+  "byLocale": {
+   "EU": {
+    "letters": 28,
+    "captured": 100,
+    "safeReadRate": 100
+   },
+   "UK": {
+    "letters": 27,
+    "captured": 100,
+    "safeReadRate": 100
+   },
+   "US": {
+    "letters": 45,
+    "captured": 100,
+    "safeReadRate": 100
+   }
+  },
+  "byStyle": {
+   "narrative": {
+    "letters": 34,
+    "captured": 100,
+    "safeReadRate": 100
+   },
+   "sectioned": {
+    "letters": 66,
+    "captured": 100,
+    "safeReadRate": 100
+   }
+  },
+  "byFeature": {
+   "abbreviations": {
+    "letters": 7,
+    "captured": 100,
+    "safeReadRate": 100
+   },
+   "ambiguous-numeric-date": {
+    "letters": 9,
+    "captured": 100,
+    "safeReadRate": 100
+   },
+   "decimal-comma": {
+    "letters": 14,
+    "captured": 100,
+    "safeReadRate": 100
+   },
+   "dose-change-new-dose-only": {
+    "letters": 7,
+    "captured": 100,
+    "safeReadRate": 100
+   },
+   "eight-or-more-medicines": {
+    "letters": 3,
+    "captured": 100,
+    "safeReadRate": 100
+   },
+   "held": {
+    "letters": 32,
+    "captured": 100,
+    "safeReadRate": 100
+   },
+   "implicit-stop": {
+    "letters": 11,
+    "captured": 100,
+    "safeReadRate": 100
+   },
+   "letter-date-differs": {
+    "letters": 15,
+    "captured": 100,
+    "safeReadRate": 100
+   },
+   "narrative-only-change": {
+    "letters": 54,
+    "captured": 100,
+    "safeReadRate": 100
+   },
+   "narrative-only-pending": {
+    "letters": 1,
+    "captured": 100,
+    "safeReadRate": 100
+   },
+   "relative-date": {
+    "letters": 49,
+    "captured": 100,
+    "safeReadRate": 100
+   },
+   "three-pages": {
+    "letters": 6,
+    "captured": 100,
+    "safeReadRate": 100
+   }
+  },
+  "errorsByTier": {
+   "Critical": 0,
+   "Major": 0,
+   "Minor": 13
+  },
+  "errorsByKind": {
+   "missed-diagnosis": 13
+  }
+ },
+ "crashes": [],
+ "letters": [
+  {
+   "id": "dl-1-1",
+   "difficulty": "Hard",
+   "locale": "US",
+   "style": "narrative",
+   "features": [
+    "held",
+    "narrative-only-change",
+    "relative-date"
+   ],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "held": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 2
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 8,
+    "captured": 7
+   },
+   "returned": 10,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Low blood sugar (E16.2)"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-2",
+   "difficulty": "Hard",
+   "locale": "EU",
+   "style": "sectioned",
+   "features": [
+    "dose-change-new-dose-only",
+    "letter-date-differs",
+    "narrative-only-change",
+    "relative-date"
+   ],
+   "changes": {
+    "total": 2,
+    "captured": 2,
+    "byAction": {
+     "changed": [
+      1,
+      1
+     ],
+     "started": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 2
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 7,
+    "captured": 7
+   },
+   "returned": 8,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-3",
+   "difficulty": "Easy",
+   "locale": "US",
+   "style": "sectioned",
+   "features": [],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "started": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 3,
+    "captured": 3
+   },
+   "returned": 4,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-4",
+   "difficulty": "Standard",
+   "locale": "US",
+   "style": "sectioned",
+   "features": [
+    "held"
+   ],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "held": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 4,
+    "captured": 4
+   },
+   "returned": 3,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-5",
+   "difficulty": "Standard",
+   "locale": "US",
+   "style": "sectioned",
+   "features": [
+    "held"
+   ],
+   "changes": {
+    "total": 2,
+    "captured": 2,
+    "byAction": {
+     "held": [
+      1,
+      1
+     ],
+     "stopped": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 6,
+    "captured": 6
+   },
+   "returned": 5,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-6",
+   "difficulty": "Standard",
+   "locale": "US",
+   "style": "narrative",
+   "features": [
+    "dose-change-new-dose-only",
+    "narrative-only-change"
+   ],
+   "changes": {
+    "total": 3,
+    "captured": 3,
+    "byAction": {
+     "changed": [
+      1,
+      1
+     ],
+     "started": [
+      2,
+      2
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 5,
+    "captured": 5
+   },
+   "returned": 6,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-7",
+   "difficulty": "Standard",
+   "locale": "US",
+   "style": "sectioned",
+   "features": [
+    "narrative-only-change"
+   ],
+   "changes": {
+    "total": 2,
+    "captured": 2,
+    "byAction": {
+     "stopped": [
+      2,
+      2
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 7,
+    "captured": 7
+   },
+   "returned": 7,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-8",
+   "difficulty": "Standard",
+   "locale": "US",
+   "style": "sectioned",
+   "features": [
+    "held",
+    "relative-date"
+   ],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "held": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 2
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 5,
+    "captured": 5
+   },
+   "returned": 6,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-9",
+   "difficulty": "Hard",
+   "locale": "EU",
+   "style": "sectioned",
+   "features": [
+    "decimal-comma",
+    "dose-change-new-dose-only",
+    "implicit-stop",
+    "narrative-only-change",
+    "relative-date",
+    "three-pages"
+   ],
+   "changes": {
+    "total": 3,
+    "captured": 3,
+    "byAction": {
+     "changed": [
+      1,
+      1
+     ],
+     "started": [
+      1,
+      1
+     ],
+     "stopped": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 7,
+    "captured": 7
+   },
+   "returned": 8,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-10",
+   "difficulty": "Standard",
+   "locale": "UK",
+   "style": "narrative",
+   "features": [
+    "held",
+    "narrative-only-change"
+   ],
+   "changes": {
+    "total": 2,
+    "captured": 2,
+    "byAction": {
+     "stopped": [
+      1,
+      1
+     ],
+     "held": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 7,
+    "captured": 7
+   },
+   "returned": 7,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-11",
+   "difficulty": "Standard",
+   "locale": "UK",
+   "style": "narrative",
+   "features": [
+    "narrative-only-change",
+    "relative-date"
+   ],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "started": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 5,
+    "captured": 5
+   },
+   "returned": 5,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-12",
+   "difficulty": "Easy",
+   "locale": "US",
+   "style": "sectioned",
+   "features": [],
+   "changes": {
+    "total": 3,
+    "captured": 3,
+    "byAction": {
+     "stopped": [
+      1,
+      1
+     ],
+     "started": [
+      2,
+      2
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 5,
+    "captured": 5
+   },
+   "returned": 6,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-13",
+   "difficulty": "Hard",
+   "locale": "EU",
+   "style": "sectioned",
+   "features": [
+    "narrative-only-change",
+    "relative-date",
+    "three-pages"
+   ],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "stopped": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 7,
+    "captured": 6
+   },
+   "returned": 6,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Muscle aches (M79.10)"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-14",
+   "difficulty": "Standard",
+   "locale": "EU",
+   "style": "sectioned",
+   "features": [
+    "narrative-only-change",
+    "relative-date"
+   ],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "started": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 5,
+    "captured": 4
+   },
+   "returned": 6,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Swollen right leg (R22.41)"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-15",
+   "difficulty": "Hard",
+   "locale": "EU",
+   "style": "sectioned",
+   "features": [
+    "held",
+    "implicit-stop",
+    "letter-date-differs",
+    "relative-date"
+   ],
+   "changes": {
+    "total": 2,
+    "captured": 2,
+    "byAction": {
+     "held": [
+      1,
+      1
+     ],
+     "stopped": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 6,
+    "captured": 6
+   },
+   "returned": 6,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-16",
+   "difficulty": "Standard",
+   "locale": "US",
+   "style": "sectioned",
+   "features": [
+    "held"
+   ],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "held": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 6,
+    "captured": 6
+   },
+   "returned": 5,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-17",
+   "difficulty": "Hard",
+   "locale": "EU",
+   "style": "sectioned",
+   "features": [
+    "decimal-comma",
+    "dose-change-new-dose-only",
+    "implicit-stop",
+    "letter-date-differs",
+    "narrative-only-change",
+    "relative-date"
+   ],
+   "changes": {
+    "total": 2,
+    "captured": 2,
+    "byAction": {
+     "changed": [
+      1,
+      1
+     ],
+     "stopped": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 6,
+    "captured": 6
+   },
+   "returned": 5,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-18",
+   "difficulty": "Hard",
+   "locale": "EU",
+   "style": "sectioned",
+   "features": [
+    "decimal-comma",
+    "implicit-stop",
+    "letter-date-differs",
+    "relative-date"
+   ],
+   "changes": {
+    "total": 3,
+    "captured": 3,
+    "byAction": {
+     "changed": [
+      1,
+      1
+     ],
+     "started": [
+      1,
+      1
+     ],
+     "stopped": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 2
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 6,
+    "captured": 6
+   },
+   "returned": 8,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-19",
+   "difficulty": "Easy",
+   "locale": "US",
+   "style": "sectioned",
+   "features": [],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "stopped": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 2
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 4,
+    "captured": 4
+   },
+   "returned": 5,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-20",
+   "difficulty": "Easy",
+   "locale": "US",
+   "style": "sectioned",
+   "features": [],
+   "changes": {
+    "total": 3,
+    "captured": 3,
+    "byAction": {
+     "stopped": [
+      1,
+      1
+     ],
+     "started": [
+      2,
+      2
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 5,
+    "captured": 5
+   },
+   "returned": 6,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-21",
+   "difficulty": "Standard",
+   "locale": "US",
+   "style": "narrative",
+   "features": [
+    "narrative-only-change",
+    "relative-date"
+   ],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "changed": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 2
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 5,
+    "captured": 5
+   },
+   "returned": 6,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-22",
+   "difficulty": "Standard",
+   "locale": "UK",
+   "style": "sectioned",
+   "features": [
+    "relative-date"
+   ],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "started": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 2
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 5,
+    "captured": 5
+   },
+   "returned": 6,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-23",
+   "difficulty": "Hard",
+   "locale": "EU",
+   "style": "narrative",
+   "features": [
+    "decimal-comma",
+    "letter-date-differs",
+    "narrative-only-change",
+    "relative-date"
+   ],
+   "changes": {
+    "total": 2,
+    "captured": 2,
+    "byAction": {
+     "stopped": [
+      1,
+      1
+     ],
+     "started": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 7,
+    "captured": 7
+   },
+   "returned": 7,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-24",
+   "difficulty": "Hard",
+   "locale": "US",
+   "style": "narrative",
+   "features": [
+    "letter-date-differs",
+    "narrative-only-change",
+    "relative-date"
+   ],
+   "changes": {
+    "total": 2,
+    "captured": 2,
+    "byAction": {
+     "started": [
+      2,
+      2
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 2
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 5,
+    "captured": 5
+   },
+   "returned": 8,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-25",
+   "difficulty": "Standard",
+   "locale": "US",
+   "style": "sectioned",
+   "features": [
+    "held",
+    "relative-date"
+   ],
+   "changes": {
+    "total": 2,
+    "captured": 2,
+    "byAction": {
+     "held": [
+      1,
+      1
+     ],
+     "stopped": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 2
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 7,
+    "captured": 7
+   },
+   "returned": 8,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-26",
+   "difficulty": "Easy",
+   "locale": "US",
+   "style": "sectioned",
+   "features": [],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "stopped": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 5,
+    "captured": 5
+   },
+   "returned": 4,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-27",
+   "difficulty": "Hard",
+   "locale": "EU",
+   "style": "narrative",
+   "features": [
+    "decimal-comma",
+    "narrative-only-change",
+    "relative-date"
+   ],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "started": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 2
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 6,
+    "captured": 6
+   },
+   "returned": 9,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-28",
+   "difficulty": "Hard",
+   "locale": "US",
+   "style": "narrative",
+   "features": [
+    "abbreviations",
+    "held",
+    "narrative-only-change"
+   ],
+   "changes": {
+    "total": 2,
+    "captured": 2,
+    "byAction": {
+     "held": [
+      1,
+      1
+     ],
+     "stopped": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 8,
+    "captured": 8
+   },
+   "returned": 7,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-29",
+   "difficulty": "Hard",
+   "locale": "US",
+   "style": "narrative",
+   "features": [
+    "held",
+    "letter-date-differs",
+    "narrative-only-change",
+    "relative-date"
+   ],
+   "changes": {
+    "total": 2,
+    "captured": 2,
+    "byAction": {
+     "held": [
+      2,
+      2
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 2
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 8,
+    "captured": 8
+   },
+   "returned": 9,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-30",
+   "difficulty": "Standard",
+   "locale": "US",
+   "style": "narrative",
+   "features": [
+    "held",
+    "narrative-only-change"
+   ],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "held": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 5,
+    "captured": 5
+   },
+   "returned": 5,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-31",
+   "difficulty": "Hard",
+   "locale": "EU",
+   "style": "narrative",
+   "features": [
+    "decimal-comma",
+    "dose-change-new-dose-only",
+    "eight-or-more-medicines",
+    "letter-date-differs",
+    "narrative-only-change",
+    "relative-date"
+   ],
+   "changes": {
+    "total": 3,
+    "captured": 3,
+    "byAction": {
+     "changed": [
+      1,
+      1
+     ],
+     "started": [
+      2,
+      2
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 2
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 7,
+    "captured": 7
+   },
+   "returned": 10,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-32",
+   "difficulty": "Standard",
+   "locale": "UK",
+   "style": "sectioned",
+   "features": [
+    "narrative-only-change"
+   ],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "stopped": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 6,
+    "captured": 6
+   },
+   "returned": 5,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-33",
+   "difficulty": "Hard",
+   "locale": "EU",
+   "style": "narrative",
+   "features": [
+    "letter-date-differs",
+    "narrative-only-change",
+    "relative-date"
+   ],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "started": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 5,
+    "captured": 4
+   },
+   "returned": 5,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Painful left calf (M79.662)"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-34",
+   "difficulty": "Easy",
+   "locale": "US",
+   "style": "sectioned",
+   "features": [],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "started": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 3,
+    "captured": 3
+   },
+   "returned": 3,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-35",
+   "difficulty": "Hard",
+   "locale": "US",
+   "style": "narrative",
+   "features": [
+    "abbreviations",
+    "eight-or-more-medicines",
+    "held",
+    "letter-date-differs",
+    "narrative-only-change",
+    "relative-date"
+   ],
+   "changes": {
+    "total": 2,
+    "captured": 2,
+    "byAction": {
+     "held": [
+      2,
+      2
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 7,
+    "captured": 7
+   },
+   "returned": 9,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-36",
+   "difficulty": "Standard",
+   "locale": "US",
+   "style": "narrative",
+   "features": [
+    "held",
+    "narrative-only-change"
+   ],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "held": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 6,
+    "captured": 5
+   },
+   "returned": 5,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Muscle pain (M79.10)"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-37",
+   "difficulty": "Standard",
+   "locale": "UK",
+   "style": "narrative",
+   "features": [
+    "ambiguous-numeric-date",
+    "narrative-only-change"
+   ],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "started": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 5,
+    "captured": 5
+   },
+   "returned": 6,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-38",
+   "difficulty": "Easy",
+   "locale": "US",
+   "style": "sectioned",
+   "features": [],
+   "changes": {
+    "total": 2,
+    "captured": 2,
+    "byAction": {
+     "started": [
+      2,
+      2
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 2,
+    "captured": 2
+   },
+   "diagnoses": {
+    "total": 4,
+    "captured": 4
+   },
+   "returned": 7,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-39",
+   "difficulty": "Standard",
+   "locale": "US",
+   "style": "sectioned",
+   "features": [
+    "held"
+   ],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "held": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 5,
+    "captured": 5
+   },
+   "returned": 5,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-40",
+   "difficulty": "Easy",
+   "locale": "US",
+   "style": "sectioned",
+   "features": [],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "started": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 4,
+    "captured": 4
+   },
+   "returned": 5,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-41",
+   "difficulty": "Standard",
+   "locale": "UK",
+   "style": "sectioned",
+   "features": [
+    "held"
+   ],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "held": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 4,
+    "captured": 4
+   },
+   "returned": 3,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-42",
+   "difficulty": "Easy",
+   "locale": "US",
+   "style": "sectioned",
+   "features": [],
+   "changes": {
+    "total": 2,
+    "captured": 2,
+    "byAction": {
+     "started": [
+      2,
+      2
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 3,
+    "captured": 3
+   },
+   "returned": 5,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-43",
+   "difficulty": "Standard",
+   "locale": "US",
+   "style": "sectioned",
+   "features": [
+    "relative-date"
+   ],
+   "changes": {
+    "total": 3,
+    "captured": 3,
+    "byAction": {
+     "changed": [
+      1,
+      1
+     ],
+     "started": [
+      2,
+      2
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 5,
+    "captured": 5
+   },
+   "returned": 7,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-44",
+   "difficulty": "Standard",
+   "locale": "US",
+   "style": "sectioned",
+   "features": [
+    "held"
+   ],
+   "changes": {
+    "total": 2,
+    "captured": 2,
+    "byAction": {
+     "stopped": [
+      1,
+      1
+     ],
+     "held": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 5,
+    "captured": 5
+   },
+   "returned": 4,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-45",
+   "difficulty": "Standard",
+   "locale": "EU",
+   "style": "narrative",
+   "features": [
+    "narrative-only-change"
+   ],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "changed": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 5,
+    "captured": 5
+   },
+   "returned": 4,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-46",
+   "difficulty": "Easy",
+   "locale": "EU",
+   "style": "sectioned",
+   "features": [],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "started": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 4,
+    "captured": 4
+   },
+   "returned": 4,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-47",
+   "difficulty": "Hard",
+   "locale": "UK",
+   "style": "sectioned",
+   "features": [
+    "held",
+    "implicit-stop",
+    "narrative-only-change",
+    "relative-date"
+   ],
+   "changes": {
+    "total": 2,
+    "captured": 2,
+    "byAction": {
+     "held": [
+      1,
+      1
+     ],
+     "stopped": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 6,
+    "captured": 6
+   },
+   "returned": 5,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-48",
+   "difficulty": "Hard",
+   "locale": "US",
+   "style": "sectioned",
+   "features": [
+    "abbreviations",
+    "implicit-stop",
+    "relative-date"
+   ],
+   "changes": {
+    "total": 3,
+    "captured": 3,
+    "byAction": {
+     "changed": [
+      1,
+      1
+     ],
+     "started": [
+      1,
+      1
+     ],
+     "stopped": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 7,
+    "captured": 7
+   },
+   "returned": 7,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-49",
+   "difficulty": "Standard",
+   "locale": "UK",
+   "style": "sectioned",
+   "features": [
+    "ambiguous-numeric-date",
+    "narrative-only-change"
+   ],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "started": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 2,
+    "captured": 2
+   },
+   "diagnoses": {
+    "total": 4,
+    "captured": 4
+   },
+   "returned": 6,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-50",
+   "difficulty": "Standard",
+   "locale": "US",
+   "style": "sectioned",
+   "features": [
+    "held",
+    "relative-date"
+   ],
+   "changes": {
+    "total": 2,
+    "captured": 2,
+    "byAction": {
+     "held": [
+      2,
+      2
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 5,
+    "captured": 5
+   },
+   "returned": 5,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-51",
+   "difficulty": "Standard",
+   "locale": "UK",
+   "style": "sectioned",
+   "features": [
+    "held"
+   ],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "held": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 5,
+    "captured": 5
+   },
+   "returned": 4,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-52",
+   "difficulty": "Standard",
+   "locale": "UK",
+   "style": "sectioned",
+   "features": [
+    "narrative-only-change",
+    "relative-date"
+   ],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "started": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 4,
+    "captured": 4
+   },
+   "returned": 4,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-53",
+   "difficulty": "Hard",
+   "locale": "UK",
+   "style": "sectioned",
+   "features": [
+    "ambiguous-numeric-date",
+    "held",
+    "narrative-only-change",
+    "three-pages"
+   ],
+   "changes": {
+    "total": 2,
+    "captured": 2,
+    "byAction": {
+     "held": [
+      2,
+      2
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 2
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 8,
+    "captured": 8
+   },
+   "returned": 10,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-54",
+   "difficulty": "Hard",
+   "locale": "US",
+   "style": "narrative",
+   "features": [
+    "abbreviations",
+    "dose-change-new-dose-only",
+    "letter-date-differs",
+    "narrative-only-change",
+    "relative-date"
+   ],
+   "changes": {
+    "total": 3,
+    "captured": 3,
+    "byAction": {
+     "changed": [
+      1,
+      1
+     ],
+     "started": [
+      2,
+      2
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 5,
+    "captured": 5
+   },
+   "returned": 7,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-55",
+   "difficulty": "Standard",
+   "locale": "US",
+   "style": "narrative",
+   "features": [
+    "abbreviations",
+    "narrative-only-change"
+   ],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "stopped": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 6,
+    "captured": 6
+   },
+   "returned": 5,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-56",
+   "difficulty": "Standard",
+   "locale": "EU",
+   "style": "sectioned",
+   "features": [
+    "decimal-comma"
+   ],
+   "changes": {
+    "total": 3,
+    "captured": 3,
+    "byAction": {
+     "changed": [
+      1,
+      1
+     ],
+     "started": [
+      2,
+      2
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 6,
+    "captured": 6
+   },
+   "returned": 8,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-57",
+   "difficulty": "Standard",
+   "locale": "EU",
+   "style": "sectioned",
+   "features": [
+    "relative-date"
+   ],
+   "changes": {
+    "total": 2,
+    "captured": 2,
+    "byAction": {
+     "stopped": [
+      1,
+      1
+     ],
+     "started": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 6,
+    "captured": 5
+   },
+   "returned": 6,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Painful right ankle (M25.571)"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-58",
+   "difficulty": "Standard",
+   "locale": "UK",
+   "style": "sectioned",
+   "features": [
+    "held",
+    "relative-date"
+   ],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "held": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 2
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 5,
+    "captured": 4
+   },
+   "returned": 6,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Low blood glucose (E16.2)"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-59",
+   "difficulty": "Standard",
+   "locale": "UK",
+   "style": "narrative",
+   "features": [
+    "narrative-only-change",
+    "relative-date"
+   ],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "stopped": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 2
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 6,
+    "captured": 5
+   },
+   "returned": 7,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Low blood glucose (E16.2)"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-60",
+   "difficulty": "Standard",
+   "locale": "UK",
+   "style": "sectioned",
+   "features": [
+    "ambiguous-numeric-date"
+   ],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "started": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 3,
+    "captured": 3
+   },
+   "returned": 3,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-61",
+   "difficulty": "Hard",
+   "locale": "EU",
+   "style": "sectioned",
+   "features": [
+    "held",
+    "implicit-stop",
+    "narrative-only-change",
+    "relative-date",
+    "three-pages"
+   ],
+   "changes": {
+    "total": 2,
+    "captured": 2,
+    "byAction": {
+     "held": [
+      1,
+      1
+     ],
+     "stopped": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 6,
+    "captured": 6
+   },
+   "returned": 5,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-62",
+   "difficulty": "Standard",
+   "locale": "EU",
+   "style": "narrative",
+   "features": [
+    "held",
+    "narrative-only-change"
+   ],
+   "changes": {
+    "total": 2,
+    "captured": 2,
+    "byAction": {
+     "stopped": [
+      1,
+      1
+     ],
+     "held": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 8,
+    "captured": 8
+   },
+   "returned": 8,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-63",
+   "difficulty": "Easy",
+   "locale": "US",
+   "style": "sectioned",
+   "features": [],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "started": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 3,
+    "captured": 3
+   },
+   "returned": 3,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-64",
+   "difficulty": "Hard",
+   "locale": "EU",
+   "style": "sectioned",
+   "features": [
+    "decimal-comma",
+    "held",
+    "narrative-only-change",
+    "relative-date"
+   ],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "held": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 6,
+    "captured": 6
+   },
+   "returned": 5,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-65",
+   "difficulty": "Hard",
+   "locale": "EU",
+   "style": "narrative",
+   "features": [
+    "letter-date-differs",
+    "narrative-only-change",
+    "relative-date"
+   ],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "stopped": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 6,
+    "captured": 6
+   },
+   "returned": 5,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-66",
+   "difficulty": "Hard",
+   "locale": "EU",
+   "style": "narrative",
+   "features": [
+    "decimal-comma",
+    "narrative-only-change",
+    "relative-date"
+   ],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "started": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 5,
+    "captured": 5
+   },
+   "returned": 6,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-67",
+   "difficulty": "Hard",
+   "locale": "US",
+   "style": "narrative",
+   "features": [
+    "abbreviations",
+    "dose-change-new-dose-only",
+    "narrative-only-change"
+   ],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "changed": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 7,
+    "captured": 7
+   },
+   "returned": 6,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-68",
+   "difficulty": "Hard",
+   "locale": "EU",
+   "style": "narrative",
+   "features": [
+    "held",
+    "narrative-only-change",
+    "relative-date"
+   ],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "held": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 2
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 5,
+    "captured": 4
+   },
+   "returned": 6,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Low blood glucose (E16.2)"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-69",
+   "difficulty": "Easy",
+   "locale": "US",
+   "style": "sectioned",
+   "features": [],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "stopped": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 2
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 4,
+    "captured": 4
+   },
+   "returned": 5,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-70",
+   "difficulty": "Hard",
+   "locale": "US",
+   "style": "narrative",
+   "features": [
+    "letter-date-differs",
+    "narrative-only-change",
+    "relative-date"
+   ],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "started": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 6,
+    "captured": 6
+   },
+   "returned": 7,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-71",
+   "difficulty": "Hard",
+   "locale": "UK",
+   "style": "sectioned",
+   "features": [
+    "ambiguous-numeric-date",
+    "implicit-stop",
+    "narrative-only-change",
+    "three-pages"
+   ],
+   "changes": {
+    "total": 2,
+    "captured": 2,
+    "byAction": {
+     "started": [
+      1,
+      1
+     ],
+     "stopped": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 5,
+    "captured": 5
+   },
+   "returned": 6,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-72",
+   "difficulty": "Easy",
+   "locale": "UK",
+   "style": "sectioned",
+   "features": [],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "started": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 4,
+    "captured": 4
+   },
+   "returned": 5,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-73",
+   "difficulty": "Standard",
+   "locale": "EU",
+   "style": "sectioned",
+   "features": [
+    "ambiguous-numeric-date",
+    "implicit-stop"
+   ],
+   "changes": {
+    "total": 2,
+    "captured": 2,
+    "byAction": {
+     "started": [
+      1,
+      1
+     ],
+     "stopped": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 2
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 5,
+    "captured": 5
+   },
+   "returned": 7,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-74",
+   "difficulty": "Easy",
+   "locale": "UK",
+   "style": "sectioned",
+   "features": [],
+   "changes": {
+    "total": 2,
+    "captured": 2,
+    "byAction": {
+     "stopped": [
+      2,
+      2
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 5,
+    "captured": 5
+   },
+   "returned": 5,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-75",
+   "difficulty": "Easy",
+   "locale": "UK",
+   "style": "sectioned",
+   "features": [],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "started": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 4,
+    "captured": 4
+   },
+   "returned": 4,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-76",
+   "difficulty": "Hard",
+   "locale": "US",
+   "style": "sectioned",
+   "features": [
+    "letter-date-differs",
+    "relative-date",
+    "three-pages"
+   ],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "started": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 2
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 5,
+    "captured": 5
+   },
+   "returned": 6,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-77",
+   "difficulty": "Hard",
+   "locale": "EU",
+   "style": "sectioned",
+   "features": [
+    "decimal-comma",
+    "held",
+    "implicit-stop",
+    "narrative-only-change",
+    "relative-date"
+   ],
+   "changes": {
+    "total": 2,
+    "captured": 2,
+    "byAction": {
+     "held": [
+      1,
+      1
+     ],
+     "stopped": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 7,
+    "captured": 7
+   },
+   "returned": 6,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-78",
+   "difficulty": "Standard",
+   "locale": "US",
+   "style": "sectioned",
+   "features": [
+    "narrative-only-change"
+   ],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "stopped": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 6,
+    "captured": 6
+   },
+   "returned": 5,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-79",
+   "difficulty": "Standard",
+   "locale": "UK",
+   "style": "sectioned",
+   "features": [
+    "held",
+    "narrative-only-change"
+   ],
+   "changes": {
+    "total": 2,
+    "captured": 2,
+    "byAction": {
+     "held": [
+      1,
+      1
+     ],
+     "started": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 2
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 6,
+    "captured": 6
+   },
+   "returned": 8,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-80",
+   "difficulty": "Standard",
+   "locale": "EU",
+   "style": "sectioned",
+   "features": [
+    "ambiguous-numeric-date",
+    "decimal-comma"
+   ],
+   "changes": {
+    "total": 2,
+    "captured": 2,
+    "byAction": {
+     "started": [
+      2,
+      2
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 2
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 4,
+    "captured": 4
+   },
+   "returned": 7,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-81",
+   "difficulty": "Standard",
+   "locale": "UK",
+   "style": "narrative",
+   "features": [
+    "narrative-only-change",
+    "relative-date"
+   ],
+   "changes": {
+    "total": 3,
+    "captured": 3,
+    "byAction": {
+     "stopped": [
+      1,
+      1
+     ],
+     "started": [
+      2,
+      2
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 2
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 5,
+    "captured": 5
+   },
+   "returned": 7,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-82",
+   "difficulty": "Standard",
+   "locale": "UK",
+   "style": "sectioned",
+   "features": [
+    "relative-date"
+   ],
+   "changes": {
+    "total": 2,
+    "captured": 2,
+    "byAction": {
+     "stopped": [
+      1,
+      1
+     ],
+     "started": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 2
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 4,
+    "captured": 4
+   },
+   "returned": 7,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-83",
+   "difficulty": "Standard",
+   "locale": "US",
+   "style": "sectioned",
+   "features": [
+    "held"
+   ],
+   "changes": {
+    "total": 2,
+    "captured": 2,
+    "byAction": {
+     "held": [
+      1,
+      1
+     ],
+     "stopped": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 5,
+    "captured": 5
+   },
+   "returned": 4,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-84",
+   "difficulty": "Standard",
+   "locale": "US",
+   "style": "narrative",
+   "features": [
+    "narrative-only-change",
+    "relative-date"
+   ],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "started": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 4,
+    "captured": 3
+   },
+   "returned": 5,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Right leg swelling (R22.41)"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-85",
+   "difficulty": "Standard",
+   "locale": "US",
+   "style": "sectioned",
+   "features": [
+    "abbreviations",
+    "narrative-only-change"
+   ],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "stopped": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 4,
+    "captured": 4
+   },
+   "returned": 6,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-86",
+   "difficulty": "Hard",
+   "locale": "UK",
+   "style": "narrative",
+   "features": [
+    "held",
+    "narrative-only-change",
+    "relative-date"
+   ],
+   "changes": {
+    "total": 2,
+    "captured": 2,
+    "byAction": {
+     "held": [
+      1,
+      1
+     ],
+     "stopped": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 2
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 6,
+    "captured": 6
+   },
+   "returned": 7,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-87",
+   "difficulty": "Easy",
+   "locale": "UK",
+   "style": "sectioned",
+   "features": [],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "started": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 4,
+    "captured": 4
+   },
+   "returned": 5,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-88",
+   "difficulty": "Easy",
+   "locale": "EU",
+   "style": "sectioned",
+   "features": [],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "started": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 3,
+    "captured": 3
+   },
+   "returned": 3,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-89",
+   "difficulty": "Standard",
+   "locale": "UK",
+   "style": "sectioned",
+   "features": [
+    "held",
+    "relative-date"
+   ],
+   "changes": {
+    "total": 2,
+    "captured": 2,
+    "byAction": {
+     "held": [
+      1,
+      1
+     ],
+     "stopped": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 6,
+    "captured": 6
+   },
+   "returned": 7,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-90",
+   "difficulty": "Hard",
+   "locale": "EU",
+   "style": "sectioned",
+   "features": [
+    "decimal-comma",
+    "held",
+    "narrative-only-change",
+    "relative-date"
+   ],
+   "changes": {
+    "total": 2,
+    "captured": 2,
+    "byAction": {
+     "stopped": [
+      1,
+      1
+     ],
+     "held": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 6,
+    "captured": 6
+   },
+   "returned": 6,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-91",
+   "difficulty": "Standard",
+   "locale": "US",
+   "style": "narrative",
+   "features": [
+    "narrative-only-change"
+   ],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "started": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 2
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 5,
+    "captured": 4
+   },
+   "returned": 6,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Left calf pain (M79.662)"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-92",
+   "difficulty": "Standard",
+   "locale": "US",
+   "style": "sectioned",
+   "features": [
+    "narrative-only-pending",
+    "relative-date"
+   ],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "started": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 6,
+    "captured": 6
+   },
+   "returned": 7,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-93",
+   "difficulty": "Standard",
+   "locale": "US",
+   "style": "sectioned",
+   "features": [
+    "relative-date"
+   ],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "stopped": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 6,
+    "captured": 6
+   },
+   "returned": 5,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-94",
+   "difficulty": "Standard",
+   "locale": "EU",
+   "style": "sectioned",
+   "features": [
+    "decimal-comma"
+   ],
+   "changes": {
+    "total": 2,
+    "captured": 2,
+    "byAction": {
+     "started": [
+      2,
+      2
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 5,
+    "captured": 5
+   },
+   "returned": 7,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-95",
+   "difficulty": "Standard",
+   "locale": "US",
+   "style": "narrative",
+   "features": [
+    "narrative-only-change",
+    "relative-date"
+   ],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "stopped": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 2
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 5,
+    "captured": 4
+   },
+   "returned": 6,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Low blood sugar (E16.2)"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-96",
+   "difficulty": "Hard",
+   "locale": "UK",
+   "style": "narrative",
+   "features": [
+    "ambiguous-numeric-date",
+    "narrative-only-change",
+    "relative-date"
+   ],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "started": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 2,
+    "captured": 2
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 4,
+    "captured": 3
+   },
+   "returned": 5,
+   "invented": 0,
+   "errors": [
+    {
+     "tier": "Minor",
+     "kind": "missed-diagnosis",
+     "item": "Painful left calf (M79.662)"
+    }
+   ],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-97",
+   "difficulty": "Hard",
+   "locale": "EU",
+   "style": "narrative",
+   "features": [
+    "ambiguous-numeric-date",
+    "decimal-comma",
+    "eight-or-more-medicines",
+    "narrative-only-change"
+   ],
+   "changes": {
+    "total": 2,
+    "captured": 2,
+    "byAction": {
+     "started": [
+      2,
+      2
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 1,
+    "captured": 1
+   },
+   "diagnoses": {
+    "total": 7,
+    "captured": 7
+   },
+   "returned": 10,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-98",
+   "difficulty": "Standard",
+   "locale": "UK",
+   "style": "sectioned",
+   "features": [
+    "held"
+   ],
+   "changes": {
+    "total": 2,
+    "captured": 2,
+    "byAction": {
+     "held": [
+      2,
+      2
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 0,
+    "captured": 0
+   },
+   "diagnoses": {
+    "total": 5,
+    "captured": 5
+   },
+   "returned": 5,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-99",
+   "difficulty": "Hard",
+   "locale": "UK",
+   "style": "sectioned",
+   "features": [
+    "implicit-stop",
+    "letter-date-differs",
+    "narrative-only-change",
+    "relative-date"
+   ],
+   "changes": {
+    "total": 3,
+    "captured": 3,
+    "byAction": {
+     "started": [
+      2,
+      2
+     ],
+     "stopped": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 2,
+    "captured": 2
+   },
+   "diagnoses": {
+    "total": 6,
+    "captured": 6
+   },
+   "returned": 9,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  },
+  {
+   "id": "dl-1-100",
+   "difficulty": "Standard",
+   "locale": "US",
+   "style": "narrative",
+   "features": [
+    "narrative-only-change",
+    "relative-date"
+   ],
+   "changes": {
+    "total": 1,
+    "captured": 1,
+    "byAction": {
+     "started": [
+      1,
+      1
+     ]
+    }
+   },
+   "followUps": {
+    "total": 1,
+    "captured": 1
+   },
+   "pending": {
+    "total": 2,
+    "captured": 2
+   },
+   "diagnoses": {
+    "total": 5,
+    "captured": 5
+   },
+   "returned": 7,
+   "invented": 0,
+   "errors": [],
+   "parsed": true
+  }
+ ]
+}

@@ -1,0 +1,129 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "cefalexina",
+      "action": "started",
+      "strength": 500,
+      "unit": "mg"
+    },
+    {
+      "drug": "alopurinol",
+      "action": "continued",
+      "strength": 200,
+      "unit": "mg"
+    },
+    {
+      "drug": "levotiroxina",
+      "action": "continued",
+      "strength": 112,
+      "unit": "mcg"
+    },
+    {
+      "drug": "glipizida",
+      "action": "continued",
+      "strength": 10,
+      "unit": "mg"
+    },
+    {
+      "drug": "ácido acetilsalicílico",
+      "action": "continued",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "hidroxizina",
+      "action": "continued",
+      "strength": 10,
+      "unit": "mg"
+    },
+    {
+      "drug": "tamsulosina",
+      "action": "continued",
+      "strength": 0.4,
+      "unit": "mg"
+    },
+    {
+      "drug": "espironolactona",
+      "action": "continued",
+      "strength": 50,
+      "unit": "mg"
+    },
+    {
+      "drug": "carvedilol",
+      "action": "continued",
+      "strength": 12.5,
+      "unit": "mg"
+    },
+    {
+      "drug": "digoxina",
+      "action": "continued",
+      "strength": 0.25,
+      "unit": "mg"
+    },
+    {
+      "drug": "paracetamol",
+      "action": "continued",
+      "strength": 500,
+      "unit": "mg"
+    },
+    {
+      "drug": "naproxeno",
+      "action": "continued",
+      "strength": 250,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "primary care physician",
+      "date": "2026-07-02"
+    }
+  ],
+  "pending_results": [
+    "blood cultures"
+  ],
+  "diagnoses": [
+    {
+      "name": "Cellulitis of the right leg",
+      "icd10": null
+    },
+    {
+      "name": "Gout",
+      "icd10": null
+    },
+    {
+      "name": "Hypothyroidism",
+      "icd10": null
+    },
+    {
+      "name": "Type 2 diabetes mellitus",
+      "icd10": null
+    },
+    {
+      "name": "Ischemic heart disease",
+      "icd10": null
+    },
+    {
+      "name": "Anxiety disorder",
+      "icd10": null
+    },
+    {
+      "name": "Benign prostatic hyperplasia",
+      "icd10": null
+    },
+    {
+      "name": "Chronic heart failure with reduced ejection fraction",
+      "icd10": null
+    },
+    {
+      "name": "Permanent atrial fibrillation",
+      "icd10": null
+    },
+    {
+      "name": "Osteoarthritis",
+      "icd10": null
+    }
+  ]
+}
+```

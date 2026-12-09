@@ -1,0 +1,123 @@
+```json
+{
+  "results": {
+    "glucose-fasting": {
+      "value": 87,
+      "unit": "mg/dL"
+    },
+    "hba1c": {
+      "value": 5.1,
+      "unit": "%"
+    },
+    "creatinine-serum": {
+      "value": 1.04,
+      "unit": "mg/dL"
+    },
+    "egfr": {
+      "value": 96,
+      "unit": "mL/min/1.73m2"
+    },
+    "uric-acid": {
+      "value": 6.4,
+      "unit": "mg/dL"
+    },
+    "sodium-serum": {
+      "value": 143,
+      "unit": "mEq/L"
+    },
+    "chloride-serum": {
+      "value": 100,
+      "unit": "mEq/L"
+    },
+    "calcium-total": {
+      "value": 9.1,
+      "unit": "mg/dL"
+    },
+    "phosphorus-serum": {
+      "value": 5.1,
+      "unit": "mg/dL"
+    },
+    "total-protein": {
+      "value": 11.8,
+      "unit": "g/dL"
+    },
+    "albumin-serum": {
+      "value": 2.2,
+      "unit": "g/dL"
+    },
+    "hs-crp": {
+      "value": 9.5,
+      "unit": "mg/L"
+    },
+    "total-bilirubin": {
+      "value": 0.4,
+      "unit": "mg/dL"
+    },
+    "alp": {
+      "value": 195,
+      "unit": "U/L"
+    },
+    "ggt": {
+      "value": 19,
+      "unit": "U/L"
+    },
+    "total-cholesterol": {
+      "value": 175,
+      "unit": "mg/dL"
+    },
+    "ldl-cholesterol": {
+      "value": 64,
+      "unit": "mg/dL"
+    },
+    "hdl-cholesterol": {
+      "value": 67,
+      "unit": "mg/dL"
+    },
+    "wbc": {
+      "value": 8.9,
+      "unit": "Thousand/uL"
+    },
+    "hematocrit": {
+      "value": 43.0,
+      "unit": "%"
+    },
+    "mcv": {
+      "value": 45.2,
+      "unit": "fL"
+    },
+    "mch": {
+      "value": 30.3,
+      "unit": "pg"
+    },
+    "mchc": {
+      "value": 34.4,
+      "unit": "g/dL"
+    },
+    "platelet-count": {
+      "value": 346,
+      "unit": "x10E3/uL"
+    },
+    "serum-iron": {
+      "value": 253,
+      "unit": "mcg/dL"
+    },
+    "ferritin": {
+      "value": 426,
+      "unit": "ng/mL"
+    },
+    "vitamin-d-25-oh": {
+      "value": 137,
+      "unit": "ng/mL"
+    },
+    "folate-serum": {
+      "value": 7.5,
+      "unit": "ng/mL"
+    },
+    "testosterone-total": {
+      "value": 686,
+      "unit": "ng/dL"
+    }
+  },
+  "collection_date": "2026-04-18"
+}
+```

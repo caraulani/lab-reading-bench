@@ -1,0 +1,1 @@
+{"drug": "oxycodone", "strength": 5, "unit": "mg", "form": "capsule", "route": "oral", "frequency": "q8h prn", "duration": null, "dose": 1, "dose_unit": "capsule", "max_per_day": null, "taper": null}

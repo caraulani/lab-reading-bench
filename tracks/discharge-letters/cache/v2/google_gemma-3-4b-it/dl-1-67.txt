@@ -1,0 +1,47 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "Metoprolol",
+      "action": "continued",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "Atorvastatin",
+      "action": "started",
+      "strength": 80,
+      "unit": "mg"
+    },
+    {
+      "drug": "Trazodon",
+      "action": "continued",
+      "strength": 50,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "Kardiologie",
+      "date": "2026-07-14"
+    },
+    {
+      "with": "Hausarzt",
+      "date": "2026-07-14"
+    }
+  ],
+  "pending_results": [
+    "HbA1c"
+  ],
+  "diagnoses": [
+    {
+      "name": "Nicht-ST-Hebungsinfarkt (NSTEMI)",
+      "icd10": "I21.0"
+    },
+    {
+      "name": "Depression",
+      "icd10": "F32.9"
+    }
+  ]
+}
+```

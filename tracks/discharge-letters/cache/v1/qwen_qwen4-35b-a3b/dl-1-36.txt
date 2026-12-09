@@ -1,0 +1,21 @@
+```json
+{
+  "medication_changes": [
+    {"drug": "atorvastatin", "action": "held", "strength": null, "unit": null},
+    {"drug": "aspirin", "action": "continued", "strength": 81, "unit": "mg"},
+    {"drug": "furosemide", "action": "continued", "strength": 80, "unit": "mg"},
+    {"drug": "ibuprofen", "action": "continued", "strength": 400, "unit": "mg"}
+  ],
+  "follow_ups": [
+    {"with": "Primary care physician", "date": "2026-02-27"}
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {"name": "Rhabdomyolysis", "icd10": "M62.82"},
+    {"name": "Hyperlipidemia", "icd10": "E78.5"},
+    {"name": "Coronary artery disease", "icd10": "I25.10"},
+    {"name": "Chronic systolic heart failure", "icd10": "I50.22"},
+    {"name": "Osteoarthritis", "icd10": "M19.90"}
+  ]
+}
+```

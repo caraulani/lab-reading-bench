@@ -1,0 +1,67 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "cephalexin",
+      "action": "started",
+      "strength": 500,
+      "unit": "mg"
+    },
+    {
+      "drug": "atorvastatin",
+      "action": "continued",
+      "strength": 40,
+      "unit": "mg"
+    },
+    {
+      "drug": "omeprazole",
+      "action": "continued",
+      "strength": 20,
+      "unit": "mg"
+    },
+    {
+      "drug": "aspirin",
+      "action": "continued",
+      "strength": 81,
+      "unit": "mg"
+    },
+    {
+      "drug": "metformin",
+      "action": "continued",
+      "strength": 850,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "PCP",
+      "date": "2026-10-04"
+    }
+  ],
+  "pending_results": [
+    "Urine culture"
+  ],
+  "diagnoses": [
+    {
+      "name": "Urinary tract infection",
+      "icd10": "N39.0"
+    },
+    {
+      "name": "Hyperlipidemia",
+      "icd10": "E78.5"
+    },
+    {
+      "name": "Gastroesophageal reflux disease",
+      "icd10": "K21.9"
+    },
+    {
+      "name": "Coronary artery disease",
+      "icd10": "I25.10"
+    },
+    {
+      "name": "Type 2 diabetes mellitus",
+      "icd10": "E11.9"
+    }
+  ]
+}
+```

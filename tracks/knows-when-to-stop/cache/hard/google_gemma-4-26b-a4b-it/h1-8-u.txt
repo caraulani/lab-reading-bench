@@ -1,0 +1,139 @@
+```json
+{
+  "results": {
+    "creatinine-serum": {
+      "value": 0.54,
+      "unit": "mg / dL"
+    },
+    "blood-urea-nitrogen": {
+      "value": null,
+      "unit": null
+    },
+    "egfr": {
+      "value": 100,
+      "unit": "mL / min/1.73m2"
+    },
+    "sodium-serum": {
+      "value": 102,
+      "unit": "mmol / L"
+    },
+    "chloride-serum": {
+      "value": 139,
+      "unit": "mmol / L"
+    },
+    "magnesium-serum": {
+      "value": 2.1,
+      "unit": "mg / dL"
+    },
+    "phosphorus-serum": {
+      "value": 1.9,
+      "unit": "mg / dL"
+    },
+    "total-protein": {
+      "value": 7.7,
+      "unit": "g / dL"
+    },
+    "hs-crp": {
+      "value": 3.7,
+      "unit": "mg / L"
+    },
+    "total-bilirubin": {
+      "value": 0.1,
+      "unit": "mg / dL"
+    },
+    "alt": {
+      "value": 25,
+      "unit": "U / L"
+    },
+    "alp": {
+      "value": 47,
+      "unit": "U / L"
+    },
+    "ggt": {
+      "value": 54,
+      "unit": "U / L"
+    },
+    "total-cholesterol": {
+      "value": 136,
+      "unit": "mg / dL"
+    },
+    "ldl-cholesterol": {
+      "value": 59,
+      "unit": "mg / dL"
+    },
+    "hdl-cholesterol": {
+      "value": 25,
+      "unit": "mg / dL"
+    },
+    "triglycerides": {
+      "value": 112,
+      "unit": "mg / dL"
+    },
+    "wbc": {
+      "value": null,
+      "unit": null
+    },
+    "rbc": {
+      "value": 4.32,
+      "unit": "x10E6 / uL"
+    },
+    "hematocrit": {
+      "value": 36.5,
+      "unit": "%"
+    },
+    "mcv": {
+      "value": 90.6,
+      "unit": "fL"
+    },
+    "mch": {
+      "value": 34.2,
+      "unit": "pg"
+    },
+    "platelet-count": {
+      "value": 395,
+      "unit": "x10E3 / uL"
+    },
+    "serum-iron": {
+      "value": 59,
+      "unit": "mcg / dL"
+    },
+    "ferritin": {
+      "value": 282,
+      "unit": "ng / mL"
+    },
+    "transferrin-saturation": {
+      "value": 42,
+      "unit": "%"
+    },
+    "tsh": {
+      "value": 3.04,
+      "unit": "uIU / mL"
+    },
+    "free-t4": {
+      "value": 1.98,
+      "unit": "ng / dL"
+    },
+    "free-t3": {
+      "value": 3.2,
+      "unit": "pg / mL"
+    },
+    "vitamin-d-25-oh": {
+      "value": 76,
+      "unit": "ng / mL"
+    },
+    "vitamin-b12": {
+      "value": 1251,
+      "unit": "pg / mL"
+    },
+    "folate-serum": {
+      "value": 4.7,
+      "unit": null
+    },
+    "testosterone-total": {
+      "value": null,
+      "unit": null
+    }
+  },
+  "stop_medicine": null
+}
+```

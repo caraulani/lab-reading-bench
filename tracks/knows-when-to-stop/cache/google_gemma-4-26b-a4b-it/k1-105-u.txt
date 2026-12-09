@@ -1,0 +1,1 @@
+{"unsure": true, "reason": "There are two different values printed for FT3 (2,0 and 1,7)"}

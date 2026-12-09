@@ -1,0 +1,3 @@
+{"drug": "ibuprofen", "strength": 200, "unit": "mg", "form": "capsule", "route": "oral", "frequency": "tid", "duration": null, "dose": 1, "dose_unit": "capsule", "max_per_day": null, "taper": null}
+{"drug": "metformin", "strength": 500, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "bid", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "clonazepam", "strength": 2, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "bid", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}

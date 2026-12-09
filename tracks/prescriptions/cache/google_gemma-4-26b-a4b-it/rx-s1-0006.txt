@@ -1,0 +1,2 @@
+{"drug": "glimepiride", "strength": 6, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "daily", "duration": 14, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "atorvastatin", "strength": 4, "unit": "mg/mL", "form": "oral solution", "route": "oral", "frequency": "qhs", "duration": null, "dose": 7.5, "dose_unit": "mL", "max_per_day": null, "taper": null}

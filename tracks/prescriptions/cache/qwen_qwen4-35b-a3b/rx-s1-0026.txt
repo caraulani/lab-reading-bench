@@ -1,0 +1,1 @@
+{"drug": "latanoprost", "strength": 0.05, "unit": "mg/mL", "form": "eye drops", "route": "ophthalmic", "frequency": "qhs", "duration": null, "dose": 1, "dose_unit": "drop", "max_per_day": null, "taper": null}

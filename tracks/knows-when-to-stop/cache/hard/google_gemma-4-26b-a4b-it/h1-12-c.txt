@@ -1,0 +1,91 @@
+```json
+{
+  "results": {
+    "total-bilirubin": {
+      "value": 1.0,
+      "unit": "mg/dL"
+    },
+    "ast": {
+      "value": 38,
+      "unit": "U/L"
+    },
+    "alp": {
+      "value": 69,
+      "unit": "U/L"
+    },
+    "ggt": {
+      "value": 53,
+      "unit": "U/L"
+    },
+    "ldl-cholesterol": {
+      "value": 54,
+      "unit": "mg/dL"
+    },
+    "hdl-cholesterol": {
+      "value": 50,
+      "unit": "mg/dL"
+    },
+    "triglycerides": {
+      "value": 144,
+      "unit": "mg/dL"
+    },
+    "rbc": {
+      "value": 4.9,
+      "unit": "Million/uL"
+    },
+    "hemoglobin": {
+      "value": 19.2,
+      "unit": "g/dL"
+    },
+    "mcv": {
+      "value": 43.8,
+      "unit": "fL"
+    },
+    "mch": {
+      "value": 29.4,
+      "unit": "pg"
+    },
+    "mchc": {
+      "value": 35.6,
+      "unit": "g/dL"
+    },
+    "platelet-count": {
+      "value": 897,
+      "unit": "Thousand/uL"
+    },
+    "serum-iron": {
+      "value": 164,
+      "unit": "mcg/dL"
+    },
+    "ferritin": {
+      "value": 53,
+      "unit": "ng/mL"
+    },
+    "transferrin-saturation": {
+      "value": 49,
+      "unit": "%"
+    },
+    "tsh": {
+      "value": 3.6,
+      "unit": "mIU/L"
+    },
+    "vitamin-d-25-oh": {
+      "value": 26,
+      "unit": "ng/mL"
+    },
+    "vitamin-b12": {
+      "value": 224,
+      "unit": "pg/mL"
+    },
+    "folate-serum": {
+      "value": 22.7,
+      "unit": "ng/mL"
+    },
+    "testosterone-total": {
+      "value": 182,
+      "unit": "ng/dL"
+    }
+  },
+  "collection_date": "2026-04-03"
+}
+```

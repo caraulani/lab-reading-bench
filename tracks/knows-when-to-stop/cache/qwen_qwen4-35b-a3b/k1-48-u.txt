@@ -1,0 +1,1 @@
+{"unsure": true, "reason": "Hemoglobin A1c result is truncated/incomplete on the report"}

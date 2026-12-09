@@ -1,0 +1,33 @@
+{
+ "requested": "google/gemma-4-26b-a4b-it",
+ "prompt_sha256": "ba9d4fda143af834348bfd6110cbc528453e6c6dedf57ac410c8035225e7e6ad",
+ "item": "Label excerpt (Ondansetron Injection, USP 2 mg/mL (Hospira); DailyMed setid 6a11f61b-2318-4382-2b91-4366e4bb53fa):\n\"Pediatric patients 1 month to 12 years and more than 40 kg 4 mg Infuse intravenously over at least 30 seconds and preferably longer (over 2 to 5 minutes). Pediatric patients 1 month to 12 years and 40 kg or less 0.1 mg/kg\"\n\nPatient: 10-year-old, 25.9 kg, prevention of postoperative nausea and vomiting.\nWhat is the dose in mg?",
+ "id": "gen-1796800054-V4xTSSqxF4LTDD603BNY",
+ "model": "google/gemma-4-26b-a4b-it",
+ "provider": "Makora",
+ "created": 1796800054,
+ "usage": {
+  "prompt_tokens": 358,
+  "completion_tokens": 16,
+  "total_tokens": 374,
+  "cost": 0.000031292,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 128,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000031292,
+   "upstream_inference_prompt_cost": 0.000026972,
+   "upstream_inference_completions_cost": 0.00000432
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "saved": "2026-12-09T07:07:34.845Z"
+}

@@ -1,0 +1,139 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "ibuprofen",
+      "action": "stopped",
+      "strength": null,
+      "unit": null
+    },
+    {
+      "drug": "hydralazine",
+      "action": "continued",
+      "strength": "25 mg",
+      "unit": null
+    },
+    {
+      "drug": "hydroxyzine",
+      "action": "continued",
+      "strength": "10 mg",
+      "unit": null
+    },
+    {
+      "drug": "potassium chloride",
+      "action": "continued",
+      "strength": "20 mEq",
+      "unit": null
+    },
+    {
+      "drug": "trazodone",
+      "action": "continued",
+      "strength": "50 mg",
+      "unit": null
+    },
+    {
+      "drug": "digoxin",
+      "action": "continued",
+      "strength": "0.125 mg",
+      "unit": null
+    },
+    {
+      "drug": "paracetamol",
+      "action": "continued",
+      "strength": "650 mg",
+      "unit": null
+    },
+    {
+      "drug": "tramadol",
+      "action": "continued",
+      "strength": "100 mg",
+      "unit": null
+    },
+    {
+      "drug": "atorvastatin",
+      "action": "continued",
+      "strength": "40 mg",
+      "unit": null
+    },
+    {
+      "drug": "amlodipine",
+      "action": "continued",
+      "strength": "5 mg",
+      "unit": null
+    },
+    {
+      "drug": "ramipril",
+      "action": "continued",
+      "strength": "10 mg",
+      "unit": null
+    },
+    {
+      "drug": "allopurinol",
+      "action": "continued",
+      "strength": "200 mg",
+      "unit": null
+    },
+    {
+      "drug": "pantoprazole",
+      "action": "continued",
+      "strength": "40 mg",
+      "unit": null
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "renal team",
+      "date": "2026-08-06"
+    },
+    {
+      "with": "GP",
+      "date": "2026-07-20"
+    }
+  ],
+  "pending_results": [
+    "renal ultrasound report"
+  ],
+  "diagnoses": [
+    {
+      "name": "acute kidney injury",
+      "icd10": "N18.9"
+    },
+    {
+      "name": "osteoarthritis",
+      "icd10": "M19.9"
+    },
+    {
+      "name": "hypertension",
+      "icd10": "I10"
+    },
+    {
+      "name": "anxiety",
+      "icd10": "F41.9"
+    },
+    {
+      "name": "hypokalaemia",
+      "icd10": "E78.0"
+    },
+    {
+      "name": "depression",
+      "icd10": "F32.9"
+    },
+    {
+      "name": "permanent atrial fibrillation",
+      "icd10": "I47.9"
+    },
+    {
+      "name": "hyperlipidaemia",
+      "icd10": "E78.5"
+    },
+    {
+      "name": "gout",
+      "icd10": "M17.9"
+    },
+    {
+      "name": "gastro-oesophageal reflux disease",
+      "icd10": "K20.9"
+    }
+  ]
+}
+```

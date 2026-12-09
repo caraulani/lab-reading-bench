@@ -1,0 +1,5 @@
+```json
+{"drug": "methotrexate", "strength": 5, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "qwk", "duration": 14, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+
+{"drug": "gabapentin", "strength": 400, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "daily", "duration": 14, "dose": 0.5, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+```

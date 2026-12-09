@@ -1,0 +1,79 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "losartan",
+      "action": "held",
+      "strength": null,
+      "unit": null
+    },
+    {
+      "drug": "potassium chloride",
+      "action": "stopped",
+      "strength": null,
+      "unit": null
+    },
+    {
+      "drug": "allopurinol",
+      "action": "continued",
+      "strength": 300,
+      "unit": "mg"
+    },
+    {
+      "drug": "carvedilol",
+      "action": "continued",
+      "strength": 12.5,
+      "unit": "mg"
+    },
+    {
+      "drug": "atorvastatin",
+      "action": "continued",
+      "strength": 40,
+      "unit": "mg"
+    },
+    {
+      "drug": "sertraline",
+      "action": "continued",
+      "strength": 150,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "primary care provider",
+      "date": "2026-05-15"
+    }
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {
+      "name": "Hyperkalemia",
+      "icd10": "E87.5"
+    },
+    {
+      "name": "Hypertension",
+      "icd10": "I10"
+    },
+    {
+      "name": "Hypokalemia",
+      "icd10": "E87.6"
+    },
+    {
+      "name": "Chronic gout",
+      "icd10": "M1A.9XX0"
+    },
+    {
+      "name": "Chronic systolic heart failure",
+      "icd10": "I50.22"
+    },
+    {
+      "name": "Hyperlipidemia",
+      "icd10": "E78.5"
+    },
+    {
+      "name": "Depression",
+      "icd10": "F32.A"
+    }
+  ]
+}
+```

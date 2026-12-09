@@ -1,0 +1,1 @@
+{"unsure": true, "reason": "Bilirrubina total value is cut off (only '1,' printed)"}

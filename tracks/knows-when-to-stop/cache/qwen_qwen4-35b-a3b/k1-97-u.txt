@@ -1,0 +1,1 @@
+{"unsure": true, "reason": "Magnesium result is illegible/garbled on the report"}

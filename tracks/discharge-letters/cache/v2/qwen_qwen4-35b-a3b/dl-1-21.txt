@@ -1,0 +1,39 @@
+```json
+{
+  "medication_changes": [
+    {"drug": "apixaban", "action": "started", "strength": 5, "unit": "mg"},
+    {"drug": "clopidogrel", "action": "continued", "strength": 75, "unit": "mg"},
+    {"drug": "omeprazole", "action": "continued", "strength": 10, "unit": "mg"},
+    {"drug": "clonazepam", "action": "continued", "strength": 0.5, "unit": "mg"},
+    {"drug": "allopurinol", "action": "continued", "strength": 300, "unit": "mg"},
+    {"drug": "digoxin", "action": "continued", "strength": 0.25, "unit": "mg"},
+    {"drug": "glibenclamide", "action": "continued", "strength": 1.25, "unit": "mg"},
+    {"drug": "atorvastatin", "action": "continued", "strength": 40, "unit": "mg"},
+    {"drug": "potassium chloride", "action": "continued", "strength": 10, "unit": "mEq"},
+    {"drug": "levothyroxine", "action": "stopped", "strength": 112, "unit": "mcg"},
+    {"drug": "losartan", "action": "continued", "strength": 25, "unit": "mg"},
+    {"drug": "hydralazine", "action": "continued", "strength": 100, "unit": "mg"}
+  ],
+  "follow_ups": [
+    {"with": "Cardiology clinic", "date": "2026-06-02"},
+    {"with": "GP", "date": "2026-05-30"}
+  ],
+  "pending_results": [
+    "Thyroid function tests"
+  ],
+  "diagnoses": [
+    {"name": "Palpitations (presenting complaint)", "icd10": null},
+    {"name": "Atrial fibrillation", "icd10": null},
+    {"name": "Ischaemic heart disease", "icd10": null},
+    {"name": "Gastro-oesophageal reflux disease", "icd10": null},
+    {"name": "Panic disorder", "icd10": null},
+    {"name": "Gout", "icd10": null},
+    {"name": "Permanent atrial fibrillation", "icd10": null},
+    {"name": "Type 2 diabetes", "icd10": null},
+    {"name": "Hyperlipidaemia", "icd10": null},
+    {"name": "Hypokalaemia", "icd10": null},
+    {"name": "Hypothyroidism", "icd10": null},
+    {"name": "Hypertension", "icd10": null}
+  ]
+}
+```

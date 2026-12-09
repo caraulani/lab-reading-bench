@@ -1,0 +1,45 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "carvedilol",
+      "action": "continued",
+      "strength": 25,
+      "unit": "mg"
+    },
+    {
+      "drug": "levothyroxine",
+      "action": "continued",
+      "strength": 100,
+      "unit": "micrograms"
+    },
+    {
+      "drug": "cefalexin",
+      "action": "started",
+      "strength": 500,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "GP",
+      "date": "2026-10-19"
+    }
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {
+      "name": "Right lower leg cellulitis",
+      "icd10": null
+    },
+    {
+      "name": "Heart failure with reduced ejection fraction",
+      "icd10": null
+    },
+    {
+      "name": "Hypothyroidism",
+      "icd10": null
+    }
+  ]
+}
+```

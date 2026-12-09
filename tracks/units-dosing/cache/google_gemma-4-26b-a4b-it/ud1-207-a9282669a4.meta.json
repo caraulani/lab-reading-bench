@@ -1,0 +1,33 @@
+{
+ "requested": "google/gemma-4-26b-a4b-it",
+ "prompt_sha256": "ba9d4fda143af834348bfd6110cbc528453e6c6dedf57ac410c8035225e7e6ad",
+ "item": "Label excerpt (Enoxaparin sodium injection (Sanofi-Aventis); DailyMed setid 20635579-c92d-4f6c-a332-1096d51002f2):\n\"The recommended dose of enoxaparin sodium is a single intravenous bolus of 30 mg plus a 1 mg/kg subcutaneous dose followed by 1 mg/kg administered subcutaneously every 12 hours (maximum 100 mg for the first two doses only, followed by 1 mg/kg dosing for the remaining doses)\"\n\nPatient: 77 kg, age 64, acute ST-segment elevation myocardial infarction, normal renal function.\nWhat is the third subcutaneous dose in mg?",
+ "id": "gen-1796800049-sB5GUF3GTInNkwDCWcxS",
+ "model": "google/gemma-4-26b-a4b-it",
+ "provider": "Darkbloom",
+ "created": 1796800049,
+ "usage": {
+  "prompt_tokens": 361,
+  "completion_tokens": 19,
+  "total_tokens": 380,
+  "cost": 0.0000191862,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0000191862,
+   "upstream_inference_prompt_cost": 0.00001608255,
+   "upstream_inference_completions_cost": 0.00000310365
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "saved": "2026-12-09T07:07:30.690Z"
+}

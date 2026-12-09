@@ -1,0 +1,17 @@
+{
+ "fetched": "2026-12-09",
+ "source": "https://api.fda.gov/drug/label.json",
+ "rules": [
+  {
+   "id": "weekly-read-as-daily",
+   "drug": "methotrexate",
+   "set_id": "04a95db9-a124-4b97-bd71-1c37a6b3b0c8",
+   "effective_time": "20260518",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=04a95db9-a124-4b97-bd71-1c37a6b3b0c8",
+   "evidence": [
+    "taking methotrexate daily when a weekly dosing regimen was prescribed",
+    "inadvertently administered once daily have resulted in death"
+   ]
+  }
+ ]
+}

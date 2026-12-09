@@ -1,0 +1,51 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "colchicina",
+      "action": "started",
+      "strength": 0.6,
+      "unit": "mg"
+    },
+    {
+      "drug": "hidroclorotiazida",
+      "action": "stopped",
+      "strength": 25,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "Reumatología",
+      "date": "2026-08-03"
+    },
+    {
+      "with": "médico de cabecera",
+      "date": "2026-09-04"
+    }
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {
+      "name": "Ataque agudo de gota",
+      "icd10": "M79.1"
+    },
+    {
+      "name": "Hipertensión arterial",
+      "icd10": "I10"
+    },
+    {
+      "name": "Hiperlipidemia",
+      "icd10": "E78.5"
+    },
+    {
+      "name": "Depresión",
+      "icd10": "F32.9"
+    },
+    {
+      "name": "Artrosis",
+      "icd10": "M19.9"
+    }
+  ]
+}
+```

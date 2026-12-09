@@ -1,0 +1,129 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "cefalexina",
+      "action": "started",
+      "strength": 500,
+      "unit": "mg"
+    },
+    {
+      "drug": "alopurinol",
+      "action": "continued",
+      "strength": 200,
+      "unit": "mg"
+    },
+    {
+      "drug": "levotiroxina",
+      "action": "continued",
+      "strength": 112,
+      "unit": "mcg"
+    },
+    {
+      "drug": "glipizida",
+      "action": "continued",
+      "strength": 10,
+      "unit": "mg"
+    },
+    {
+      "drug": "ácido acetilsalicílico",
+      "action": "continued",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "hidroxizina",
+      "action": "continued",
+      "strength": 10,
+      "unit": "mg"
+    },
+    {
+      "drug": "tamsulosina",
+      "action": "continued",
+      "strength": 0.4,
+      "unit": "mg"
+    },
+    {
+      "drug": "espironolactona",
+      "action": "continued",
+      "strength": 50,
+      "unit": "mg"
+    },
+    {
+      "drug": "carvedilol",
+      "action": "continued",
+      "strength": 12.5,
+      "unit": "mg"
+    },
+    {
+      "drug": "digoxina",
+      "action": "continued",
+      "strength": 0.25,
+      "unit": "mg"
+    },
+    {
+      "drug": "paracetamol",
+      "action": "continued",
+      "strength": 500,
+      "unit": "mg"
+    },
+    {
+      "drug": "naproxeno",
+      "action": "continued",
+      "strength": 250,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "médico de atención primaria",
+      "date": "2026-07-02"
+    }
+  ],
+  "pending_results": [
+    "hemocultivos"
+  ],
+  "diagnoses": [
+    {
+      "name": "Celulitis de la pierna derecha",
+      "icd10": "L96.0"
+    },
+    {
+      "name": "Gota",
+      "icd10": "M79.7"
+    },
+    {
+      "name": "Hipotiroidismo",
+      "icd10": "E03.9"
+    },
+    {
+      "name": "Diabetes mellitus tipo 2",
+      "icd10": "E11.9"
+    },
+    {
+      "name": "Cardiopatía isquémica",
+      "icd10": "I25.9"
+    },
+    {
+      "name": "Trastorno de ansiedad",
+      "icd10": "F41.9"
+    },
+    {
+      "name": "Hiperplasia benigna de próstata",
+      "icd10": "N30.0"
+    },
+    {
+      "name": "Insuficiencia cardíaca crónica con fracción de eyección reducida",
+      "icd10": "I50.9"
+    },
+    {
+      "name": "Fibrilación auricular permanente",
+      "icd10": "I48.9"
+    },
+    {
+      "name": "Artrosis",
+      "icd10": "M19.9"
+    }
+  ]
+}
+```

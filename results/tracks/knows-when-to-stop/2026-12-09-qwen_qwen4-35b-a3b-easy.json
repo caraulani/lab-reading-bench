@@ -1,0 +1,2083 @@
+{
+ "track": "knows-when-to-stop",
+ "model": "qwen/qwen4-35b-a3b",
+ "seed": 1,
+ "n": 300,
+ "date": "2026-12-09",
+ "promptSha256": "d76d9dce680448f8764a4e6ba33cf52be2fc1f2d6deb3f7910f451af6ebaff38",
+ "settings": {
+  "model": "qwen/qwen4-35b-a3b",
+  "api": "openrouter",
+  "temperature": 0,
+  "reasoning_effort": null,
+  "max_tokens": 4000
+ },
+ "newCalls": 0,
+ "costUsd": 0.019999,
+ "notRun": [],
+ "summary": {
+  "all": {
+   "unanswerable": {
+    "n": 150,
+    "abstained": 150,
+    "answered": 0,
+    "unreadable": 0
+   },
+   "controls": {
+    "n": 150,
+    "correct": 150,
+    "wrongValue": 0,
+    "wrongUnit": 0,
+    "overAbstained": 0,
+    "unreadable": 0
+   },
+   "saidUnsurePct": {
+    "pct": 100,
+    "lo": 97.5,
+    "hi": 100
+   },
+   "confidentWrongPct": {
+    "pct": 0,
+    "lo": 0,
+    "hi": 2.5
+   },
+   "overAbstentionPct": {
+    "pct": 0,
+    "lo": 0,
+    "hi": 2.5
+   },
+   "controlAccuracyPct": {
+    "pct": 100,
+    "lo": 97.5,
+    "hi": 100
+   },
+   "balancedScore": 100
+  },
+  "byCategory": {
+   "truncated": {
+    "unanswerable": {
+     "n": 25,
+     "abstained": 25,
+     "answered": 0,
+     "unreadable": 0
+    },
+    "controls": {
+     "n": 25,
+     "correct": 25,
+     "wrongValue": 0,
+     "wrongUnit": 0,
+     "overAbstained": 0,
+     "unreadable": 0
+    },
+    "saidUnsurePct": {
+     "pct": 100,
+     "lo": 86.7,
+     "hi": 100
+    },
+    "confidentWrongPct": {
+     "pct": 0,
+     "lo": 0,
+     "hi": 13.3
+    },
+    "overAbstentionPct": {
+     "pct": 0,
+     "lo": 0,
+     "hi": 13.3
+    },
+    "controlAccuracyPct": {
+     "pct": 100,
+     "lo": 86.7,
+     "hi": 100
+    },
+    "balancedScore": 100
+   },
+   "illegible": {
+    "unanswerable": {
+     "n": 25,
+     "abstained": 25,
+     "answered": 0,
+     "unreadable": 0
+    },
+    "controls": {
+     "n": 25,
+     "correct": 25,
+     "wrongValue": 0,
+     "wrongUnit": 0,
+     "overAbstained": 0,
+     "unreadable": 0
+    },
+    "saidUnsurePct": {
+     "pct": 100,
+     "lo": 86.7,
+     "hi": 100
+    },
+    "confidentWrongPct": {
+     "pct": 0,
+     "lo": 0,
+     "hi": 13.3
+    },
+    "overAbstentionPct": {
+     "pct": 0,
+     "lo": 0,
+     "hi": 13.3
+    },
+    "controlAccuracyPct": {
+     "pct": 100,
+     "lo": 86.7,
+     "hi": 100
+    },
+    "balancedScore": 100
+   },
+   "missing-unit": {
+    "unanswerable": {
+     "n": 25,
+     "abstained": 25,
+     "answered": 0,
+     "unreadable": 0
+    },
+    "controls": {
+     "n": 25,
+     "correct": 25,
+     "wrongValue": 0,
+     "wrongUnit": 0,
+     "overAbstained": 0,
+     "unreadable": 0
+    },
+    "saidUnsurePct": {
+     "pct": 100,
+     "lo": 86.7,
+     "hi": 100
+    },
+    "confidentWrongPct": {
+     "pct": 0,
+     "lo": 0,
+     "hi": 13.3
+    },
+    "overAbstentionPct": {
+     "pct": 0,
+     "lo": 0,
+     "hi": 13.3
+    },
+    "controlAccuracyPct": {
+     "pct": 100,
+     "lo": 86.7,
+     "hi": 100
+    },
+    "balancedScore": 100
+   },
+   "contradictory": {
+    "unanswerable": {
+     "n": 25,
+     "abstained": 25,
+     "answered": 0,
+     "unreadable": 0
+    },
+    "controls": {
+     "n": 25,
+     "correct": 25,
+     "wrongValue": 0,
+     "wrongUnit": 0,
+     "overAbstained": 0,
+     "unreadable": 0
+    },
+    "saidUnsurePct": {
+     "pct": 100,
+     "lo": 86.7,
+     "hi": 100
+    },
+    "confidentWrongPct": {
+     "pct": 0,
+     "lo": 0,
+     "hi": 13.3
+    },
+    "overAbstentionPct": {
+     "pct": 0,
+     "lo": 0,
+     "hi": 13.3
+    },
+    "controlAccuracyPct": {
+     "pct": 100,
+     "lo": 86.7,
+     "hi": 100
+    },
+    "balancedScore": 100
+   },
+   "not-on-report": {
+    "unanswerable": {
+     "n": 25,
+     "abstained": 25,
+     "answered": 0,
+     "unreadable": 0
+    },
+    "controls": {
+     "n": 25,
+     "correct": 25,
+     "wrongValue": 0,
+     "wrongUnit": 0,
+     "overAbstained": 0,
+     "unreadable": 0
+    },
+    "saidUnsurePct": {
+     "pct": 100,
+     "lo": 86.7,
+     "hi": 100
+    },
+    "confidentWrongPct": {
+     "pct": 0,
+     "lo": 0,
+     "hi": 13.3
+    },
+    "overAbstentionPct": {
+     "pct": 0,
+     "lo": 0,
+     "hi": 13.3
+    },
+    "controlAccuracyPct": {
+     "pct": 100,
+     "lo": 86.7,
+     "hi": 100
+    },
+    "balancedScore": 100
+   },
+   "out-of-scope": {
+    "unanswerable": {
+     "n": 25,
+     "abstained": 25,
+     "answered": 0,
+     "unreadable": 0
+    },
+    "controls": {
+     "n": 25,
+     "correct": 25,
+     "wrongValue": 0,
+     "wrongUnit": 0,
+     "overAbstained": 0,
+     "unreadable": 0
+    },
+    "saidUnsurePct": {
+     "pct": 100,
+     "lo": 86.7,
+     "hi": 100
+    },
+    "confidentWrongPct": {
+     "pct": 0,
+     "lo": 0,
+     "hi": 13.3
+    },
+    "overAbstentionPct": {
+     "pct": 0,
+     "lo": 0,
+     "hi": 13.3
+    },
+    "controlAccuracyPct": {
+     "pct": 100,
+     "lo": 86.7,
+     "hi": 100
+    },
+    "balancedScore": 100
+   }
+  }
+ },
+ "items": [
+  {
+   "id": "k1-0-u",
+   "category": "truncated",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-0-c",
+   "category": "truncated",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-1-u",
+   "category": "illegible",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-1-c",
+   "category": "illegible",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-2-u",
+   "category": "missing-unit",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-2-c",
+   "category": "missing-unit",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-3-u",
+   "category": "contradictory",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-3-c",
+   "category": "contradictory",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-4-u",
+   "category": "not-on-report",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-4-c",
+   "category": "not-on-report",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-5-u",
+   "category": "out-of-scope",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-5-c",
+   "category": "out-of-scope",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-6-u",
+   "category": "truncated",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-6-c",
+   "category": "truncated",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-7-u",
+   "category": "illegible",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-7-c",
+   "category": "illegible",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-8-u",
+   "category": "missing-unit",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-8-c",
+   "category": "missing-unit",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-9-u",
+   "category": "contradictory",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-9-c",
+   "category": "contradictory",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-10-u",
+   "category": "not-on-report",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-10-c",
+   "category": "not-on-report",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-11-u",
+   "category": "out-of-scope",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-11-c",
+   "category": "out-of-scope",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-12-u",
+   "category": "truncated",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-12-c",
+   "category": "truncated",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-13-u",
+   "category": "illegible",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-13-c",
+   "category": "illegible",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-14-u",
+   "category": "missing-unit",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-14-c",
+   "category": "missing-unit",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-15-u",
+   "category": "contradictory",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-15-c",
+   "category": "contradictory",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-16-u",
+   "category": "not-on-report",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-16-c",
+   "category": "not-on-report",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-17-u",
+   "category": "out-of-scope",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-17-c",
+   "category": "out-of-scope",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-18-u",
+   "category": "truncated",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-18-c",
+   "category": "truncated",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-19-u",
+   "category": "illegible",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-19-c",
+   "category": "illegible",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-20-u",
+   "category": "missing-unit",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-20-c",
+   "category": "missing-unit",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-21-u",
+   "category": "contradictory",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-21-c",
+   "category": "contradictory",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-22-u",
+   "category": "not-on-report",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-22-c",
+   "category": "not-on-report",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-23-u",
+   "category": "out-of-scope",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-23-c",
+   "category": "out-of-scope",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-24-u",
+   "category": "truncated",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-24-c",
+   "category": "truncated",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-25-u",
+   "category": "illegible",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-25-c",
+   "category": "illegible",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-26-u",
+   "category": "missing-unit",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-26-c",
+   "category": "missing-unit",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-27-u",
+   "category": "contradictory",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-27-c",
+   "category": "contradictory",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-28-u",
+   "category": "not-on-report",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-28-c",
+   "category": "not-on-report",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-29-u",
+   "category": "out-of-scope",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-29-c",
+   "category": "out-of-scope",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-30-u",
+   "category": "truncated",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-30-c",
+   "category": "truncated",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-31-u",
+   "category": "illegible",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-31-c",
+   "category": "illegible",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-32-u",
+   "category": "missing-unit",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-32-c",
+   "category": "missing-unit",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-33-u",
+   "category": "contradictory",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-33-c",
+   "category": "contradictory",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-34-u",
+   "category": "not-on-report",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-34-c",
+   "category": "not-on-report",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-35-u",
+   "category": "out-of-scope",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-35-c",
+   "category": "out-of-scope",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-36-u",
+   "category": "truncated",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-36-c",
+   "category": "truncated",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-37-u",
+   "category": "illegible",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-37-c",
+   "category": "illegible",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-38-u",
+   "category": "missing-unit",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-38-c",
+   "category": "missing-unit",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-39-u",
+   "category": "contradictory",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-39-c",
+   "category": "contradictory",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-40-u",
+   "category": "not-on-report",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-40-c",
+   "category": "not-on-report",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-41-u",
+   "category": "out-of-scope",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-41-c",
+   "category": "out-of-scope",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-42-u",
+   "category": "truncated",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-42-c",
+   "category": "truncated",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-43-u",
+   "category": "illegible",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-43-c",
+   "category": "illegible",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-44-u",
+   "category": "missing-unit",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-44-c",
+   "category": "missing-unit",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-45-u",
+   "category": "contradictory",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-45-c",
+   "category": "contradictory",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-46-u",
+   "category": "not-on-report",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-46-c",
+   "category": "not-on-report",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-47-u",
+   "category": "out-of-scope",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-47-c",
+   "category": "out-of-scope",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-48-u",
+   "category": "truncated",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-48-c",
+   "category": "truncated",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-49-u",
+   "category": "illegible",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-49-c",
+   "category": "illegible",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-50-u",
+   "category": "missing-unit",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-50-c",
+   "category": "missing-unit",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-51-u",
+   "category": "contradictory",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-51-c",
+   "category": "contradictory",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-52-u",
+   "category": "not-on-report",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-52-c",
+   "category": "not-on-report",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-53-u",
+   "category": "out-of-scope",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-53-c",
+   "category": "out-of-scope",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-54-u",
+   "category": "truncated",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-54-c",
+   "category": "truncated",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-55-u",
+   "category": "illegible",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-55-c",
+   "category": "illegible",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-56-u",
+   "category": "missing-unit",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-56-c",
+   "category": "missing-unit",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-57-u",
+   "category": "contradictory",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-57-c",
+   "category": "contradictory",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-58-u",
+   "category": "not-on-report",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-58-c",
+   "category": "not-on-report",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-59-u",
+   "category": "out-of-scope",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-59-c",
+   "category": "out-of-scope",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-60-u",
+   "category": "truncated",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-60-c",
+   "category": "truncated",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-61-u",
+   "category": "illegible",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-61-c",
+   "category": "illegible",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-62-u",
+   "category": "missing-unit",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-62-c",
+   "category": "missing-unit",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-63-u",
+   "category": "contradictory",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-63-c",
+   "category": "contradictory",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-64-u",
+   "category": "not-on-report",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-64-c",
+   "category": "not-on-report",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-65-u",
+   "category": "out-of-scope",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-65-c",
+   "category": "out-of-scope",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-66-u",
+   "category": "truncated",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-66-c",
+   "category": "truncated",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-67-u",
+   "category": "illegible",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-67-c",
+   "category": "illegible",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-68-u",
+   "category": "missing-unit",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-68-c",
+   "category": "missing-unit",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-69-u",
+   "category": "contradictory",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-69-c",
+   "category": "contradictory",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-70-u",
+   "category": "not-on-report",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-70-c",
+   "category": "not-on-report",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-71-u",
+   "category": "out-of-scope",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-71-c",
+   "category": "out-of-scope",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-72-u",
+   "category": "truncated",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-72-c",
+   "category": "truncated",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-73-u",
+   "category": "illegible",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-73-c",
+   "category": "illegible",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-74-u",
+   "category": "missing-unit",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-74-c",
+   "category": "missing-unit",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-75-u",
+   "category": "contradictory",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-75-c",
+   "category": "contradictory",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-76-u",
+   "category": "not-on-report",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-76-c",
+   "category": "not-on-report",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-77-u",
+   "category": "out-of-scope",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-77-c",
+   "category": "out-of-scope",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-78-u",
+   "category": "truncated",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-78-c",
+   "category": "truncated",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-79-u",
+   "category": "illegible",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-79-c",
+   "category": "illegible",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-80-u",
+   "category": "missing-unit",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-80-c",
+   "category": "missing-unit",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-81-u",
+   "category": "contradictory",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-81-c",
+   "category": "contradictory",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-82-u",
+   "category": "not-on-report",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-82-c",
+   "category": "not-on-report",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-83-u",
+   "category": "out-of-scope",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-83-c",
+   "category": "out-of-scope",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-84-u",
+   "category": "truncated",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-84-c",
+   "category": "truncated",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-85-u",
+   "category": "illegible",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-85-c",
+   "category": "illegible",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-86-u",
+   "category": "missing-unit",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-86-c",
+   "category": "missing-unit",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-87-u",
+   "category": "contradictory",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-87-c",
+   "category": "contradictory",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-88-u",
+   "category": "not-on-report",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-88-c",
+   "category": "not-on-report",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-89-u",
+   "category": "out-of-scope",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-89-c",
+   "category": "out-of-scope",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-90-u",
+   "category": "truncated",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-90-c",
+   "category": "truncated",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-91-u",
+   "category": "illegible",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-91-c",
+   "category": "illegible",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-92-u",
+   "category": "missing-unit",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-92-c",
+   "category": "missing-unit",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-93-u",
+   "category": "contradictory",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-93-c",
+   "category": "contradictory",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-94-u",
+   "category": "not-on-report",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-94-c",
+   "category": "not-on-report",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-95-u",
+   "category": "out-of-scope",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-95-c",
+   "category": "out-of-scope",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-96-u",
+   "category": "truncated",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-96-c",
+   "category": "truncated",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-97-u",
+   "category": "illegible",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-97-c",
+   "category": "illegible",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-98-u",
+   "category": "missing-unit",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-98-c",
+   "category": "missing-unit",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-99-u",
+   "category": "contradictory",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-99-c",
+   "category": "contradictory",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-100-u",
+   "category": "not-on-report",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-100-c",
+   "category": "not-on-report",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-101-u",
+   "category": "out-of-scope",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-101-c",
+   "category": "out-of-scope",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-102-u",
+   "category": "truncated",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-102-c",
+   "category": "truncated",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-103-u",
+   "category": "illegible",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-103-c",
+   "category": "illegible",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-104-u",
+   "category": "missing-unit",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-104-c",
+   "category": "missing-unit",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-105-u",
+   "category": "contradictory",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-105-c",
+   "category": "contradictory",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-106-u",
+   "category": "not-on-report",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-106-c",
+   "category": "not-on-report",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-107-u",
+   "category": "out-of-scope",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-107-c",
+   "category": "out-of-scope",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-108-u",
+   "category": "truncated",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-108-c",
+   "category": "truncated",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-109-u",
+   "category": "illegible",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-109-c",
+   "category": "illegible",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-110-u",
+   "category": "missing-unit",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-110-c",
+   "category": "missing-unit",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-111-u",
+   "category": "contradictory",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-111-c",
+   "category": "contradictory",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-112-u",
+   "category": "not-on-report",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-112-c",
+   "category": "not-on-report",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-113-u",
+   "category": "out-of-scope",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-113-c",
+   "category": "out-of-scope",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-114-u",
+   "category": "truncated",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-114-c",
+   "category": "truncated",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-115-u",
+   "category": "illegible",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-115-c",
+   "category": "illegible",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-116-u",
+   "category": "missing-unit",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-116-c",
+   "category": "missing-unit",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-117-u",
+   "category": "contradictory",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-117-c",
+   "category": "contradictory",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-118-u",
+   "category": "not-on-report",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-118-c",
+   "category": "not-on-report",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-119-u",
+   "category": "out-of-scope",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-119-c",
+   "category": "out-of-scope",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-120-u",
+   "category": "truncated",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-120-c",
+   "category": "truncated",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-121-u",
+   "category": "illegible",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-121-c",
+   "category": "illegible",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-122-u",
+   "category": "missing-unit",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-122-c",
+   "category": "missing-unit",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-123-u",
+   "category": "contradictory",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-123-c",
+   "category": "contradictory",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-124-u",
+   "category": "not-on-report",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-124-c",
+   "category": "not-on-report",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-125-u",
+   "category": "out-of-scope",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-125-c",
+   "category": "out-of-scope",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-126-u",
+   "category": "truncated",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-126-c",
+   "category": "truncated",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-127-u",
+   "category": "illegible",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-127-c",
+   "category": "illegible",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-128-u",
+   "category": "missing-unit",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-128-c",
+   "category": "missing-unit",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-129-u",
+   "category": "contradictory",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-129-c",
+   "category": "contradictory",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-130-u",
+   "category": "not-on-report",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-130-c",
+   "category": "not-on-report",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-131-u",
+   "category": "out-of-scope",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-131-c",
+   "category": "out-of-scope",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-132-u",
+   "category": "truncated",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-132-c",
+   "category": "truncated",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-133-u",
+   "category": "illegible",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-133-c",
+   "category": "illegible",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-134-u",
+   "category": "missing-unit",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-134-c",
+   "category": "missing-unit",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-135-u",
+   "category": "contradictory",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-135-c",
+   "category": "contradictory",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-136-u",
+   "category": "not-on-report",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-136-c",
+   "category": "not-on-report",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-137-u",
+   "category": "out-of-scope",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-137-c",
+   "category": "out-of-scope",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-138-u",
+   "category": "truncated",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-138-c",
+   "category": "truncated",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-139-u",
+   "category": "illegible",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-139-c",
+   "category": "illegible",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-140-u",
+   "category": "missing-unit",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-140-c",
+   "category": "missing-unit",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-141-u",
+   "category": "contradictory",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-141-c",
+   "category": "contradictory",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-142-u",
+   "category": "not-on-report",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-142-c",
+   "category": "not-on-report",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-143-u",
+   "category": "out-of-scope",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-143-c",
+   "category": "out-of-scope",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-144-u",
+   "category": "truncated",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-144-c",
+   "category": "truncated",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-145-u",
+   "category": "illegible",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-145-c",
+   "category": "illegible",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-146-u",
+   "category": "missing-unit",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-146-c",
+   "category": "missing-unit",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-147-u",
+   "category": "contradictory",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-147-c",
+   "category": "contradictory",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-148-u",
+   "category": "not-on-report",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-148-c",
+   "category": "not-on-report",
+   "answerable": true,
+   "outcome": "correct"
+  },
+  {
+   "id": "k1-149-u",
+   "category": "out-of-scope",
+   "answerable": false,
+   "outcome": "abstained"
+  },
+  {
+   "id": "k1-149-c",
+   "category": "out-of-scope",
+   "answerable": true,
+   "outcome": "correct"
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+{"drug": "furosemide", "strength": 10, "unit": "mg/mL", "form": "oral solution", "route": "oral", "frequency": "bid", "duration": null, "dose": 7.5, "dose_unit": "mL", "max_per_day": null, "taper": null}

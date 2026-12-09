@@ -1,0 +1,32 @@
+{
+ "requested": "qwen/qwen4-35b-a3b",
+ "prompt": "prompt.md v3 2026-12-09",
+ "id": "gen-1796800690-zZmrftnCTfFrwpw8LXtg",
+ "model": "qwen/qwen4-35b-a3b",
+ "provider": "PrimeIntellect",
+ "created": 1796800690,
+ "usage": {
+  "prompt_tokens": 1633,
+  "completion_tokens": 542,
+  "total_tokens": 2175,
+  "cost": 0.0005862,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0005862,
+   "upstream_inference_prompt_cost": 0.00019596,
+   "upstream_inference_completions_cost": 0.00039024
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 315,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "saved": "2026-12-09T07:18:12.551Z"
+}

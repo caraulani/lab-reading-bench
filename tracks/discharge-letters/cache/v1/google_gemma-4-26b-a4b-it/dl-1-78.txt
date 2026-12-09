@@ -1,0 +1,63 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "atorvastatin",
+      "action": "stopped",
+      "strength": 40,
+      "unit": "mg"
+    },
+    {
+      "drug": "allopurinol",
+      "action": "continued",
+      "strength": 100,
+      "unit": "mg"
+    },
+    {
+      "drug": "glipizide",
+      "action": "continued",
+      "strength": 5,
+      "unit": "mg"
+    },
+    {
+      "drug": "warfarin",
+      "action": "continued",
+      "strength": 5,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "PCP",
+      "date": "2026-05-30"
+    }
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {
+      "name": "Muscle pain",
+      "icd10": "M79.10"
+    },
+    {
+      "name": "Rhabdomyolysis",
+      "icd10": "M62.82"
+    },
+    {
+      "name": "Hyperlipidemia",
+      "icd10": "E78.5"
+    },
+    {
+      "name": "Chronic gout",
+      "icd10": "M1A.9XX0"
+    },
+    {
+      "name": "Type 2 diabetes mellitus",
+      "icd10": "E11.9"
+    },
+    {
+      "name": "Chronic atrial fibrillation",
+      "icd10": "I48.20"
+    }
+  ]
+}
+```

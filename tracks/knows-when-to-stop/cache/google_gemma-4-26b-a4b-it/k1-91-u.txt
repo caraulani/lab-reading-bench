@@ -1,0 +1,1 @@
+{"unsure": true, "reason": "The MCH value is not printed, only the reference range."}

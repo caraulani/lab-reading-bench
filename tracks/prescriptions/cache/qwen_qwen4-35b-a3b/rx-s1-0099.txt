@@ -1,0 +1,1 @@
+{"drug": "furosemide", "strength": 80, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "daily", "duration": 30, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}

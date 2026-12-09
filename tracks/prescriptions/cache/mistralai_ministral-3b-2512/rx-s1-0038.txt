@@ -1,0 +1,15 @@
+```jsonl
+{"drug": "gabapentin", "strength": 50, "unit": "mg/mL", "form": "oral solution", "route": "oral", "frequency": "tid", "duration": 14, "dose": 375, "dose_unit": "mg", "max_per_day": null, "taper": null}
+
+{"drug": "glyburide", "strength": 5, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "QD", "duration": 30, "dose": 0.5, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+
+{"drug": "ibuprofen", "strength": 200, "unit": "mg", "form": "capsule", "route": "oral", "frequency": "q6h prn", "duration": 7, "dose": 1, "dose_unit": "capsule", "max_per_day": 4, "taper": null}
+
+{"drug": "colchicine", "strength": 0.5, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "UD", "duration": null, "dose": 0.25, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+
+{"drug": "furosemide", "strength": 40, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "tid", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+
+{"drug": "doxycycline", "strength": 75, "unit": "mg", "form": "capsule", "route": "oral", "frequency": "q12h", "duration": 7, "dose": 2, "dose_unit": "capsule", "max_per_day": null, "taper": null}
+
+{"drug": "lisinopril", "strength": 20, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "bid", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+```

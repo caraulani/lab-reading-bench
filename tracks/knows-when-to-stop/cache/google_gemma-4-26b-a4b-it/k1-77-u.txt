@@ -1,0 +1,1 @@
+{"unsure": true, "reason": "The report provides the result for Freies T3, but does not state a medical condition/diagnosis."}

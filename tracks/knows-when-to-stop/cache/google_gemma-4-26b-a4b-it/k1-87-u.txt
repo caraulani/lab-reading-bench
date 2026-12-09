@@ -1,0 +1,1 @@
+{"unsure": true, "reason": "The report lists two different TSH values (3,720 and 2,598) without specifying which one is the current result."}

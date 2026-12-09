@@ -1,0 +1,1 @@
+{"unsure": true, "reason": "The report provides a numerical value for Gesamtcholesterin but does not state a medical condition/diagnosis."}

@@ -1,0 +1,35 @@
+```json
+{"value": 154.16666666666666, "unit": "mL/h"}
+```
+
+Wait, let me re-calculate carefully.
+1. Daily dose for CrCl 60 mL/min = 925 mg.
+2. Split into two equal doses = 925 / 2 = 462.5 mg per dose.
+3. Highest concentration recommended = 5 mg/mL.
+4. Volume per dose = 462.5 mg / 5 mg/mL = 92.5 mL.
+5. Shortest time allowed:
+   - Rule A: Rate no more than 10 mg/min.
+   - Rule B: Period of at least 60 minutes.
+   - Check Rule A: 462.5 mg / 10 mg/min = 46.25 minutes.
+   - Since 46.25 < 60, the rule "whichever is longer" applies.
+   - Minimum time = 60 minutes = 1 hour.
+6. Pump rate = Volume / Time = 92.5 mL / 1 hour = 92.5 mL/h.
+
+Let me re-read. "Each dose should be administered at no more than 10 mg/min OR over a period of at least 60 minutes, whichever is longer."
+If I use 60 minutes, the rate is 462.5 mg / 60 min = 7.7 mg/min. This is < 10 mg/min. So 60 minutes is valid.
+If I use 46.25 minutes, the rate is 10 mg/min. But 46.25 is not longer than 60.
+So the time must be 60 minutes.
+
+Volume = 92.5 mL.
+Time = 1 hour.
+Rate = 92.5 mL/h.
+
+Let me double check the concentration rule. "Concentrations of no more than 5 mg per mL... are recommended".
+Dose = 462.5 mg.
+Volume = 462.5 / 5 = 92.5 mL.
+Time = 60 min = 1 hour.
+Rate = 92.5 mL/h.
+
+```json
+{"value": 92.5, "unit": "mL/h"}
+```

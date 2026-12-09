@@ -1,0 +1,13 @@
+```json
+{"drug": "hydralazine", "strength": 25, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "tid", "duration": 30, "dose": 2, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+
+{"drug": "citalopram", "strength": 40, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "bid", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+
+{"drug": "methotrexate", "strength": 2.5, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "weekly", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+
+{"drug": "pantoprazole", "strength": 20, "unit": "mg", "form": "delayed-release tablet", "route": "oral", "frequency": "bid", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+
+{"drug": "prednisolone", "strength": 5, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "bid", "duration": 10, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+
+{"drug": "prednisone", "strength": [25, 5], "unit": [null, "mg/mL"], "form": "oral solution", "route": "oral", "frequency": "bid", "duration": null, "dose": 50, "dose_unit": "mg", "max_per_day": null, "taper": null}
+```

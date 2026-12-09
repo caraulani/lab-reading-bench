@@ -1,0 +1,29 @@
+```json
+{
+  "medication_changes": [
+    {"drug": "atorvastatin", "action": "changed", "strength": 80, "unit": "mg"},
+    {"drug": "allopurinol", "action": "continued", "strength": 300, "unit": "mg"},
+    {"drug": "clonazepam", "action": "continued", "strength": 0.5, "unit": "mg"},
+    {"drug": "levothyroxine", "action": "continued", "strength": 125, "unit": "mcg"},
+    {"drug": "omeprazole", "action": "continued", "strength": 10, "unit": "mg"},
+    {"drug": "hydrochlorothiazide", "action": "continued", "strength": 25, "unit": "mg"},
+    {"drug": "apixaban", "action": "continued", "strength": 5, "unit": "mg"},
+    {"drug": "digoxin", "action": "continued", "strength": 0.25, "unit": "mg"}
+  ],
+  "follow_ups": [
+    {"with": "Cardiology", "date": "2026-05-15"},
+    {"with": "Primary care provider", "date": "2026-04-29"}
+  ],
+  "pending_results": ["Hemoglobin A1c"],
+  "diagnoses": [
+    {"name": "Chest pain", "icd10": null},
+    {"name": "Non-ST elevation myocardial infarction (NSTEMI)", "icd10": null},
+    {"name": "Chronic gout", "icd10": null},
+    {"name": "Panic disorder", "icd10": null},
+    {"name": "Hypothyroidism", "icd10": null},
+    {"name": "Gastroesophageal reflux disease", "icd10": null},
+    {"name": "Hypertension", "icd10": null},
+    {"name": "Chronic atrial fibrillation", "icd10": null}
+  ]
+}
+```

@@ -1,0 +1,52 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "amoxicillin",
+      "action": "started",
+      "strength": 500,
+      "unit": "mg"
+    },
+    {
+      "drug": "potassium chloride",
+      "action": "continued",
+      "strength": 20,
+      "unit": "mEq"
+    },
+    {
+      "drug": "clopidogrel",
+      "action": "continued",
+      "strength": 75,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "GP",
+      "date": "2026-08-11"
+    }
+  ],
+  "pending_results": [
+    "Legionella urinary antigen",
+    "blood cultures"
+  ],
+  "diagnoses": [
+    {
+      "name": "Fever",
+      "icd10": null
+    },
+    {
+      "name": "Community-acquired pneumonia",
+      "icd10": null
+    },
+    {
+      "name": "Hypokalaemia",
+      "icd10": null
+    },
+    {
+      "name": "Ischaemic heart disease",
+      "icd10": null
+    }
+  ]
+}
+```

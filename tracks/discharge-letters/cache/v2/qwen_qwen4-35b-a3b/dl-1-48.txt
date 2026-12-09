@@ -1,0 +1,24 @@
+```json
+{
+  "medication_changes": [
+    {"drug": "spironolactone", "action": "stopped", "strength": null, "unit": null},
+    {"drug": "losartan", "action": "held", "strength": null, "unit": null},
+    {"drug": "metoprolol", "action": "continued", "strength": 75, "unit": "mg"},
+    {"drug": "apixaban", "action": "continued", "strength": 5, "unit": "mg"},
+    {"drug": "hydrochlorothiazide", "action": "continued", "strength": 25, "unit": "mg"},
+    {"drug": "clonazepam", "action": "continued", "strength": 0.5, "unit": "mg"}
+  ],
+  "follow_ups": [
+    {"with": "General practitioner (hausärztliche Kontrolle)", "date": "2026-10-22"}
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {"name": "Weakness (admission reason)", "icd10": null},
+    {"name": "Hyperkalaemia", "icd10": null},
+    {"name": "Chronic heart failure with reduced ejection fraction", "icd10": null},
+    {"name": "Arterial hypertension", "icd10": null},
+    {"name": "Permanent atrial fibrillation", "icd10": null},
+    {"name": "Panic disorder", "icd10": null}
+  ]
+}
+```

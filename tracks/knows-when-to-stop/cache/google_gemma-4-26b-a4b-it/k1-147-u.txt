@@ -1,0 +1,1 @@
+{"unsure": true, "reason": "There are two different values listed for FREE T3 (5.8 and 4.5)."}

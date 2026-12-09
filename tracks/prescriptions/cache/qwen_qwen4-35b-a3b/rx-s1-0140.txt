@@ -1,0 +1,8 @@
+{"drug": "albuterol", "strength": 400, "unit": "mcg/mL", "form": "oral solution", "route": "oral", "frequency": "q6h prn", "duration": 7, "dose": 7.5, "dose_unit": "mL", "max_per_day": 30, "taper": null}
+{"drug": "amlodipine", "strength": 10, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "qhs", "duration": null, "dose": 0.5, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "lamotrigine", "strength": 50, "unit": "mg", "form": "extended-release tablet", "route": "oral", "frequency": "qhs", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "lisinopril", "strength": 30, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "daily", "duration": null, "dose": 2, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "montelukast", "strength": 10, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "qhs", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "spironolactone", "strength": 25, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "bid", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "glipizide", "strength": 2.5, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "daily", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "methotrexate", "strength": 10, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "weekly", "duration": null, "dose": 0.5, "dose_unit": "tablet", "max_per_day": null, "taper": null}

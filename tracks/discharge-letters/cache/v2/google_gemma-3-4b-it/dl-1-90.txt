@@ -1,0 +1,103 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "Sertralin",
+      "action": "stopped",
+      "strength": 100,
+      "unit": "mg"
+    },
+    {
+      "drug": "Hydrochlorothiazid",
+      "action": "stopped",
+      "strength": 12.5,
+      "unit": "mg"
+    },
+    {
+      "drug": "Hydralazin",
+      "action": "continued",
+      "strength": 50,
+      "unit": "mg"
+    },
+    {
+      "drug": "Ramipril",
+      "action": "continued",
+      "strength": 5,
+      "unit": "mg"
+    },
+    {
+      "drug": "Levothyroxin",
+      "action": "continued",
+      "strength": 112,
+      "unit": "µg"
+    },
+    {
+      "drug": "Kaliumchlorid",
+      "action": "continued",
+      "strength": 20,
+      "unit": "mmol"
+    },
+    {
+      "drug": "Tamsulosin",
+      "action": "continued",
+      "strength": 0.4,
+      "unit": "mg"
+    },
+    {
+      "drug": "Tramadol",
+      "action": "continued",
+      "strength": 100,
+      "unit": "mg"
+    },
+    {
+      "drug": "Simvastatin",
+      "action": "continued",
+      "strength": 20,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "Hausarzt",
+      "date": "2026-07-14"
+    }
+  ],
+  "pending_results": [
+    "TSH"
+  ],
+  "diagnoses": [
+    {
+      "name": "Hyponatriämie",
+      "icd10": "E86.0"
+    },
+    {
+      "name": "Depression",
+      "icd10": "F32.9"
+    },
+    {
+      "name": "Arterielle Hypertonie",
+      "icd10": "I10"
+    },
+    {
+      "name": "Hypothyreose",
+      "icd10": "E03.9"
+    },
+    {
+      "name": "Hypokaliämie",
+      "icd10": "E78.0"
+    },
+    {
+      "name": "Benigne Prostatahyperplasie",
+      "icd10": "N30.9"
+    },
+    {
+      "name": "Arthrose",
+      "icd10": "M19.9"
+    },
+    {
+      "name": "Hyperlipidämie",
+      "icd10": "E78.5"
+    }
+  ]
+}
+```

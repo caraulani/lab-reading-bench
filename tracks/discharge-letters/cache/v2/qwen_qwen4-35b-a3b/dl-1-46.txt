@@ -1,0 +1,38 @@
+```json
+{
+  "medication_changes": [
+    {"drug": "doxycycline", "action": "started", "strength": 100, "unit": "mg"},
+    {"drug": "amoxicillin", "action": "started", "strength": 500, "unit": "mg"},
+    {"drug": "clonidine", "action": "continued", "strength": 0.2, "unit": "mg"},
+    {"drug": "clonazepam", "action": "continued", "strength": 1, "unit": "mg"},
+    {"drug": "tamsulosin", "action": "stopped", "strength": 0.4, "unit": "mg"},
+    {"drug": "furosemide", "action": "continued", "strength": 40, "unit": "mg"},
+    {"drug": "carvedilol", "action": "continued", "strength": 6.25, "unit": "mg"},
+    {"drug": "spironolactone", "action": "continued", "strength": 25, "unit": "mg"},
+    {"drug": "aspirin", "action": "continued", "strength": 81, "unit": "mg"},
+    {"drug": "digoxin", "action": "continued", "strength": 0.25, "unit": "mg"},
+    {"drug": "apixaban", "action": "continued", "strength": 5, "unit": "mg"},
+    {"drug": "glipizide", "action": "continued", "strength": 2.5, "unit": "mg"},
+    {"drug": "metformin", "action": "continued", "strength": 1000, "unit": "mg"},
+    {"drug": "sertraline", "action": "continued", "strength": 75, "unit": "mg"}
+  ],
+  "follow_ups": [
+    {"with": "PCP", "date": "2026-02-19"}
+  ],
+  "pending_results": [
+    "Sputum culture"
+  ],
+  "diagnoses": [
+    {"name": "Fever", "icd10": null},
+    {"name": "Community-acquired pneumonia", "icd10": null},
+    {"name": "Hypertension", "icd10": null},
+    {"name": "Panic disorder", "icd10": null},
+    {"name": "Benign prostatic hyperplasia", "icd10": null},
+    {"name": "Chronic systolic heart failure", "icd10": null},
+    {"name": "Coronary artery disease", "icd10": null},
+    {"name": "Chronic atrial fibrillation", "icd10": null},
+    {"name": "Type 2 diabetes mellitus", "icd10": null},
+    {"name": "Depression", "icd10": null}
+  ]
+}
+```

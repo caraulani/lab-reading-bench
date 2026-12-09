@@ -1,0 +1,1 @@
+{"unsure": true, "reason": "The value for Număr de eritrocite is incomplete (only '4.' is printed)."}

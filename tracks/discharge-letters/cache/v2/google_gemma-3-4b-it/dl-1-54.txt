@@ -1,0 +1,85 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "Simvastatin",
+      "action": "stopped",
+      "strength": 40,
+      "unit": "mg"
+    },
+    {
+      "drug": "Levothyroxin",
+      "action": "continued",
+      "strength": 125,
+      "unit": "µg"
+    },
+    {
+      "drug": "Hydralazin",
+      "action": "continued",
+      "strength": 100,
+      "unit": "mg"
+    },
+    {
+      "drug": "Carvedilol",
+      "action": "continued",
+      "strength": 12.5,
+      "unit": "mg"
+    },
+    {
+      "drug": "Spironolacton",
+      "action": "continued",
+      "strength": 50,
+      "unit": "mg"
+    },
+    {
+      "drug": "Ibuprofen",
+      "action": "continued",
+      "strength": 600,
+      "unit": "mg"
+    },
+    {
+      "drug": "Tramadol",
+      "action": "continued",
+      "strength": 50,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "Hausarzt",
+      "date": "2026-06-08"
+    }
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {
+      "name": "Rhabdomyolyse",
+      "icd10": "M26.0"
+    },
+    {
+      "name": "Hyperlipidämie",
+      "icd10": "E78.5"
+    },
+    {
+      "name": "Hypothyreose",
+      "icd10": "E03.9"
+    },
+    {
+      "name": "Arterielle Hypertonie",
+      "icd10": "I10"
+    },
+    {
+      "name": "Chronische Herzinsuffizienz mit reduzierter Ejektionsfraktion",
+      "icd10": "I50.9"
+    },
+    {
+      "name": "Arthrose",
+      "icd10": "M17.9"
+    },
+    {
+      "name": "Depression",
+      "icd10": "F32.9"
+    }
+  ]
+}
+```

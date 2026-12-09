@@ -1,0 +1,32 @@
+{
+ "requested": "google/gemma-3-4b-it",
+ "promptSha256": "b93400d83ea906ac860404a5c8008affdba80a824fbe39d618e7933edc7d2afb",
+ "id": "gen-1796800711-7nGlq6sTwUYJfmxDPsx5",
+ "model": "google/gemma-3-4b-it",
+ "provider": "DeepInfra",
+ "created": 1796800711,
+ "usage": {
+  "prompt_tokens": 1427,
+  "completion_tokens": 726,
+  "total_tokens": 2153,
+  "cost": 0.00014395,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00014395,
+   "upstream_inference_prompt_cost": 0.00007135,
+   "upstream_inference_completions_cost": 0.0000726
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "saved": "2026-12-09T07:18:40.161Z"
+}

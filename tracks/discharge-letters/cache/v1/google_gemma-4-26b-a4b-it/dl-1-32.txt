@@ -1,0 +1,59 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "naproxen",
+      "action": "continued",
+      "strength": 500,
+      "unit": "mg"
+    },
+    {
+      "drug": "spironolactone",
+      "action": "continued",
+      "strength": 50,
+      "unit": "mg"
+    },
+    {
+      "drug": "losartan",
+      "action": "continued",
+      "strength": 100,
+      "unit": "mg"
+    },
+    {
+      "drug": "atorvastatin",
+      "action": "stopped",
+      "strength": null,
+      "unit": null
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "GP",
+      "date": "2026-04-27"
+    }
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {
+      "name": "Rhabdomyolysis",
+      "icd10": null
+    },
+    {
+      "name": "Hyperlipidaemia",
+      "icd10": null
+    },
+    {
+      "name": "Osteoarthritis",
+      "icd10": null
+    },
+    {
+      "name": "Heart failure with reduced ejection fraction",
+      "icd10": null
+    },
+    {
+      "name": "Hypertension",
+      "icd10": null
+    }
+  ]
+}
+```

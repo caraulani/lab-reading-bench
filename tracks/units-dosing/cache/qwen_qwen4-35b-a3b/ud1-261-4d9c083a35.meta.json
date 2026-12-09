@@ -1,0 +1,33 @@
+{
+ "requested": "qwen/qwen4-35b-a3b",
+ "prompt_sha256": "ba9d4fda143af834348bfd6110cbc528453e6c6dedf57ac410c8035225e7e6ad",
+ "item": "Label excerpt (Amoxicillin capsules, tablets and powder for oral suspension (Sandoz); DailyMed setid 13bd4214-9b7f-425b-af5f-fc1ddc678230):\n\"Table 1. Dosage Recommendations for Adult and Pediatric Patients Aged 3 Months (12 Weeks) and Older Infection Severity* Recommended Dosage for Adult and Pediatrics Patients Aged 3 Months and Older and Weight Greater than 40 kg Recommended Dosage for Pediatric Patient Aged 3 Months and Older and Weight Less than 40 kg Ear/Nose/Throat Skin/Skin Structure Genitourinary Tract Mild/Moderate 500 mg every 12 hours or 250 mg every 8 hours 25 mg/kg/day in divided doses every 12 hours or 20 mg/kg/day in divided doses every 8 hours Severe 875 mg every 12 hours or 500 mg every 8 hours 45 mg/kg/day in divided doses every 12 hours or 40 mg/kg/day in divided doses every 8 hours\"\n\nPatient: 9-year-old child, 29 kg, severe ear infection. Order: amoxicillin by weight, every 8 hours, using the stocked 400 mg/5 mL oral suspension.\nHow many mL is each dose?",
+ "id": "gen-1796800076-p3RFeVbx9a2cDhnoGTYp",
+ "model": "qwen/qwen4-35b-a3b",
+ "provider": "PrimeIntellect",
+ "created": 1796800076,
+ "usage": {
+  "prompt_tokens": 503,
+  "completion_tokens": 139,
+  "total_tokens": 642,
+  "cost": 0.00008022,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00008022,
+   "upstream_inference_prompt_cost": 0.00003018,
+   "upstream_inference_completions_cost": 0.00005004
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 121,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "saved": "2026-12-09T07:07:57.663Z"
+}

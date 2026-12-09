@@ -1,0 +1,113 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "amlodipine",
+      "action": "changed",
+      "strength": 2.5,
+      "unit": "mg"
+    },
+    {
+      "drug": "carvedilol",
+      "action": "held",
+      "strength": null,
+      "unit": null
+    },
+    {
+      "drug": "furosemide",
+      "action": "continued",
+      "strength": null,
+      "unit": null
+    },
+    {
+      "drug": "hydrALAZINE",
+      "action": "continued",
+      "strength": 50,
+      "unit": "mg"
+    },
+    {
+      "drug": "glyBURIDE",
+      "action": "continued",
+      "strength": 5,
+      "unit": "mg"
+    },
+    {
+      "drug": "losartan",
+      "action": "continued",
+      "strength": 50,
+      "unit": "mg"
+    },
+    {
+      "drug": "cloNIDine",
+      "action": "continued",
+      "strength": 0.2,
+      "unit": "mg"
+    },
+    {
+      "drug": "spironolactone",
+      "action": "continued",
+      "strength": 50,
+      "unit": "mg"
+    },
+    {
+      "drug": "hydrOXYzine",
+      "action": "continued",
+      "strength": 10,
+      "unit": "mg"
+    },
+    {
+      "drug": "omeprazole",
+      "action": "continued",
+      "strength": 20,
+      "unit": "mg"
+    },
+    {
+      "drug": "potassium chloride",
+      "action": "continued",
+      "strength": 10,
+      "unit": "mEq"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "primary care physician",
+      "date": "2026-12-11"
+    }
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {
+      "name": "syncope",
+      "icd10": null
+    },
+    {
+      "name": "hypotension",
+      "icd10": null
+    },
+    {
+      "name": "chronic systolic heart failure",
+      "icd10": "I50.9"
+    },
+    {
+      "name": "hypertension",
+      "icd10": "I10"
+    },
+    {
+      "name": "type 2 diabetes mellitus",
+      "icd10": "E11.9"
+    },
+    {
+      "name": "anxiety disorder",
+      "icd10": "F41.9"
+    },
+    {
+      "name": "gastroesophageal reflux disease",
+      "icd10": "K20.9"
+    },
+    {
+      "name": "hypokalemia",
+      "icd10": "E78.0"
+    }
+  ]
+}
+```

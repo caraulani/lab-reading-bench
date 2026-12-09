@@ -1,0 +1,69 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "metformin",
+      "action": "held",
+      "strength": null,
+      "unit": null
+    },
+    {
+      "drug": "ibuprofen",
+      "action": "stopped",
+      "strength": null,
+      "unit": null
+    },
+    {
+      "drug": "carvedilol",
+      "action": "continued",
+      "strength": 25,
+      "unit": "mg"
+    },
+    {
+      "drug": "levothyroxine",
+      "action": "continued",
+      "strength": 112,
+      "unit": "mcg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "renal team",
+      "date": "2026-11-10"
+    },
+    {
+      "with": "GP",
+      "date": "2026-11-06"
+    }
+  ],
+  "pending_results": [
+    "Renal ultrasound report"
+  ],
+  "diagnoses": [
+    {
+      "name": "Dehydration",
+      "icd10": null
+    },
+    {
+      "name": "Acute kidney injury",
+      "icd10": null
+    },
+    {
+      "name": "Type 2 diabetes",
+      "icd10": null
+    },
+    {
+      "name": "Osteoarthritis",
+      "icd10": null
+    },
+    {
+      "name": "Heart failure with reduced ejection fraction",
+      "icd10": null
+    },
+    {
+      "name": "Hypothyroidism",
+      "icd10": null
+    }
+  ]
+}
+```

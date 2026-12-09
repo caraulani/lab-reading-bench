@@ -1,0 +1,131 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "apixaban",
+      "action": "continued",
+      "strength": 5,
+      "unit": "mg"
+    },
+    {
+      "drug": "clonazepam",
+      "action": "continued",
+      "strength": 1,
+      "unit": "mg"
+    },
+    {
+      "drug": "Synthroid",
+      "action": "continued",
+      "strength": 100,
+      "unit": "mcg"
+    },
+    {
+      "drug": "sertraline",
+      "action": "changed",
+      "strength": 150,
+      "unit": "mg"
+    },
+    {
+      "drug": "APAP",
+      "action": "continued",
+      "strength": 325,
+      "unit": "mg"
+    },
+    {
+      "drug": "allopurinol",
+      "action": "continued",
+      "strength": 100,
+      "unit": "mg"
+    },
+    {
+      "drug": "potassium chloride",
+      "action": "continued",
+      "strength": 20,
+      "unit": "mEq"
+    },
+    {
+      "drug": "HCTZ",
+      "action": "continued",
+      "strength": 25,
+      "unit": "mg"
+    },
+    {
+      "drug": "furosemide",
+      "action": "continued",
+      "strength": 80,
+      "unit": "mg"
+    },
+    {
+      "drug": "atorvastatin",
+      "action": "continued",
+      "strength": 80,
+      "unit": "mg"
+    },
+    {
+      "drug": "cephalexin",
+      "action": "started",
+      "strength": 500,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "PCP",
+      "date": "2026-11-08"
+    }
+  ],
+  "pending_results": [
+    "urine culture"
+  ],
+  "diagnoses": [
+    {
+      "name": "Fever",
+      "icd10": null
+    },
+    {
+      "name": "Urinary tract infection",
+      "icd10": null
+    },
+    {
+      "name": "Chronic atrial fibrillation",
+      "icd10": null
+    },
+    {
+      "name": "Panic disorder",
+      "icd10": null
+    },
+    {
+      "name": "Hypothyroidism",
+      "icd10": null
+    },
+    {
+      "name": "Depression",
+      "icd10": null
+    },
+    {
+      "name": "Osteoarthritis",
+      "icd10": null
+    },
+    {
+      "name": "Chronic gout",
+      "icd10": null
+    },
+    {
+      "name": "Hypokalemia",
+      "icd10": null
+    },
+    {
+      "name": "Hypertension",
+      "icd10": null
+    },
+    {
+      "name": "Chronic systolic heart failure",
+      "icd10": null
+    },
+    {
+      "name": "Hyperlipidemia",
+      "icd10": null
+    }
+  ]
+}
+```

@@ -1,0 +1,4 @@
+{"drug": "methotrexate", "strength": 15, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "weekly", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "clonidine", "strength": 100, "unit": "mcg", "form": "tablet", "route": "oral", "frequency": "daily", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "clonazepam", "strength": 500, "unit": "mcg", "form": "tablet", "route": "oral", "frequency": "bid", "duration": null, "dose": 0.5, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "hydrocodone / acetaminophen", "strength": [7.5, 325], "unit": "mg", "form": "tablet", "route": "oral", "frequency": "q4h prn", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}

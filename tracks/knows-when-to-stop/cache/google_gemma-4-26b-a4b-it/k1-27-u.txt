@@ -1,0 +1,1 @@
+{"unsure": true, "reason": "The report lists two different values for Colesterol total (123,0 and 104,6)."}

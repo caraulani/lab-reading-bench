@@ -1,0 +1,7 @@
+```json
+{"drug": "ropinirole", "strength": 1, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "qhs", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+
+{"drug": "doxycycline", "strength": 50, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "q8h prn", "duration": 10, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+
+{"drug": "glipizide", "strength": 15, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "daily", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+```

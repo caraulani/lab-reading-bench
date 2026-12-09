@@ -1,0 +1,145 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "amlodipino",
+      "action": "stopped",
+      "strength": 2.5,
+      "unit": "mg"
+    },
+    {
+      "drug": "losartán",
+      "action": "stopped",
+      "strength": 50,
+      "unit": "mg"
+    },
+    {
+      "drug": "carvedilol",
+      "action": "changed",
+      "strength": 3.125,
+      "unit": "mg"
+    },
+    {
+      "drug": "tramadol",
+      "action": "continued",
+      "strength": 50,
+      "unit": "mg"
+    },
+    {
+      "drug": "trazodona",
+      "action": "continued",
+      "strength": 100,
+      "unit": "mg"
+    },
+    {
+      "drug": "clonidina",
+      "action": "continued",
+      "strength": 0.2,
+      "unit": "mg"
+    },
+    {
+      "drug": "espironolactona",
+      "action": "continued",
+      "strength": 50,
+      "unit": "mg"
+    },
+    {
+      "drug": "naproxeno",
+      "action": "continued",
+      "strength": 250,
+      "unit": "mg"
+    },
+    {
+      "drug": "paracetamol",
+      "action": "continued",
+      "strength": 325,
+      "unit": "mg"
+    },
+    {
+      "drug": "alopurinol",
+      "action": "continued",
+      "strength": 200,
+      "unit": "mg"
+    },
+    {
+      "drug": "hidroclorotiazida",
+      "action": "continued",
+      "strength": 25,
+      "unit": "mg"
+    },
+    {
+      "drug": "simvastatina",
+      "action": "continued",
+      "strength": 10,
+      "unit": "mg"
+    },
+    {
+      "drug": "omeprazol",
+      "action": "continued",
+      "strength": 20,
+      "unit": "mg"
+    },
+    {
+      "drug": "hidroxizina",
+      "action": "continued",
+      "strength": 10,
+      "unit": "mg"
+    },
+    {
+      "drug": "tamsulosina",
+      "action": "continued",
+      "strength": 0.4,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "Atención Primaria",
+      "date": "2026-04-17"
+    }
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {
+      "name": "Hipotensión",
+      "icd10": "I10"
+    },
+    {
+      "name": "Hipertensión arterial",
+      "icd10": "I10"
+    },
+    {
+      "name": "Insuficiencia cardíaca crónica con fracción de eyección reducida",
+      "icd10": "I50.9"
+    },
+    {
+      "name": "Artrosis",
+      "icd10": "M19.9"
+    },
+    {
+      "name": "Depresión",
+      "icd10": "F32"
+    },
+    {
+      "name": "Gota",
+      "icd10": "M79.0"
+    },
+    {
+      "name": "Hiperlipidemia",
+      "icd10": "E78.5"
+    },
+    {
+      "name": "Enfermedad por reflujo gastroesofágico",
+      "icd10": "K20.9"
+    },
+    {
+      "name": "Trastorno de ansiedad",
+      "icd10": "F41.9"
+    },
+    {
+      "name": "Hiperplasia benigna de próstata",
+      "icd10": "N30.0"
+    }
+  ]
+}
+```

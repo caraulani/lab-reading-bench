@@ -1,0 +1,7 @@
+{"drug": "methotrexate", "strength": 10, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "weekly", "duration": null, "dose": 10, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "hydralazine", "strength": 10, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "qid", "duration": null, "dose": 5, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "warfarin sodium", "strength": 1, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "daily", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "alprazolam", "strength": 1, "unit": "mg", "form": "extended-release tablet", "route": "oral", "frequency": "q8h prn", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": 3, "taper": null}
+{"drug": "carvedilol", "strength": 10, "unit": "mg", "form": "extended-release capsule", "route": "oral", "frequency": "bid", "duration": null, "dose": 10, "dose_unit": "capsule", "max_per_day": null, "taper": null}
+{"drug": "digoxin", "strength": 0.0625, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "qhs", "duration": 30, "dose": 0.0625, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "glipizide", "strength": 2.5, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "bid", "duration": null, "dose": 2.5, "dose_unit": "tablet", "max_per_day": null, "taper": null}

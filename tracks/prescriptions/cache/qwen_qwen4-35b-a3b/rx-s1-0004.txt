@@ -1,0 +1,2 @@
+{"drug": "clonazepam", "strength": 2, "unit": "mg", "form": "orally disintegrating tablet", "route": "oral", "frequency": "daily", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "enoxaparin", "strength": 100, "unit": "mg/mL", "form": "prefilled syringe", "route": "subcutaneous", "frequency": "q12h", "duration": null, "dose": 0.3, "dose_unit": "mL", "max_per_day": null, "taper": null}

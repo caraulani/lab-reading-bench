@@ -1,0 +1,43 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "amlodipine",
+      "action": "held",
+      "strength": 5,
+      "unit": "mg"
+    },
+    {
+      "drug": "allopurinol",
+      "action": "continued",
+      "strength": 100,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "primary care provider",
+      "date": "2026-08-26"
+    }
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {
+      "name": "Syncope",
+      "icd10": null
+    },
+    {
+      "name": "Hypotension",
+      "icd10": null
+    },
+    {
+      "name": "Hypertension",
+      "icd10": null
+    },
+    {
+      "name": "Chronic gout",
+      "icd10": null
+    }
+  ]
+}
+```

@@ -1,0 +1,1 @@
+{"unsure": true, "reason": "ALT result is illegible/obscured on the report"}

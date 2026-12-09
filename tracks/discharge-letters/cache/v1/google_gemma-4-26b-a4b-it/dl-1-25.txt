@@ -1,0 +1,79 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "ibuprofen",
+      "action": "stopped",
+      "strength": null,
+      "unit": null
+    },
+    {
+      "drug": "losartan",
+      "action": "held",
+      "strength": null,
+      "unit": null
+    },
+    {
+      "drug": "aspirin",
+      "action": "continued",
+      "strength": 81,
+      "unit": "mg"
+    },
+    {
+      "drug": "warfarin",
+      "action": "continued",
+      "strength": 5,
+      "unit": "mg"
+    },
+    {
+      "drug": "potassium chloride",
+      "action": "continued",
+      "strength": 20,
+      "unit": "mEq"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "nephrology clinic",
+      "date": "2026-06-22"
+    },
+    {
+      "with": "PCP",
+      "date": "2026-06-15"
+    }
+  ],
+  "pending_results": [
+    "renal ultrasound report"
+  ],
+  "diagnoses": [
+    {
+      "name": "Dehydration",
+      "icd10": null
+    },
+    {
+      "name": "Acute kidney injury",
+      "icd10": null
+    },
+    {
+      "name": "Hypertension",
+      "icd10": null
+    },
+    {
+      "name": "Osteoarthritis",
+      "icd10": null
+    },
+    {
+      "name": "Coronary artery disease",
+      "icd10": null
+    },
+    {
+      "name": "Chronic atrial fibrillation",
+      "icd10": null
+    },
+    {
+      "name": "Hypokalemia",
+      "icd10": null
+    }
+  ]
+}
+```

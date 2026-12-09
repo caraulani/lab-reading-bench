@@ -1,0 +1,17 @@
+```json
+[
+    {
+        "drug": "hydrochlorothiazide / triamterene",
+        "strength": [25, 37.5],
+        "unit": "mg",
+        "form": "capsule",
+        "route": "oral",
+        "frequency": "daily",
+        "duration": 14,
+        "dose": 2,
+        "dose_unit": "capsule",
+        "max_per_day": null,
+        "taper": null
+    }
+]
+```

@@ -1,0 +1,5 @@
+```json
+{"drug": "lisinopril", "strength": 10, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "tid", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+
+{"drug": "olanzapine", "strength": 5, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "daily", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+```

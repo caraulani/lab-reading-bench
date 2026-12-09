@@ -1,0 +1,87 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "Furosemid",
+      "action": "stopped",
+      "strength": 20,
+      "unit": "mg"
+    },
+    {
+      "drug": "Levothyroxin",
+      "action": "continued",
+      "strength": 100,
+      "unit": "µg"
+    },
+    {
+      "drug": "Kaliumchlorid",
+      "action": "continued",
+      "strength": 20,
+      "unit": "mmol"
+    },
+    {
+      "drug": "Metformin",
+      "action": "continued",
+      "strength": 850,
+      "unit": "mg"
+    },
+    {
+      "drug": "Glipizid",
+      "action": "continued",
+      "strength": 5,
+      "unit": "mg"
+    },
+    {
+      "drug": "Sertralin",
+      "action": "continued",
+      "strength": 100,
+      "unit": "mg"
+    },
+    {
+      "drug": "Carvedilol",
+      "action": "continued",
+      "strength": 6.25,
+      "unit": "mg"
+    },
+    {
+      "drug": "Spironolacton",
+      "action": "continued",
+      "strength": 25,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "Hausarzt",
+      "date": "2026-03-12"
+    }
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {
+      "name": "Hypotonie",
+      "icd10": "I03"
+    },
+    {
+      "name": "Chronische Herzinsuffizienz mit reduzierter Ejektionsfraktion",
+      "icd10": "I50.9"
+    },
+    {
+      "name": "Hypothyreose",
+      "icd10": "E03.9"
+    },
+    {
+      "name": "Hypokaliämie",
+      "icd10": "E78.0"
+    },
+    {
+      "name": "Diabetes mellitus Typ 2",
+      "icd10": "E11.9"
+    },
+    {
+      "name": "Depression",
+      "icd10": "F32.9"
+    }
+  ]
+}
+```

@@ -1,0 +1,127 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "cephalexin",
+      "action": "stopped",
+      "strength": 500,
+      "unit": "mg"
+    },
+    {
+      "drug": "apixaban",
+      "action": "continued",
+      "strength": 5,
+      "unit": "mg"
+    },
+    {
+      "drug": "clonazepam",
+      "action": "continued",
+      "strength": 1,
+      "unit": "mg"
+    },
+    {
+      "drug": "synthroid",
+      "action": "continued",
+      "strength": 100,
+      "unit": "mcg"
+    },
+    {
+      "drug": "sertraline",
+      "action": "started",
+      "strength": 150,
+      "unit": "mg"
+    },
+    {
+      "drug": "APAP",
+      "action": "continued",
+      "strength": 325,
+      "unit": "mg"
+    },
+    {
+      "drug": "allopurinol",
+      "action": "continued",
+      "strength": 100,
+      "unit": "mg"
+    },
+    {
+      "drug": "potassium chloride",
+      "action": "continued",
+      "strength": 20,
+      "unit": "mEq"
+    },
+    {
+      "drug": "HCTZ",
+      "action": "continued",
+      "strength": 25,
+      "unit": "mg"
+    },
+    {
+      "drug": "furosemide",
+      "action": "continued",
+      "strength": 80,
+      "unit": "mg"
+    },
+    {
+      "drug": "atorvastatin",
+      "action": "continued",
+      "strength": 80,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "PCP",
+      "date": "2026-11-08"
+    }
+  ],
+  "pending_results": [
+    "urine culture"
+  ],
+  "diagnoses": [
+    {
+      "name": "Urinary tract infection",
+      "icd10": "N39.0"
+    },
+    {
+      "name": "Chronic atrial fibrillation",
+      "icd10": "I48.9"
+    },
+    {
+      "name": "Panic disorder",
+      "icd10": "F41.9"
+    },
+    {
+      "name": "Hypothyroidism",
+      "icd10": "E03.9"
+    },
+    {
+      "name": "Depression",
+      "icd10": "F32.9"
+    },
+    {
+      "name": "Osteoarthritis",
+      "icd10": "M19.9"
+    },
+    {
+      "name": "Chronic gout",
+      "icd10": "M25.9"
+    },
+    {
+      "name": "Hypokalemia",
+      "icd10": "E78.0"
+    },
+    {
+      "name": "Hypertension",
+      "icd10": "I10"
+    },
+    {
+      "name": "Chronic systolic heart failure",
+      "icd10": "I50.9"
+    },
+    {
+      "name": "Hyperlipidemia",
+      "icd10": "E78.5"
+    }
+  ]
+}
+```

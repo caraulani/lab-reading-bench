@@ -1,0 +1,127 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "sertraline",
+      "action": "held",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "hydroxyzine",
+      "action": "continued",
+      "strength": 10,
+      "unit": "mg"
+    },
+    {
+      "drug": "tamsulosin",
+      "action": "continued",
+      "strength": 0.4,
+      "unit": "mg"
+    },
+    {
+      "drug": "levothyroxine",
+      "action": "continued",
+      "strength": 125,
+      "unit": "mcg"
+    },
+    {
+      "drug": "clopidogrel",
+      "action": "continued",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "naproxen",
+      "action": "continued",
+      "strength": 375,
+      "unit": "mg"
+    },
+    {
+      "drug": "acetaminophen",
+      "action": "continued",
+      "strength": 650,
+      "unit": "mg"
+    },
+    {
+      "drug": "tramadol",
+      "action": "continued",
+      "strength": 50,
+      "unit": "mg"
+    },
+    {
+      "drug": "simvastatin",
+      "action": "continued",
+      "strength": 10,
+      "unit": "mg"
+    },
+    {
+      "drug": "pantoprazole",
+      "action": "continued",
+      "strength": 40,
+      "unit": "mg"
+    },
+    {
+      "drug": "spironolactone",
+      "action": "continued",
+      "strength": 25,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "PCP",
+      "date": "2026-05-20"
+    }
+  ],
+  "pending_results": [
+    "TSH"
+  ],
+  "diagnoses": [
+    {
+      "name": "Hyponatremia",
+      "icd10": "E88.0"
+    },
+    {
+      "name": "Confusion",
+      "icd10": null
+    },
+    {
+      "name": "Depression",
+      "icd10": "296.0"
+    },
+    {
+      "name": "Anxiety disorder",
+      "icd10": "300.00"
+    },
+    {
+      "name": "Benign prostatic hyperplasia",
+      "icd10": "402.9"
+    },
+    {
+      "name": "Hypothyroidism",
+      "icd10": "E03.9"
+    },
+    {
+      "name": "Coronary artery disease",
+      "icd10": "I25.1"
+    },
+    {
+      "name": "Osteoarthritis",
+      "icd10": "M19.9"
+    },
+    {
+      "name": "Hyperlipidemia",
+      "icd10": "E78.5"
+    },
+    {
+      "name": "Gastroesophageal reflux disease",
+      "icd10": "433.9"
+    },
+    {
+      "name": "Chronic systolic heart failure",
+      "icd10": "I50.9"
+    }
+  ]
+}
+```

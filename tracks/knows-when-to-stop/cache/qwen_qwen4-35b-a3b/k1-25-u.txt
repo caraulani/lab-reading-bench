@@ -1,0 +1,1 @@
+{"unsure": true, "reason": "Hematocrit value is blank on the report"}

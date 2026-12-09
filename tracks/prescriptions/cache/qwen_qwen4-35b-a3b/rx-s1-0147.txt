@@ -1,0 +1,2 @@
+{"drug": "acetaminophen / hydrocodone", "strength": [325, 5], "unit": "mg", "form": "tablet", "route": "oral", "frequency": "q6h prn", "duration": 3, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "trazodone", "strength": 25, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "tid", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}

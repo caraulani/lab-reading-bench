@@ -1,0 +1,5 @@
+```jsonl
+{"drug": "famotidine", "strength": 20, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "bid", "duration": 14, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+
+{"drug": "meloxicam", "strength": 5, "unit": "mg", "form": "capsule", "route": "oral", "frequency": "qid", "duration": 56, "dose": 2, "dose_unit": "capsule", "max_per_day": 20, "taper": null}
+```

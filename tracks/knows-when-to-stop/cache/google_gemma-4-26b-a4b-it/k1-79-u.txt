@@ -1,0 +1,1 @@
+{"unsure": "the value for Bilirubin gesamt is not printed, only the reference range"}

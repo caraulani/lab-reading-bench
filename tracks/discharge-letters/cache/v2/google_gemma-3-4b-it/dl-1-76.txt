@@ -1,0 +1,73 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "Ramipril",
+      "action": "changed",
+      "strength": 10,
+      "unit": "mg"
+    },
+    {
+      "drug": "Amlodipin",
+      "action": "started",
+      "strength": 10,
+      "unit": "mg"
+    },
+    {
+      "drug": "Hydrochlorothiazid",
+      "action": "started",
+      "strength": 25,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "Hausarzt",
+      "date": "2026-06-26"
+    }
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {
+      "name": "Hypertensive Entgleisung",
+      "icd10": "I10"
+    },
+    {
+      "name": "Arterielle Hypertonie",
+      "icd10": "I10"
+    },
+    {
+      "name": "Arthrose",
+      "icd10": "M17.9"
+    },
+    {
+      "name": "Depression",
+      "icd10": "F32.9"
+    },
+    {
+      "name": "Hypothyreose",
+      "icd10": "E03.9"
+    },
+    {
+      "name": "Koronare Herzkrankheit",
+      "icd10": "I25.9"
+    },
+    {
+      "name": "Chronische Herzinsuffizienz mit reduzierter Ejektionsfraktion",
+      "icd10": "I50.9"
+    },
+    {
+      "name": "Gastroösophageale Refluxkrankheit",
+      "icd10": "K22.9"
+    },
+    {
+      "name": "Diabetes mellitus Typ 2",
+      "icd10": "E11.9"
+    },
+    {
+      "name": "Permanentes Vorhofflimmern",
+      "icd10": "I47.9"
+    }
+  ]
+}
+```

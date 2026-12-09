@@ -1,0 +1,7 @@
+```json
+{"drug": "levothyroxine", "strength": 175, "unit": "mcg", "form": "capsule", "route": "oral", "frequency": "daily", "duration": 28, "dose": 1, "dose_unit": "capsule", "max_per_day": null, "taper": null}
+
+{"drug": "prednisone", "strength": 5, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "daily", "duration": 12, "dose": 20, "dose_unit": "mg", "max_per_day": 20, "taper": {"first_mg": 20, "last_mg": 5}}
+
+{"drug": "lamotrigine", "strength": 300, "unit": "mg", "form": "extended-release tablet", "route": "oral", "frequency": "daily", "duration": 28, "dose": 1, "dose_unit": "tablet", "max_per_day": 1, "taper": null}
+```

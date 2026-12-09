@@ -1,0 +1,1 @@
+{"unsure": true, "reason": "The value for Vitamina B12 is provided (947,00) but the unit is not printed next to it."}

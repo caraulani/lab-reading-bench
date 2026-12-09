@@ -1,0 +1,63 @@
+{
+ "seed": 1,
+ "n": 150,
+ "rxnorm": "2026-12-09",
+ "lists": "2026-12-09",
+ "documents": 150,
+ "lines": 425,
+ "byType": {
+  "erx": 30,
+  "rx": 42,
+  "label": 27,
+  "medlist": 51
+ },
+ "byLocale": {
+  "UK": 45,
+  "EU": 30,
+  "US": 75
+ },
+ "byDifficulty": {
+  "Hard": 100,
+  "Standard": 20,
+  "Easy": 30
+ },
+ "byTypeAndDifficulty": {
+  "erx Hard": 22,
+  "rx Hard": 25,
+  "label Standard": 4,
+  "rx Easy": 7,
+  "medlist Hard": 37,
+  "medlist Easy": 10,
+  "rx Standard": 10,
+  "label Hard": 16,
+  "erx Standard": 2,
+  "erx Easy": 6,
+  "label Easy": 7,
+  "medlist Standard": 4
+ },
+ "hardLines": 315,
+ "hardSubsetLines": 194,
+ "byFeature": {
+  "look-alike": 79,
+  "ismp-designation": 104,
+  "handwritten": 41,
+  "sig-shorthand": 213,
+  "ismp-abbreviation": 132,
+  "combination": 27,
+  "salt-name": 17,
+  "uk-notation": 48,
+  "brand-only": 76,
+  "split-tablet": 20,
+  "decimal-comma": 21,
+  "concentration-per-volume": 23,
+  "liquid-dose-from-mg": 20,
+  "taper": 12,
+  "weekly-trap": 15,
+  "prn-max": 10,
+  "mcg-for-mg": 25
+ },
+ "lookAlikeLines": 79,
+ "drugs": 80,
+ "combinations": 27,
+ "tapers": 12
+}

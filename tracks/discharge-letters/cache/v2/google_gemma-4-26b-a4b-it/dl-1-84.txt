@@ -1,0 +1,151 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "atorvastatina",
+      "action": "stopped",
+      "strength": 80,
+      "unit": "mg"
+    },
+    {
+      "drug": "clonidina",
+      "action": "continued",
+      "strength": 0.1,
+      "unit": "mg"
+    },
+    {
+      "drug": "clonazepam",
+      "action": "continued",
+      "strength": 1,
+      "unit": "mg"
+    },
+    {
+      "drug": "hidralazina",
+      "action": "continued",
+      "strength": 25,
+      "unit": "mg"
+    },
+    {
+      "drug": "levotiroxina",
+      "action": "continued",
+      "strength": 100,
+      "unit": "mcg"
+    },
+    {
+      "drug": "glipizida",
+      "action": "continued",
+      "strength": 5,
+      "unit": "mg"
+    },
+    {
+      "drug": "metformina",
+      "action": "stopped",
+      "strength": 1000,
+      "unit": "mg"
+    },
+    {
+      "drug": "alopurinol",
+      "action": "continued",
+      "strength": 100,
+      "unit": "mg"
+    },
+    {
+      "drug": "potassium chloride",
+      "action": "continued",
+      "strength": 20,
+      "unit": "mmol"
+    },
+    {
+      "drug": "trazodona",
+      "action": "continued",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "paracetamol",
+      "action": "continued",
+      "strength": 325,
+      "unit": "mg"
+    },
+    {
+      "drug": "omeprazol",
+      "action": "continued",
+      "strength": 40,
+      "unit": "mg"
+    },
+    {
+      "drug": "tamsulosina",
+      "action": "continued",
+      "strength": 0.4,
+      "unit": "mg"
+    },
+    {
+      "drug": "ácido acetilsalicílico",
+      "action": "continued",
+      "strength": 75,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "médico de cabecera",
+      "date": "2026-05-12"
+    }
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {
+      "name": "Rabdomiólisis",
+      "icd10": null
+    },
+    {
+      "name": "Hiperlipidemia",
+      "icd10": null
+    },
+    {
+      "name": "Hipertensión arterial",
+      "icd10": null
+    },
+    {
+      "name": "Trastorno de pánico",
+      "icd10": null
+    },
+    {
+      "name": "Hipotiroidismo",
+      "icd10": null
+    },
+    {
+      "name": "Diabetes mellitus tipo 2",
+      "icd10": null
+    },
+    {
+      "name": "Gota",
+      "icd10": null
+    },
+    {
+      "name": "Hipopotasemia",
+      "icd10": null
+    },
+    {
+      "name": "Depresión",
+      "icd10": null
+    },
+    {
+      "name": "Artrosis",
+      "icd10": null
+    },
+    {
+      "name": "Enfermedad por reflujo gastroesofágico",
+      "icd10": null
+    },
+    {
+      "name": "Hiperplasia benigna de próstata",
+      "icd10": null
+    },
+    {
+      "name": "Cardiopatía isquémica",
+      "icd10": null
+    }
+  ]
+}
+```

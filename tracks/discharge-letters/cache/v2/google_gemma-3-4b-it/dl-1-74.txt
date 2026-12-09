@@ -1,0 +1,54 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "ciprofloxacin",
+      "action": "started",
+      "strength": 500,
+      "unit": "mg"
+    },
+    {
+      "drug": "levothyroxine",
+      "action": "continued",
+      "strength": 112,
+      "unit": "mcg"
+    },
+    {
+      "drug": "tramadol",
+      "action": "continued",
+      "strength": 100,
+      "unit": "mg"
+    },
+    {
+      "drug": "ibuprofen",
+      "action": "continued",
+      "strength": 800,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "primary care provider",
+      "date": "2026-07-25"
+    }
+  ],
+  "pending_results": [
+    "blood cultures",
+    "urine culture"
+  ],
+  "diagnoses": [
+    {
+      "name": "Acute pyelonephritis",
+      "icd10": "N30.9"
+    },
+    {
+      "name": "Hypothyroidism",
+      "icd10": "E03.9"
+    },
+    {
+      "name": "Osteoarthritis",
+      "icd10": "M19.9"
+    }
+  ]
+}
+```

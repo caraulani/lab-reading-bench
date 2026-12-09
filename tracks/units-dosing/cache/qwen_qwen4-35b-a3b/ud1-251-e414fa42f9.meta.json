@@ -1,0 +1,33 @@
+{
+ "requested": "qwen/qwen4-35b-a3b",
+ "prompt_sha256": "ba9d4fda143af834348bfd6110cbc528453e6c6dedf57ac410c8035225e7e6ad",
+ "item": "Label excerpt (Enoxaparin sodium injection (Sanofi-Aventis); DailyMed setid 20635579-c92d-4f6c-a332-1096d51002f2):\n\"The recommended dose of enoxaparin sodium is 1 mg/kg every 12 hours administered subcutaneously in patients with acute deep vein thrombosis without pulmonary embolism, who can be treated at home in an outpatient setting. The recommended dose of enoxaparin sodium is 1 mg/kg every 12 hours administered subcutaneously or 1.5 mg/kg once a day administered subcutaneously at the same time every day for inpatient (hospital) treatment of patients with acute deep vein thrombosis with pulmonary embolism or patients with acute deep vein thrombosis without pulmonary embolism (who are not candidates for outpatient treatment).\"\n\nPatient: 86 kg, inpatient treatment of acute deep vein thrombosis with pulmonary embolism. The prescriber chooses the once-a-day regimen. Stock: 150 mg/ml.\nHow many ml is each injection?",
+ "id": "gen-1796800074-EqFiaVThYTxGc8Z5VayT",
+ "model": "qwen/qwen4-35b-a3b",
+ "provider": "Makora",
+ "created": 1796800074,
+ "usage": {
+  "prompt_tokens": 445,
+  "completion_tokens": 111,
+  "total_tokens": 556,
+  "cost": 0.00006555,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00006555,
+   "upstream_inference_prompt_cost": 0.0000267,
+   "upstream_inference_completions_cost": 0.00003885
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 93,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "saved": "2026-12-09T07:07:55.798Z"
+}

@@ -1,0 +1,1 @@
+{"unsure": true, "reason": "MCHC is listed twice with conflicting values (56.1 and 84.1), so the report does not give one clear result"}

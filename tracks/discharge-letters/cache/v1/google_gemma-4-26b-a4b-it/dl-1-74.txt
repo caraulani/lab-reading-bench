@@ -1,0 +1,55 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "potassium chloride",
+      "action": "stopped",
+      "strength": 20,
+      "unit": "mEq"
+    },
+    {
+      "drug": "lisinopril",
+      "action": "stopped",
+      "strength": 10,
+      "unit": "mg"
+    },
+    {
+      "drug": "amlodipine",
+      "action": "continued",
+      "strength": 10,
+      "unit": "mg"
+    },
+    {
+      "drug": "naproxen",
+      "action": "continued",
+      "strength": 500,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "GP",
+      "date": "2026-12-17"
+    }
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {
+      "name": "Hyperkalaemia",
+      "icd10": null
+    },
+    {
+      "name": "Hypokalaemia",
+      "icd10": null
+    },
+    {
+      "name": "Hypertension",
+      "icd10": null
+    },
+    {
+      "name": "Osteoarthritis",
+      "icd10": null
+    }
+  ]
+}
+```

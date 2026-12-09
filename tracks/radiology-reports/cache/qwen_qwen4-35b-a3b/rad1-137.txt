@@ -1,0 +1,1 @@
+{"answers":{"q1":"yes","q2":"right","q3":9,"q4":3,"q5":"yes","q6":[3,6],"q7":"yes","q8":"right","q9":28,"q10":"yes","q11":6,"q12":"yes","q13":"conflicting","q14":9,"q15":"yes","q16":null,"q17":"yes","q18":"right","q19":42,"q20":2,"q21":"right","q22":"no","q23":"yes","q24":"no","q25":"no","q26":"yes"}}

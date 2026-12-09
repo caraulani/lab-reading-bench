@@ -1,0 +1,1 @@
+{"unsure": true, "reason": "FERRITINA is printed twice with different values (27,0 and 22,8 ng/mL), so the report does not give a single clear result"}

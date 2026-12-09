@@ -1,0 +1,1 @@
+{"unsure": true, "reason": "GGT line has no result value printed"}

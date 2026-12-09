@@ -1,0 +1,6 @@
+{"drug": "fluticasone", "strength": 0.0275, "unit": "mg/actuation", "form": "nasal spray", "route": "nasal", "frequency": "daily", "duration": null, "dose": 1, "dose_unit": "spray", "max_per_day": null, "taper": null}
+{"drug": "clonazepam", "strength": 500, "unit": "mcg", "form": "tablet", "route": "oral", "frequency": "daily", "duration": 30, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "gabapentin", "strength": 100, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "daily", "duration": null, "dose": 2, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "prednisolone", "strength": 5, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "daily", "duration": 20, "dose": 50, "dose_unit": "tablet", "max_per_day": null, "taper": {"first_mg": 50, "last_mg": 5}}
+{"drug": "alprazolam", "strength": 500, "unit": "mcg", "form": "tablet", "route": "oral", "frequency": "bid", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "apixaban", "strength": 2.5, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "qhs", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}

@@ -1,0 +1,1 @@
+{"unsure": true, "reason": "The report does not contain information about medications or dosages."}

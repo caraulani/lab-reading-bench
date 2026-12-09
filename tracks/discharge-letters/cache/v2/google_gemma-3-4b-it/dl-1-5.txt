@@ -1,0 +1,49 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "spironolactone",
+      "action": "held",
+      "strength": null,
+      "unit": null
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "GP",
+      "date": "2026-05-12"
+    }
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {
+      "name": "Hyperkalaemia",
+      "icd10": null
+    },
+    {
+      "name": "Heart failure with reduced ejection fraction",
+      "icd10": "I50.9"
+    },
+    {
+      "name": "Osteoarthritis",
+      "icd10": "M19.9"
+    },
+    {
+      "name": "Depression",
+      "icd10": "F32.9"
+    },
+    {
+      "name": "Panic disorder",
+      "icd10": "F41.1"
+    },
+    {
+      "name": "Gastro-oesophageal reflux disease",
+      "icd10": "K25.9"
+    },
+    {
+      "name": "Type 2 diabetes",
+      "icd10": "E11.9"
+    }
+  ]
+}
+```

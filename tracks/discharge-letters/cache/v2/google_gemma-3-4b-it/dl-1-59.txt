@@ -1,0 +1,151 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "spironolactone",
+      "action": "changed",
+      "strength": 25,
+      "unit": "mg"
+    },
+    {
+      "drug": "losartan",
+      "action": "stopped",
+      "strength": null,
+      "unit": null
+    },
+    {
+      "drug": "cloNIDine",
+      "action": "continued",
+      "strength": null,
+      "unit": null
+    },
+    {
+      "drug": "clonazePAM",
+      "action": "continued",
+      "strength": null,
+      "unit": null
+    },
+    {
+      "drug": "levothyroxine",
+      "action": "continued",
+      "strength": 100,
+      "unit": "mcg"
+    },
+    {
+      "drug": "naproxen",
+      "action": "continued",
+      "strength": 375,
+      "unit": "mg"
+    },
+    {
+      "drug": "traMADol",
+      "action": "continued",
+      "strength": 50,
+      "unit": "mg"
+    },
+    {
+      "drug": "acetaminophen",
+      "action": "continued",
+      "strength": 325,
+      "unit": "mg"
+    },
+    {
+      "drug": "atorvastatin",
+      "action": "continued",
+      "strength": 80,
+      "unit": "mg"
+    },
+    {
+      "drug": "aspirin",
+      "action": "continued",
+      "strength": 81,
+      "unit": "mg"
+    },
+    {
+      "drug": "omeprazole",
+      "action": "continued",
+      "strength": 20,
+      "unit": "mg"
+    },
+    {
+      "drug": "potassium chloride",
+      "action": "continued",
+      "strength": 20,
+      "unit": "mEq"
+    },
+    {
+      "drug": "tamsulosin",
+      "action": "continued",
+      "strength": 0.4,
+      "unit": "mg"
+    },
+    {
+      "drug": "allopurinol",
+      "action": "continued",
+      "strength": 100,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "primary care physician",
+      "date": "2026-09-07"
+    }
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {
+      "name": "Hyperkalemia",
+      "icd10": "E87.2"
+    },
+    {
+      "name": "Hypertension",
+      "icd10": "I10"
+    },
+    {
+      "name": "Chronic systolic heart failure",
+      "icd10": "I50.9"
+    },
+    {
+      "name": "Panic disorder",
+      "icd10": "F41.9"
+    },
+    {
+      "name": "Hypothyroidism",
+      "icd10": "E03.9"
+    },
+    {
+      "name": "Osteoarthritis",
+      "icd10": "M19.9"
+    },
+    {
+      "name": "Hyperlipidemia",
+      "icd10": "E78.5"
+    },
+    {
+      "name": "Coronary artery disease",
+      "icd10": "I25.9"
+    },
+    {
+      "name": "Chronic atrial fibrillation",
+      "icd10": "I48.9"
+    },
+    {
+      "name": "Gastroesophageal reflux disease",
+      "icd10": "K25.9"
+    },
+    {
+      "name": "Hypokalemia",
+      "icd10": "E87.3"
+    },
+    {
+      "name": "Benign prostatic hyperplasia",
+      "icd10": "G01.8"
+    },
+    {
+      "name": "Chronic gout",
+      "icd10": "M17.9"
+    }
+  ]
+}
+```

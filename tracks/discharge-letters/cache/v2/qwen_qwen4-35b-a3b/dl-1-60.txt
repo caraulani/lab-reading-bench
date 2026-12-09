@@ -1,0 +1,34 @@
+{
+  "medication_changes": [
+    {"drug": "Furosemid", "action": "changed", "strength": 80, "unit": "mg"},
+    {"drug": "Spironolacton", "action": "started", "strength": 25, "unit": "mg"},
+    {"drug": "Carvedilol", "action": "started", "strength": 25, "unit": "mg"},
+    {"drug": "Clonidin", "action": "continued", "strength": 0.2, "unit": "mg"},
+    {"drug": "Clonazepam", "action": "continued", "strength": 1, "unit": "mg"},
+    {"drug": "Amlodipin", "action": "continued", "strength": 5, "unit": "mg"},
+    {"drug": "Clopidogrel", "action": "continued", "strength": 75, "unit": "mg"},
+    {"drug": "Warfarin", "action": "continued", "strength": 4, "unit": "mg"},
+    {"drug": "Trazodon", "action": "continued", "strength": 50, "unit": "mg"},
+    {"drug": "Levothyroxin", "action": "continued", "strength": 100, "unit": "mcg"},
+    {"drug": "Kaliumchlorid", "action": "continued", "strength": 20, "unit": "mmol"},
+    {"drug": "Atorvastatin", "action": "continued", "strength": 40, "unit": "mg"}
+  ],
+  "follow_ups": [
+    {"with": "Kardiologie", "date": "2026-02-06"},
+    {"with": "Hausarzt", "date": "2026-02-13"}
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {"name": "Dyspnoea (reason for admission)", "icd10": null},
+    {"name": "Acute decompensated chronic heart failure with reduced ejection fraction", "icd10": null},
+    {"name": "Chronic heart failure with reduced ejection fraction", "icd10": null},
+    {"name": "Arterial hypertension", "icd10": null},
+    {"name": "Panic disorder", "icd10": null},
+    {"name": "Coronary artery disease", "icd10": null},
+    {"name": "Permanent atrial fibrillation", "icd10": null},
+    {"name": "Depression", "icd10": null},
+    {"name": "Hypothyroidism", "icd10": null},
+    {"name": "Hypokalaemia", "icd10": null},
+    {"name": "Hyperlipidaemia", "icd10": null}
+  ]
+}

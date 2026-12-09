@@ -1,0 +1,3 @@
+```json
+{"value": 25.6, "unit": "hours"}
+```

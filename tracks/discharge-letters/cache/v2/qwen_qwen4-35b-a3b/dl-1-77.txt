@@ -1,0 +1,30 @@
+```json
+{
+  "medication_changes": [
+    {"drug": "Ciprofloxacin", "action": "started", "strength": 500, "unit": "mg"},
+    {"drug": "Naproxen", "action": "continued", "strength": 250, "unit": "mg"},
+    {"drug": "Tramadol", "action": "continued", "strength": 100, "unit": "mg"},
+    {"drug": "Hydroxyzin", "action": "continued", "strength": 50, "unit": "mg"},
+    {"drug": "Levothyroxin", "action": "continued", "strength": 112, "unit": "mcg"},
+    {"drug": "Allopurinol", "action": "continued", "strength": 100, "unit": "mg"},
+    {"drug": "Warfarin", "action": "continued", "strength": 5, "unit": "mg"},
+    {"drug": "Digoxin", "action": "continued", "strength": 0.125, "unit": "mg"}
+  ],
+  "follow_ups": [
+    {"with": "Hausarztpraxis (general practitioner)", "date": "2026-06-16"}
+  ],
+  "pending_results": [
+    "Blood cultures (Blutkulturen) – result still outstanding at discharge",
+    "Urine culture (Urinkultur) – result not yet available"
+  ],
+  "diagnoses": [
+    {"name": "Fever (reason for admission)", "icd10": null},
+    {"name": "Acute pyelonephritis", "icd10": null},
+    {"name": "Arthrosis", "icd10": null},
+    {"name": "Anxiety disorder", "icd10": null},
+    {"name": "Hypothyroidism", "icd10": null},
+    {"name": "Gout", "icd10": null},
+    {"name": "Permanent atrial fibrillation", "icd10": null}
+  ]
+}
+```

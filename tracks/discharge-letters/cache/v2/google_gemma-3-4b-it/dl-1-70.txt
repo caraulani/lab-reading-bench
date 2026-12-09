@@ -1,0 +1,55 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "Nitrofurantoin",
+      "action": "started",
+      "strength": 100,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "Hausarzt",
+      "date": "2026-01-29"
+    }
+  ],
+  "pending_results": [
+    "Blutkulturen"
+  ],
+  "diagnoses": [
+    {
+      "name": "Harnwegsinfekt",
+      "icd10": "N30.0"
+    },
+    {
+      "name": "Diabetes mellitus Typ 2",
+      "icd10": "E11.9"
+    },
+    {
+      "name": "Hypothyreose",
+      "icd10": "E03.9"
+    },
+    {
+      "name": "Gicht",
+      "icd10": "M79.7"
+    },
+    {
+      "name": "Koronare Herzkrankheit",
+      "icd10": "I25.9"
+    },
+    {
+      "name": "Panikstörung",
+      "icd10": "F41.1"
+    },
+    {
+      "name": "Gastroösophageale Refluxkrankheit",
+      "icd10": "K25.9"
+    },
+    {
+      "name": "Hypokaliämie",
+      "icd10": "E78.0"
+    }
+  ]
+}
+```

@@ -1,0 +1,1 @@
+{"unsure": true, "reason": "GGT result value is illegible/redacted on the report"}

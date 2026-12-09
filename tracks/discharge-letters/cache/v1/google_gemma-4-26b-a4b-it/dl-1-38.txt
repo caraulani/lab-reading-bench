@@ -1,0 +1,58 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "acetaminophen",
+      "action": "continued",
+      "strength": 325,
+      "unit": "mg"
+    },
+    {
+      "drug": "potassium chloride",
+      "action": "continued",
+      "strength": 20,
+      "unit": "mEq"
+    },
+    {
+      "drug": "amoxicillin",
+      "action": "started",
+      "strength": 500,
+      "unit": "mg"
+    },
+    {
+      "drug": "doxycycline",
+      "action": "started",
+      "strength": 100,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "PCP",
+      "date": "2026-11-25"
+    }
+  ],
+  "pending_results": [
+    "sputum culture",
+    "Legionella urinary antigen"
+  ],
+  "diagnoses": [
+    {
+      "name": "Fever",
+      "icd10": null
+    },
+    {
+      "name": "Community-acquired pneumonia",
+      "icd10": null
+    },
+    {
+      "name": "Osteoarthritis",
+      "icd10": null
+    },
+    {
+      "name": "Hypokalemia",
+      "icd10": null
+    }
+  ]
+}
+```

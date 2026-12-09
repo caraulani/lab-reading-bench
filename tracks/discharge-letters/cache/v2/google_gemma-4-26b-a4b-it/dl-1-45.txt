@@ -1,0 +1,111 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "carvedilol",
+      "action": "held",
+      "strength": 6.25,
+      "unit": "mg"
+    },
+    {
+      "drug": "amlodipine",
+      "action": "changed",
+      "strength": 2.5,
+      "unit": "mg"
+    },
+    {
+      "drug": "furosemide",
+      "action": "changed",
+      "strength": 20,
+      "unit": "mg"
+    },
+    {
+      "drug": "losartan",
+      "action": "continued",
+      "strength": 100,
+      "unit": "mg"
+    },
+    {
+      "drug": "sertraline",
+      "action": "continued",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "Plavix",
+      "action": "continued",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "Klor-Con",
+      "action": "continued",
+      "strength": 20,
+      "unit": "mEq"
+    },
+    {
+      "drug": "pantoprazole",
+      "action": "continued",
+      "strength": 40,
+      "unit": "mg"
+    },
+    {
+      "drug": "HCTZ",
+      "action": "continued",
+      "strength": 12.5,
+      "unit": "mg"
+    },
+    {
+      "drug": "allopurinol",
+      "action": "stopped",
+      "strength": 200,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "primary care provider",
+      "date": "2026-04-15"
+    }
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {
+      "name": "Syncope",
+      "icd10": "R55"
+    },
+    {
+      "name": "Hypotension",
+      "icd10": "I95.9"
+    },
+    {
+      "name": "Chronic systolic heart failure",
+      "icd10": "I50.22"
+    },
+    {
+      "name": "Hypertension",
+      "icd10": "I10"
+    },
+    {
+      "name": "Depression",
+      "icd10": "F32.A"
+    },
+    {
+      "name": "Chronic gout",
+      "icd10": "M1A.9XX0"
+    },
+    {
+      "name": "Coronary artery disease",
+      "icd10": "I25.10"
+    },
+    {
+      "name": "Hypokalemia",
+      "icd10": "E87.6"
+    },
+    {
+      "name": "Gastroesophageal reflux disease",
+      "icd10": "K21.9"
+    }
+  ]
+}
+```

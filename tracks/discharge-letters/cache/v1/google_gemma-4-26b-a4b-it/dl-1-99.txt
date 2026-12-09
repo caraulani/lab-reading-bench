@@ -1,0 +1,74 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "amoxicillin",
+      "action": "started",
+      "strength": 500,
+      "unit": "mg"
+    },
+    {
+      "drug": "doxycycline",
+      "action": "started",
+      "strength": 100,
+      "unit": "mg"
+    },
+    {
+      "drug": "ibuprofen",
+      "action": "continued",
+      "strength": 800,
+      "unit": "mg"
+    },
+    {
+      "drug": "potassium chloride",
+      "action": "stopped",
+      "strength": 20,
+      "unit": "mEq"
+    },
+    {
+      "drug": "sertraline",
+      "action": "continued",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "furosemide",
+      "action": "continued",
+      "strength": 80,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "GP",
+      "date": "2026-05-04"
+    }
+  ],
+  "pending_results": [
+    "blood cultures",
+    "sputum culture"
+  ],
+  "diagnoses": [
+    {
+      "name": "Community-acquired pneumonia",
+      "icd10": null
+    },
+    {
+      "name": "Osteoarthritis",
+      "icd10": null
+    },
+    {
+      "name": "Hypokalaemia",
+      "icd10": null
+    },
+    {
+      "name": "Depression",
+      "icd10": null
+    },
+    {
+      "name": "Heart failure with reduced ejection fraction",
+      "icd10": null
+    }
+  ]
+}
+```

@@ -1,0 +1,30 @@
+{
+  "medication_changes": [
+    {"drug": "Warfarin", "action": "held", "strength": 3, "unit": "mg"},
+    {"drug": "Digoxin", "action": "stopped", "strength": 0.125, "unit": "mg"},
+    {"drug": "Losartan", "action": "continued", "strength": 50, "unit": "mg"},
+    {"drug": "Amlodipin", "action": "continued", "strength": 10, "unit": "mg"},
+    {"drug": "Tamsulosin", "action": "continued", "strength": 0.4, "unit": "mg"},
+    {"drug": "Levothyroxin", "action": "continued", "strength": 100, "unit": "mcg"},
+    {"drug": "Clonazepam", "action": "continued", "strength": 2, "unit": "mg"},
+    {"drug": "Simvastatin", "action": "continued", "strength": 40, "unit": "mg"},
+    {"drug": "Omeprazol", "action": "started", "strength": 40, "unit": "mg"}
+  ],
+  "follow_ups": [
+    {"with": "Gastroenterologie", "date": "2026-11-16"},
+    {"with": "Hausarztpraxis (hausärztliche Kontrolle)", "date": "2026-11-27"}
+  ],
+  "pending_results": [
+    "Histologie der Magenbiopsie"
+  ],
+  "diagnoses": [
+    {"name": "Meläna (Aufnahmeanlass)", "icd10": null},
+    {"name": "Blutendes Magenulkus", "icd10": null},
+    {"name": "Permanentes Vorhofflimmern", "icd10": null},
+    {"name": "Arterielle Hypertonie", "icd10": null},
+    {"name": "Benigne Prostatahyperplasie", "icd10": null},
+    {"name": "Hypothyreose", "icd10": null},
+    {"name": "Panikstörung", "icd10": null},
+    {"name": "Hyperlipidämie", "icd10": null}
+  ]
+}

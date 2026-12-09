@@ -1,0 +1,110 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "ciprofloxacino",
+      "action": "started",
+      "strength": 500,
+      "unit": "mg"
+    },
+    {
+      "drug": "hidralazina",
+      "action": "continued",
+      "strength": 25,
+      "unit": "mg"
+    },
+    {
+      "drug": "hidroxizina",
+      "action": "continued",
+      "strength": 10,
+      "unit": "mg"
+    },
+    {
+      "drug": "metoprolol",
+      "action": "continued",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "metformina",
+      "action": "continued",
+      "strength": 750,
+      "unit": "mg"
+    },
+    {
+      "drug": "glibenclamida",
+      "action": "stopped",
+      "strength": 2.5,
+      "unit": "mg"
+    },
+    {
+      "drug": "pantoprazol",
+      "action": "continued",
+      "strength": 40,
+      "unit": "mg"
+    },
+    {
+      "drug": "potassium chloride",
+      "action": "continued",
+      "strength": 10,
+      "unit": "mmol"
+    },
+    {
+      "drug": "ácido acetilsalicílico",
+      "action": "continued",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "levotiroxina",
+      "action": "continued",
+      "strength": 100,
+      "unit": "mcg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "Atención Primaria",
+      "date": "2026-02-02"
+    }
+  ],
+  "pending_results": [
+    "hemocultivos",
+    "urocultivo"
+  ],
+  "diagnoses": [
+    {
+      "name": "Pielonefritis aguda",
+      "icd10": null
+    },
+    {
+      "name": "Hipertensión arterial",
+      "icd10": null
+    },
+    {
+      "name": "Trastorno de ansiedad",
+      "icd10": null
+    },
+    {
+      "name": "Diabetes mellitus tipo 2",
+      "icd10": null
+    },
+    {
+      "name": "Enfermedad por reflujo gastroesofágico",
+      "icd10": null
+    },
+    {
+      "name": "Hipopotasemia",
+      "icd10": null
+    },
+    {
+      "name": "Cardiopatía isquémica",
+      "icd10": null
+    },
+    {
+      "name": "Hipotiroidismo",
+      "icd10": null
+    }
+  ]
+}
+```

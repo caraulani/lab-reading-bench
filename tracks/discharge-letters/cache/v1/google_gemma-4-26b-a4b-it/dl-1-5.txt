@@ -1,0 +1,63 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "losartan",
+      "action": "held",
+      "strength": 25,
+      "unit": "mg"
+    },
+    {
+      "drug": "potassium chloride",
+      "action": "stopped",
+      "strength": 20,
+      "unit": "mEq"
+    },
+    {
+      "drug": "metformin",
+      "action": "continued",
+      "strength": 750,
+      "unit": "mg"
+    },
+    {
+      "drug": "ibuprofen",
+      "action": "continued",
+      "strength": 600,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "primary care physician",
+      "date": "2026-03-04"
+    }
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {
+      "name": "Weakness",
+      "icd10": "R53.1"
+    },
+    {
+      "name": "Hyperkalemia",
+      "icd10": "E87.5"
+    },
+    {
+      "name": "Hypertension",
+      "icd10": "I10"
+    },
+    {
+      "name": "Hypokalemia",
+      "icd10": "E87.6"
+    },
+    {
+      "name": "Type 2 diabetes mellitus",
+      "icd10": "E11.9"
+    },
+    {
+      "name": "Osteoarthritis",
+      "icd10": "M19.90"
+    }
+  ]
+}
+```

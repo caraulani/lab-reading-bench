@@ -1,0 +1,147 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "ibuprofeno",
+      "action": "stopped",
+      "strength": 400,
+      "unit": "mg"
+    },
+    {
+      "drug": "losartán",
+      "action": "held",
+      "strength": 50,
+      "unit": "mg"
+    },
+    {
+      "drug": "metformina",
+      "action": "changed",
+      "strength": 500,
+      "unit": "mg"
+    },
+    {
+      "drug": "glibenclamida",
+      "action": "continued",
+      "strength": 5,
+      "unit": "mg"
+    },
+    {
+      "drug": "clopidogrel",
+      "action": "continued",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "ácido acetilsalicílico",
+      "action": "continued",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "amlodipino",
+      "action": "continued",
+      "strength": 10,
+      "unit": "mg"
+    },
+    {
+      "drug": "digoxina",
+      "action": "continued",
+      "strength": 0.125,
+      "unit": "mg"
+    },
+    {
+      "drug": "hidroxizina",
+      "action": "continued",
+      "strength": 25,
+      "unit": "mg"
+    },
+    {
+      "drug": "simvastatina",
+      "action": "continued",
+      "strength": 20,
+      "unit": "mg"
+    },
+    {
+      "drug": "levotiroxina",
+      "action": "continued",
+      "strength": 125,
+      "unit": "mcg"
+    },
+    {
+      "drug": "omeprazol",
+      "action": "continued",
+      "strength": 20,
+      "unit": "mg"
+    },
+    {
+      "drug": "sertralina",
+      "action": "continued",
+      "strength": 150,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "Nefrología",
+      "date": "2026-08-08"
+    },
+    {
+      "with": "Atención Primaria",
+      "date": "2026-07-27"
+    }
+  ],
+  "pending_results": [
+    "ecografía renal"
+  ],
+  "diagnoses": [
+    {
+      "name": "Deshidratación",
+      "icd10": null
+    },
+    {
+      "name": "Fracaso renal agudo",
+      "icd10": null
+    },
+    {
+      "name": "Artrosis",
+      "icd10": null
+    },
+    {
+      "name": "Hipertensión arterial",
+      "icd10": null
+    },
+    {
+      "name": "Diabetes mellitus tipo 2",
+      "icd10": null
+    },
+    {
+      "name": "Cardiopatía isquémica",
+      "icd10": null
+    },
+    {
+      "name": "Fibrilación auricular permanente",
+      "icd10": null
+    },
+    {
+      "name": "Trastorno de ansiedad",
+      "icd10": null
+    },
+    {
+      "name": "Hiperlipidemia",
+      "icd10": null
+    },
+    {
+      "name": "Hipotiroidismo",
+      "icd10": null
+    },
+    {
+      "name": "Enfermedad por reflujo gastroesofágico",
+      "icd10": null
+    },
+    {
+      "name": "Depresión",
+      "icd10": null
+    }
+  ]
+}
+```

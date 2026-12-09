@@ -1,0 +1,5 @@
+```json
+{"drug": "insulin", "strength": 900, "unit": "units/3 mL", "form": "prefilled pen", "route": "subcutaneous", "frequency": "qhs", "duration": 5, "dose": 24, "dose_unit": "units", "max_per_day": null, "taper": null}
+
+{"drug": "latanoprost", "strength": 50, "unit": "mcg/mL", "form": "eye drops", "route": "ophthalmic", "frequency": "qhs", "duration": null, "dose": 1, "dose_unit": "drop", "max_per_day": null, "taper": null}
+```

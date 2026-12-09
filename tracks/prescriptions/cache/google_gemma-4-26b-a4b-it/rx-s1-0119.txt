@@ -1,0 +1,4 @@
+{"drug": "losartan", "strength": 25, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "bid", "duration": null, "dose": 2, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "glyburide", "strength": 2.5, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "qid", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "timolol", "strength": 5, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "bid", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "insulin glargine", "strength": 300, "unit": "units/mL", "form": "pen injector", "route": "subcutaneous", "frequency": "qhs", "duration": null, "dose": 20, "dose_unit": "units", "max_per_day": null, "taper": null}

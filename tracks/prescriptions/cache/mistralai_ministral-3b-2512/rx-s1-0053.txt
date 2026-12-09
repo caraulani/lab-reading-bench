@@ -1,0 +1,7 @@
+```json
+{"drug": "buspirone", "strength": 2.5, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "daily", "duration": 90, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+
+{"drug": "prednisone", "strength": 5, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "daily", "duration": null, "dose": 50, "dose_unit": "mg", "max_per_day": null, "taper": {"first_mg": 50, "last_mg": 10}}
+
+{"drug": "bupropion", "strength": 75, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "daily", "duration": 14, "dose": 0.5, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+```

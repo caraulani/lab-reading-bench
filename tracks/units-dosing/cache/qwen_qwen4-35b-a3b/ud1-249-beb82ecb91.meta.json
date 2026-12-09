@@ -1,0 +1,33 @@
+{
+ "requested": "qwen/qwen4-35b-a3b",
+ "prompt_sha256": "ba9d4fda143af834348bfd6110cbc528453e6c6dedf57ac410c8035225e7e6ad",
+ "item": "Label excerpt (Acyclovir Sodium Injection 50 mg/mL (AuroMedics); DailyMed setid d3ab226c-677d-4cb7-85cb-1c2e5012f40d):\n\"HERPES SIMPLEX INFECTIONS MUCOSAL AND CUTANEOUS HERPES SIMPLEX (HSV-1 AND HSV-2) INFECTIONS IN IMMUNOCOMPROMISED PATIENTS Adults and Adolescents (12 years of age and older) 5 mg/kg infused at a constant rate over 1 hour, every 8 hours for 7 days. Pediatrics (Under 12 years of age) 10 mg/kg infused at a constant rate over 1 hour, every 8 hours for 7 days. SEVERE INITIAL CLINICAL EPISODES OF HERPES GENITALIS Adults and Adolescents (12 years of age and older) 5 mg/kg infused at a constant rate over 1 hour, every 8 hours for 5 days. HERPES SIMPLEX ENCEPHALITIS Adults and Adolescents (12 years of age and older) 10 mg/kg infused at a constant rate over 1 hour, every 8 hours for 10 days. Pediatrics (3 months to 12 years of age) 20 mg/kg infused at a constant rate over 1 hour, every 8 hours for 10 days. [...] Table 5: Dosage Adjustments for Patients with Renal Impairment Creatinine Clearance(mL/min/1.73 m2) Percent of Recommended Dose Dosing Interval (hours) >50 100% 8 25 to 50 100% 12 10 to 25 100% 24 0 to 10 50% 24\"\n\nPatient: adult, immunocompromised, mucosal and cutaneous herpes simplex, 83 kg, creatinine clearance 18 mL/min/1.73 m2.\nWhat is each dose in mg?",
+ "id": "gen-1796800074-BdENSkTCZS4vVoG4Ra1P",
+ "model": "qwen/qwen4-35b-a3b",
+ "provider": "Venice",
+ "created": 1796800074,
+ "usage": {
+  "prompt_tokens": 656,
+  "completion_tokens": 67,
+  "total_tokens": 723,
+  "cost": 0.00004634,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00004634,
+   "upstream_inference_prompt_cost": 0.00002624,
+   "upstream_inference_completions_cost": 0.0000201
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 51,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "saved": "2026-12-09T07:07:56.066Z"
+}

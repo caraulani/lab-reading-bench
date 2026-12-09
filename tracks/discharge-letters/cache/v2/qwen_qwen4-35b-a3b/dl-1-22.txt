@@ -1,0 +1,34 @@
+```json
+{
+  "medication_changes": [
+    {"drug": "ciprofloxacino", "action": "started", "strength": 500, "unit": "mg"},
+    {"drug": "hidralazina", "action": "continued", "strength": 25, "unit": "mg"},
+    {"drug": "hidroxizina", "action": "continued", "strength": 10, "unit": "mg"},
+    {"drug": "metoprolol", "action": "continued", "strength": 75, "unit": "mg"},
+    {"drug": "metformina", "action": "continued", "strength": 750, "unit": "mg"},
+    {"drug": "glibenclamida", "action": "stopped", "strength": 2.5, "unit": "mg"},
+    {"drug": "pantoprazol", "action": "continued", "strength": 40, "unit": "mg"},
+    {"drug": "potassium chloride", "action": "continued", "strength": 10, "unit": "mmol"},
+    {"drug": "ácido acetilsalicílico", "action": "continued", "strength": 75, "unit": "mg"},
+    {"drug": "levotiroxina", "action": "continued", "strength": 100, "unit": "mcg"}
+  ],
+  "follow_ups": [
+    {"with": "Atención Primaria", "date": "2026-02-02"}
+  ],
+  "pending_results": [
+    "Blood cultures (hemocultivos)",
+    "Urine culture (urocultivo)"
+  ],
+  "diagnoses": [
+    {"name": "Fever (reason for admission)", "icd10": null},
+    {"name": "Acute pyelonephritis", "icd10": null},
+    {"name": "Essential hypertension", "icd10": null},
+    {"name": "Anxiety disorder", "icd10": null},
+    {"name": "Type 2 diabetes mellitus", "icd10": null},
+    {"name": "Gastro-oesophageal reflux disease", "icd10": null},
+    {"name": "Hypokalaemia", "icd10": null},
+    {"name": "Ischaemic heart disease", "icd10": null},
+    {"name": "Hypothyroidism", "icd10": null}
+  ]
+}
+```

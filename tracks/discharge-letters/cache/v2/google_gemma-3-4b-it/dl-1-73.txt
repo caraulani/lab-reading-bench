@@ -1,0 +1,239 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "Eliquis",
+      "action": "started",
+      "strength": 5,
+      "unit": "mg"
+    },
+    {
+      "drug": "carvedilol",
+      "action": "continued",
+      "strength": 25,
+      "unit": "mg"
+    },
+    {
+      "drug": "furosemide",
+      "action": "continued",
+      "strength": 40,
+      "unit": "mg"
+    },
+    {
+      "drug": "spironolactone",
+      "action": "continued",
+      "strength": 50,
+      "unit": "mg"
+    },
+    {
+      "drug": "Glucophage (metformin)",
+      "action": "continued",
+      "strength": 750,
+      "unit": "mg"
+    },
+    {
+      "drug": "glipizide",
+      "action": "continued",
+      "strength": 5,
+      "unit": "mg"
+    },
+    {
+      "drug": "hydralazine",
+      "action": "continued",
+      "strength": 50,
+      "unit": "mg"
+    },
+    {
+      "drug": "levothyroxine",
+      "action": "continued",
+      "strength": 100,
+      "unit": "mcg"
+    },
+    {
+      "drug": "clonazepam",
+      "action": "continued",
+      "strength": 1,
+      "unit": "mg"
+    },
+    {
+      "drug": "sertraline",
+      "action": "continued",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "simvastatin",
+      "action": "continued",
+      "strength": 40,
+      "unit": "mg"
+    },
+    {
+      "drug": "naproxen",
+      "action": "continued",
+      "strength": 250,
+      "unit": "mg"
+    },
+    {
+      "drug": "pantoprazole",
+      "action": "continued",
+      "strength": 20,
+      "unit": "mg"
+    },
+    {
+      "drug": "aspirin",
+      "action": "continued",
+      "strength": 81,
+      "unit": "mg"
+    },
+    {
+      "drug": "clopidogrel",
+      "action": "continued",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "carvedilol",
+      "action": "stopped",
+      "strength": 25,
+      "unit": "mg"
+    },
+    {
+      "drug": "furosemide",
+      "action": "stopped",
+      "strength": 40,
+      "unit": "mg"
+    },
+    {
+      "drug": "spironolactone",
+      "action": "stopped",
+      "strength": 50,
+      "unit": "mg"
+    },
+    {
+      "drug": "Glucophage",
+      "action": "stopped",
+      "strength": 750,
+      "unit": "mg"
+    },
+    {
+      "drug": "glipizide",
+      "action": "stopped",
+      "strength": 5,
+      "unit": "mg"
+    },
+    {
+      "drug": "hydralazine",
+      "action": "stopped",
+      "strength": 50,
+      "unit": "mg"
+    },
+    {
+      "drug": "levothyroxine",
+      "action": "stopped",
+      "strength": 100,
+      "unit": "mcg"
+    },
+    {
+      "drug": "clonazepam",
+      "action": "stopped",
+      "strength": 1,
+      "unit": "mg"
+    },
+    {
+      "drug": "sertraline",
+      "action": "stopped",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "simvastatin",
+      "action": "stopped",
+      "strength": 40,
+      "unit": "mg"
+    },
+    {
+      "drug": "naproxen",
+      "action": "stopped",
+      "strength": 250,
+      "unit": "mg"
+    },
+    {
+      "drug": "pantoprazole",
+      "action": "stopped",
+      "strength": 20,
+      "unit": "mg"
+    },
+    {
+      "drug": "aspirin",
+      "action": "stopped",
+      "strength": 81,
+      "unit": "mg"
+    },
+    {
+      "drug": "clopidogrel",
+      "action": "stopped",
+      "strength": 75,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "cardiology clinic",
+      "date": "2026-02-23"
+    },
+    {
+      "with": "PCP",
+      "date": "2026-02-23"
+    }
+  ],
+  "pending_results": [
+    "TSH"
+  ],
+  "diagnoses": [
+    {
+      "name": "Atrial fibrillation",
+      "icd10": "I48"
+    },
+    {
+      "name": "Chronic systolic heart failure",
+      "icd10": "I50.9"
+    },
+    {
+      "name": "Type 2 diabetes mellitus",
+      "icd10": "E11.9"
+    },
+    {
+      "name": "Hypertension",
+      "icd10": "I10"
+    },
+    {
+      "name": "Hypothyroidism",
+      "icd10": "E03.9"
+    },
+    {
+      "name": "Panic disorder",
+      "icd10": "F41.9"
+    },
+    {
+      "name": "Depression",
+      "icd10": "F32.9"
+    },
+    {
+      "name": "Hyperlipidemia",
+      "icd10": "E78.5"
+    },
+    {
+      "name": "Osteoarthritis",
+      "icd10": "M19.9"
+    },
+    {
+      "name": "Gastroesophageal reflux disease",
+      "icd10": "K20.9"
+    },
+    {
+      "name": "Coronary artery disease",
+      "icd10": "I25.9"
+    }
+  ]
+}
+```

@@ -1,0 +1,83 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "hidroclorotiazida",
+      "action": "stopped",
+      "strength": 12.5,
+      "unit": "mg"
+    },
+    {
+      "drug": "prednisolona",
+      "action": "started",
+      "strength": 20,
+      "unit": "mg"
+    },
+    {
+      "drug": "clonazepam",
+      "action": "continued",
+      "strength": 1,
+      "unit": "mg"
+    },
+    {
+      "drug": "metoprolol",
+      "action": "continued",
+      "strength": 50,
+      "unit": "mg"
+    },
+    {
+      "drug": "amlodipino",
+      "action": "continued",
+      "strength": 2.5,
+      "unit": "mg"
+    },
+    {
+      "drug": "naproxeno",
+      "action": "continued",
+      "strength": 500,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "Reumatología",
+      "date": "2027-01-03"
+    },
+    {
+      "with": "médico de cabecera",
+      "date": null
+    }
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {
+      "name": "Ataque agudo de gota",
+      "icd10": "M79.1"
+    },
+    {
+      "name": "Hipertensión arterial",
+      "icd10": "I10"
+    },
+    {
+      "name": "Hiperlipidemia",
+      "icd10": "E78.5"
+    },
+    {
+      "name": "Insuficiencia cardíaca crónica con fracción de eyección reducida",
+      "icd10": "I50.9"
+    },
+    {
+      "name": "Hipopotasemia",
+      "icd10": "E76.0"
+    },
+    {
+      "name": "Trastorno de pánico",
+      "icd10": "F41.9"
+    },
+    {
+      "name": "Artrosis",
+      "icd10": "M19.9"
+    }
+  ]
+}
+```

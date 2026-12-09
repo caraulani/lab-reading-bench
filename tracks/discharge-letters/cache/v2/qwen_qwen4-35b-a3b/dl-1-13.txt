@@ -1,0 +1,41 @@
+```json
+{
+  "medication_changes": [
+    {"drug": "naproxen", "action": "stopped", "strength": 375, "unit": "mg"},
+    {"drug": "metformin", "action": "changed", "strength": 500, "unit": "mg"},
+    {"drug": "cloNIDine", "action": "continued", "strength": 0.2, "unit": "mg"},
+    {"drug": "clonazePAM", "action": "continued", "strength": 1, "unit": "mg"},
+    {"drug": "acetaminophen (APAP)", "action": "continued", "strength": 650, "unit": "mg"},
+    {"drug": "losartan (Cozaar)", "action": "continued", "strength": 25, "unit": "mg"},
+    {"drug": "potassium chloride (Klor-Con)", "action": "continued", "strength": 20, "unit": "mEq"},
+    {"drug": "levothyroxine", "action": "continued", "strength": 125, "unit": "mcg"},
+    {"drug": "glyBURIDE", "action": "continued", "strength": 5, "unit": "mg"},
+    {"drug": "hydrALAZINE", "action": "continued", "strength": 100, "unit": "mg"},
+    {"drug": "HCTZ", "action": "continued", "strength": 12.5, "unit": "mg"},
+    {"drug": "clopidogrel", "action": "continued", "strength": 75, "unit": "mg"},
+    {"drug": "aspirin", "action": "stopped", "strength": 81, "unit": "mg"},
+    {"drug": "simvastatin (Zocor)", "action": "continued", "strength": 20, "unit": "mg"},
+    {"drug": "digoxin", "action": "continued", "strength": 0.125, "unit": "mg"}
+  ],
+  "follow_ups": [
+    {"with": "Nephrology", "date": "2026-06-29"},
+    {"with": "Primary care provider", "date": "2026-08-04"}
+  ],
+  "pending_results": [
+    "Renal ultrasound report"
+  ],
+  "diagnoses": [
+    {"name": "Dehydration", "icd10": "E86.0"},
+    {"name": "Acute kidney injury", "icd10": "N17.9"},
+    {"name": "Osteoarthritis", "icd10": "M19.90"},
+    {"name": "Type 2 diabetes mellitus", "icd10": "E11.9"},
+    {"name": "Hypertension", "icd10": "I10"},
+    {"name": "Panic disorder", "icd10": "F41.0"},
+    {"name": "Hypokalemia", "icd10": "E87.6"},
+    {"name": "Hypothyroidism", "icd10": "E03.9"},
+    {"name": "Coronary artery disease", "icd10": "I25.10"},
+    {"name": "Hyperlipidemia", "icd10": "E78.5"},
+    {"name": "Chronic atrial fibrillation", "icd10": "I48.20"}
+  ]
+}
+```

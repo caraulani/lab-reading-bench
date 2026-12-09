@@ -1,0 +1,59 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "apixaban",
+      "action": "started",
+      "strength": 5,
+      "unit": "mg"
+    },
+    {
+      "drug": "potassium chloride",
+      "action": "continued",
+      "strength": 10,
+      "unit": "mEq"
+    },
+    {
+      "drug": "furosemide",
+      "action": "continued",
+      "strength": 80,
+      "unit": "mg"
+    },
+    {
+      "drug": "tamsulosin",
+      "action": "continued",
+      "strength": 0.4,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "anticoagulation clinic",
+      "date": "2026-08-21"
+    },
+    {
+      "with": "primary care provider",
+      "date": "2026-08-21"
+    }
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {
+      "name": "acute left lower extremity deep vein thrombosis",
+      "icd10": "I82.402"
+    },
+    {
+      "name": "hypokalemia",
+      "icd10": "E87.6"
+    },
+    {
+      "name": "chronic systolic heart failure",
+      "icd10": "I50.22"
+    },
+    {
+      "name": "benign prostatic hyperplasia",
+      "icd10": "N40.0"
+    }
+  ]
+}
+```

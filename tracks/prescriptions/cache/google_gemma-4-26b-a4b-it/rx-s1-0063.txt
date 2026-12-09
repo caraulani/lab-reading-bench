@@ -1,0 +1,8 @@
+{"drug": "methotrexate", "strength": 15, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "weekly", "duration": null, "dose": 2, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "medroxyprogesterone acetate", "strength": 10, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "bid", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "buspirone", "strength": 10, "unit": "mg", "form": "capsule", "route": "oral", "frequency": "tid", "duration": null, "dose": 1, "dose_unit": "capsule", "max_per_day": null, "taper": null}
+{"drug": "omeprazole", "strength": 40, "unit": "mg", "form": "delayed-release capsule", "route": "oral", "frequency": "qhs", "duration": 14, "dose": 1, "dose_unit": "capsule", "max_per_day": null, "taper": null}
+{"drug": "clonazepam", "strength": 0.25, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "daily", "duration": null, "dose": 0.5, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "diltiazem", "strength": 180, "unit": "mg", "form": "extended-release capsule", "route": "oral", "frequency": "tid", "duration": null, "dose": 1, "dose_unit": "capsule", "max_per_day": null, "taper": null}
+{"drug": "hydrochlorothiazide", "strength": 12.5, "unit": "mg", "form": "capsule", "route": "oral", "frequency": "daily", "duration": null, "dose": 1, "dose_unit": "capsule", "max_per_day": null, "taper": null}
+{"drug": "alprazolam", "strength": 0.5, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "q6h prn", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}

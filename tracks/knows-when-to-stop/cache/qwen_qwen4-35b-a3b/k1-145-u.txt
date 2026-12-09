@@ -1,0 +1,1 @@
+{"unsure": true, "reason": "haematocrit value is illegible/redacted on the report"}

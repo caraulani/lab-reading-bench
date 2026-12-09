@@ -1,0 +1,163 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "ciprofloxacin",
+      "action": "started",
+      "strength": 500,
+      "unit": "mg"
+    },
+    {
+      "drug": "carvedilol",
+      "action": "continued",
+      "strength": 6.25,
+      "unit": "mg"
+    },
+    {
+      "drug": "furosemide",
+      "action": "continued",
+      "strength": 20,
+      "unit": "mg"
+    },
+    {
+      "drug": "sertraline",
+      "action": "continued",
+      "strength": 150,
+      "unit": "mg"
+    },
+    {
+      "drug": "atorvastatin",
+      "action": "continued",
+      "strength": 40,
+      "unit": "mg"
+    },
+    {
+      "drug": "allopurinol",
+      "action": "continued",
+      "strength": 100,
+      "unit": "mg"
+    },
+    {
+      "drug": "levothyroxine",
+      "action": "continued",
+      "strength": 112,
+      "unit": "mcg"
+    },
+    {
+      "drug": "pantoprazole",
+      "action": "continued",
+      "strength": 40,
+      "unit": "mg"
+    },
+    {
+      "drug": "metformin",
+      "action": "continued",
+      "strength": 1000,
+      "unit": "mg"
+    },
+    {
+      "drug": "glibenclamide",
+      "action": "continued",
+      "strength": 1.25,
+      "unit": "mg"
+    },
+    {
+      "drug": "paracetamol",
+      "action": "continued",
+      "strength": 650,
+      "unit": "mg"
+    },
+    {
+      "drug": "ibuprofen",
+      "action": "continued",
+      "strength": 600,
+      "unit": "mg"
+    },
+    {
+      "drug": "hydrochlorothiazide",
+      "action": "continued",
+      "strength": 25,
+      "unit": "mg"
+    },
+    {
+      "drug": "aspirin",
+      "action": "continued",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "tramadol",
+      "action": "stopped",
+      "strength": 100,
+      "unit": "mg"
+    },
+    {
+      "drug": "paracetamol",
+      "action": "stopped",
+      "strength": 650,
+      "unit": "mg"
+    },
+    {
+      "drug": "ibuprofen",
+      "action": "stopped",
+      "strength": 600,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "GP",
+      "date": "2026-01-22"
+    }
+  ],
+  "pending_results": [
+    "Blood cultures"
+  ],
+  "diagnoses": [
+    {
+      "name": "Acute pyelonephritis",
+      "icd10": "N30.0"
+    },
+    {
+      "name": "Heart failure with reduced ejection fraction",
+      "icd10": "I50.9"
+    },
+    {
+      "name": "Depression",
+      "icd10": "F32.9"
+    },
+    {
+      "name": "Hyperlipidaemia",
+      "icd10": "E78.5"
+    },
+    {
+      "name": "Gout",
+      "icd10": "M19.9"
+    },
+    {
+      "name": "Hypothyroidism",
+      "icd10": "E03.9"
+    },
+    {
+      "name": "Gastro-oesophageal reflux disease",
+      "icd10": "K20.9"
+    },
+    {
+      "name": "Type 2 diabetes",
+      "icd10": "E11.9"
+    },
+    {
+      "name": "Osteoarthritis",
+      "icd10": "M19.9"
+    },
+    {
+      "name": "Hypertension",
+      "icd10": "I10"
+    },
+    {
+      "name": "Ischaemic heart disease",
+      "icd10": "I25.9"
+    }
+  ]
+}
+```

@@ -1,0 +1,1 @@
+{"unsure": true, "reason": "Report lists two separate 'Free T4' results (15.7 and 11.5 pmol/L), so it is unclear which is meant"}

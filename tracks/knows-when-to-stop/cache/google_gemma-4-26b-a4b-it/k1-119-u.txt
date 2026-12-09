@@ -1,0 +1,1 @@
+{"unsure": true, "reason": "The report provides the calcium value but does not state a medical condition or diagnosis."}

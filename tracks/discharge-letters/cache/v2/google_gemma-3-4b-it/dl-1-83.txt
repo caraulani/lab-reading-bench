@@ -1,0 +1,145 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "doxiciclina",
+      "action": "started",
+      "strength": 100,
+      "unit": "mg"
+    },
+    {
+      "drug": "pantoprazol",
+      "action": "continued",
+      "strength": 40,
+      "unit": "mg"
+    },
+    {
+      "drug": "trazodona",
+      "action": "continued",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "warfarina",
+      "action": "continued",
+      "strength": 3,
+      "unit": "mg"
+    },
+    {
+      "drug": "levotiroxina",
+      "action": "continued",
+      "strength": 112,
+      "unit": "mcg"
+    },
+    {
+      "drug": "clopidogrel",
+      "action": "continued",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "ácido acetilsalicílico",
+      "action": "continued",
+      "strength": 75,
+      "unit": "mg"
+    },
+    {
+      "drug": "hidroxizina",
+      "action": "continued",
+      "strength": 50,
+      "unit": "mg"
+    },
+    {
+      "drug": "ramipril",
+      "action": "continued",
+      "strength": 10,
+      "unit": "mg"
+    },
+    {
+      "drug": "hidralazina",
+      "action": "continued",
+      "strength": 50,
+      "unit": "mg"
+    },
+    {
+      "drug": "amlodipino",
+      "action": "continued",
+      "strength": 2.5,
+      "unit": "mg"
+    },
+    {
+      "drug": "atorvastatina",
+      "action": "continued",
+      "strength": 40,
+      "unit": "mg"
+    },
+    {
+      "drug": "alopurinol",
+      "action": "continued",
+      "strength": 300,
+      "unit": "mg"
+    },
+    {
+      "drug": "warfarina",
+      "action": "stopped",
+      "strength": null,
+      "unit": null
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "su médico de atención primaria",
+      "date": "2026-02-28"
+    }
+  ],
+  "pending_results": [
+    "cultivo de esputo"
+  ],
+  "diagnoses": [
+    {
+      "name": "Neumonía adquirida en la comunidad",
+      "icd10": null
+    },
+    {
+      "name": "Enfermedad por reflujo gastroesofágico",
+      "icd10": "K00.0"
+    },
+    {
+      "name": "Depresión",
+      "icd10": "F32.9"
+    },
+    {
+      "name": "Fibrilación auricular permanente",
+      "icd10": "I47.9"
+    },
+    {
+      "name": "Insuficiencia cardíaca crónica con fracción de eyección reducida",
+      "icd10": "I50.9"
+    },
+    {
+      "name": "Hipotiroidismo",
+      "icd10": "E03.9"
+    },
+    {
+      "name": "Cardiopatía isquémica",
+      "icd10": "I25.9"
+    },
+    {
+      "name": "Trastorno de ansiedad",
+      "icd10": "F41.9"
+    },
+    {
+      "name": "Hipertensión arterial",
+      "icd10": "I10"
+    },
+    {
+      "name": "Hiperlipidemia",
+      "icd10": "E78.5"
+    },
+    {
+      "name": "Gota",
+      "icd10": "M79.0"
+    }
+  ]
+}
+```

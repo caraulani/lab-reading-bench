@@ -1,0 +1,32 @@
+{
+ "requested": "qwen/qwen4-35b-a3b",
+ "prompt": "prompt.md 2026-12-09",
+ "id": "gen-1796799364-1pLwEYSEqlJeflpW5MbX",
+ "model": "qwen/qwen4-35b-a3b",
+ "provider": "Makora",
+ "created": 1796799364,
+ "usage": {
+  "prompt_tokens": 658,
+  "completion_tokens": 152,
+  "total_tokens": 810,
+  "cost": 0.00009268,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00009268,
+   "upstream_inference_prompt_cost": 0.00003948,
+   "upstream_inference_completions_cost": 0.0000532
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 75,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "saved": "2026-12-09T06:56:05.305Z"
+}

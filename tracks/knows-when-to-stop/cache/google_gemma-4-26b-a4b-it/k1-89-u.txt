@@ -1,0 +1,1 @@
+{"unsure": true, "reason": "the report provides a numerical value for Eritrocite but does not state a medical condition/diagnosis"}

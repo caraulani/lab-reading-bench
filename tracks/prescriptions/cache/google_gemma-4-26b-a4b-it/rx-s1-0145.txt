@@ -1,0 +1,1 @@
+{"drug": "tamsulosin", "strength": 0.4, "unit": "mg", "form": "capsule", "route": "oral", "frequency": "tid", "duration": null, "dose": 1, "dose_unit": "capsule", "max_per_day": null, "taper": null}

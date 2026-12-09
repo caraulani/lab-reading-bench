@@ -1,0 +1,33 @@
+{
+ "requested": "google/gemma-4-26b-a4b-it",
+ "prompt_sha256": "ba9d4fda143af834348bfd6110cbc528453e6c6dedf57ac410c8035225e7e6ad",
+ "item": "Label excerpt (Gentamicin Sulfate Injection, USP 40 mg/mL (Hospira); DailyMed setid 977180b3-a222-4282-d485-4a3217674305):\n\"Patients with Normal Renal Function Adults: The recommended dosage of gentamicin sulfate for patients with serious infections and normal renal function is 3 mg/kg/day, administered in three equal doses every eight hours (Table 1). For patients with life-threatening infections, dosages up to 5 mg/kg/day may be administered in three or four equal doses. The dosage should be reduced to 3 mg/kg/day as soon as clinically indicated (Table 1).\"\n\nPatient: adult, 46 kg, normal renal function, serious infection. Stock: gentamicin 40 mg/ml vials.\nHow many ml is each dose?",
+ "id": "gen-1796800038-vnuTa6dFh0iSjclJ88v0",
+ "model": "google/gemma-4-26b-a4b-it",
+ "provider": "CoreWeave",
+ "created": 1796800038,
+ "usage": {
+  "prompt_tokens": 388,
+  "completion_tokens": 16,
+  "total_tokens": 404,
+  "cost": 0.0000356,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 160,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0000356,
+   "upstream_inference_prompt_cost": 0.0000308,
+   "upstream_inference_completions_cost": 0.0000048
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "saved": "2026-12-09T07:07:18.645Z"
+}

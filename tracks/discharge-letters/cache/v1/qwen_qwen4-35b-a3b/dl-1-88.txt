@@ -1,0 +1,39 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "omeprazole",
+      "action": "continued",
+      "strength": 40,
+      "unit": "mg"
+    },
+    {
+      "drug": "doxycycline",
+      "action": "started",
+      "strength": 100,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "GP",
+      "date": "2026-04-19"
+    }
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {
+      "name": "Fever (presenting complaint)",
+      "icd10": null
+    },
+    {
+      "name": "Community-acquired pneumonia",
+      "icd10": null
+    },
+    {
+      "name": "Gastro-oesophageal reflux disease",
+      "icd10": null
+    }
+  ]
+}
+```

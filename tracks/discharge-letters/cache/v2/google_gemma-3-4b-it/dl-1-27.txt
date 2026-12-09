@@ -1,0 +1,91 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "amlodipine",
+      "action": "stopped",
+      "strength": null,
+      "unit": null
+    },
+    {
+      "drug": "carvedilol",
+      "action": "stopped",
+      "strength": null,
+      "unit": null
+    },
+    {
+      "drug": "Coreg",
+      "action": "stopped",
+      "strength": 12.5,
+      "unit": "mg"
+    },
+    {
+      "drug": "hydrALAZINE",
+      "action": "continued",
+      "strength": 50,
+      "unit": "mg"
+    },
+    {
+      "drug": "cloNIDine",
+      "action": "continued",
+      "strength": 0.1,
+      "unit": "mg"
+    },
+    {
+      "drug": "spironolactone",
+      "action": "continued",
+      "strength": 50,
+      "unit": "mg"
+    },
+    {
+      "drug": "ibuprofen",
+      "action": "continued",
+      "strength": 800,
+      "unit": "mg"
+    },
+    {
+      "drug": "traZODone",
+      "action": "continued",
+      "strength": 50,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "primary care provider",
+      "date": "2026-04-27"
+    }
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {
+      "name": "Syncope",
+      "icd10": null
+    },
+    {
+      "name": "Hypotension",
+      "icd10": null
+    },
+    {
+      "name": "Hypertension",
+      "icd10": "I10"
+    },
+    {
+      "name": "Chronic systolic heart failure",
+      "icd10": "I50.9"
+    },
+    {
+      "name": "Anxiety disorder",
+      "icd10": "F41.9"
+    },
+    {
+      "name": "Osteoarthritis",
+      "icd10": "M19.9"
+    },
+    {
+      "name": "Depression",
+      "icd10": "D25.8"
+    }
+  ]
+}
+```

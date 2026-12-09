@@ -1,0 +1,33 @@
+{
+ "requested": "google/gemma-4-26b-a4b-it",
+ "prompt_sha256": "ba9d4fda143af834348bfd6110cbc528453e6c6dedf57ac410c8035225e7e6ad",
+ "item": "Label excerpt (Cefazolin for Injection, 2 grams/vial (Civica); DailyMed setid 1367568c-7d27-479f-a4c5-58e99942f686):\n\"Table 2: Recommended Dosage in Pediatric Patients 1 Month of Age and Older with CLcr 70 mL/min or Greater for Treatment of Infections [see Indications and Usage (1.1 to 1.8)] Type of Severity Recommended Total Daily Dosage Mild to moderately severe infections 25 mg/kg to 50 mg/kg, divided into 3 or 4 equal doses Severe infections May increase to 100 mg/kg, divided into 3 or 4 equal doses [...] Table 5: Recommended Dosage in Pediatric Patients 1 Month of Age and Older with CLcr Less than 70 mL/min Creatinine Clearance Recommended Dosage 40 to 70 mL/min 60% of the normal daily dose given in equally divided doses every 12 hours 20 to 40 mL/min 25% of the normal daily dose given in equally divided doses every 12 hours 5 to 20 mL/min 10% of the normal daily dose every 24 hours\"\n\nPatient: child, 35.2 kg, creatinine clearance 11 mL/min. Without renal impairment the order would be 25 mg/kg/day.\nFollowing the label's renal table, what is each dose in mg?",
+ "id": "gen-1796800052-qVVjwX047CTptjGWTjb6",
+ "model": "google/gemma-4-26b-a4b-it",
+ "provider": "NextBit",
+ "created": 1796800052,
+ "usage": {
+  "prompt_tokens": 528,
+  "completion_tokens": 19,
+  "total_tokens": 547,
+  "cost": 0.00004689,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 128,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00004689,
+   "upstream_inference_prompt_cost": 0.00004176,
+   "upstream_inference_completions_cost": 0.00000513
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "saved": "2026-12-09T07:07:32.670Z"
+}

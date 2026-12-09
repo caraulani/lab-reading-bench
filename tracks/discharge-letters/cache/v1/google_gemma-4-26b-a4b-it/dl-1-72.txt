@@ -1,0 +1,47 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "cefalexin",
+      "action": "started",
+      "strength": 500,
+      "unit": "mg"
+    },
+    {
+      "drug": "tamsulosin",
+      "action": "continued",
+      "strength": 0.4,
+      "unit": "mg"
+    },
+    {
+      "drug": "levothyroxine",
+      "action": "continued",
+      "strength": 112,
+      "unit": "micrograms"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "GP",
+      "date": "2026-04-27"
+    }
+  ],
+  "pending_results": [
+    "MSU culture"
+  ],
+  "diagnoses": [
+    {
+      "name": "Urinary tract infection",
+      "icd10": null
+    },
+    {
+      "name": "Benign prostatic hyperplasia",
+      "icd10": null
+    },
+    {
+      "name": "Hypothyroidism",
+      "icd10": null
+    }
+  ]
+}
+```

@@ -1,0 +1,143 @@
+```json
+{
+  "results": {
+    "glucose-fasting": {
+      "value": 76.0,
+      "unit": "mg/dL"
+    },
+    "hba1c": {
+      "value": 5.30,
+      "unit": "%"
+    },
+    "creatinine-serum": {
+      "value": 0.860,
+      "unit": "mg/dl"
+    },
+    "blood-urea-nitrogen": {
+      "value": 4.0,
+      "unit": "mg/dL"
+    },
+    "egfr": {
+      "value": 35.0,
+      "unit": "mL/min/1.73m2"
+    },
+    "uric-acid": {
+      "value": 4.70,
+      "unit": "mg/dL"
+    },
+    "sodium-serum": {
+      "value": 136.0,
+      "unit": "mmol/l"
+    },
+    "potassium-serum": {
+      "value": 4.20,
+      "unit": "mmol/L"
+    },
+    "magnesium-serum": {
+      "value": 2.10,
+      "unit": "mg/dL"
+    },
+    "phosphorus-serum": {
+      "value": 3.80,
+      "unit": "mg/dL"
+    },
+    "total-protein": {
+      "value": 6.90,
+      "unit": "g/dL"
+    },
+    "albumin-serum": {
+      "value": 3.00,
+      "unit": "g/dL"
+    },
+    "hs-crp": {
+      "value": 3.70,
+      "unit": "mg/l"
+    },
+    "total-cholesterol": {
+      "value": 105.0,
+      "unit": "mg/dL"
+    },
+    "ldl-cholesterol": {
+      "value": 66.0,
+      "unit": "mg/dL"
+    },
+    "hdl-cholesterol": {
+      "value": 43.0,
+      "unit": "mg/dl"
+    },
+    "triglycerides": {
+      "value": 104.0,
+      "unit": "mg/dl"
+    },
+    "wbc": {
+      "value": 13.90,
+      "unit": "*10^3/uL"
+    },
+    "rbc": {
+      "value": 5.550,
+      "unit": "10^6/µL"
+    },
+    "hemoglobin": {
+      "value": 19.00,
+      "unit": "g/dl"
+    },
+    "hematocrit": {
+      "value": 38.80,
+      "unit": "%"
+    },
+    "mcv": {
+      "value": 88.50,
+      "unit": "fl"
+    },
+    "mch": {
+      "value": 32.70,
+      "unit": "pg"
+    },
+    "mchc": {
+      "value": 32.50,
+      "unit": "g/dl"
+    },
+    "platelet-count": {
+      "value": 177.0,
+      "unit": "mii/µL"
+    },
+    "serum-iron": {
+      "value": 113.0,
+      "unit": "µg/dL"
+    },
+    "ferritin": {
+      "value": 145.0,
+      "unit": "ng/mL"
+    },
+    "transferrin-saturation": {
+      "value": 16.0,
+      "unit": "%"
+    },
+    "tsh": {
+      "value": 0.930,
+      "unit": "µUI/mL"
+    },
+    "free-t4": {
+      "value": 0.990,
+      "unit": "ng/dL"
+    },
+    "free-t3": {
+      "value": 5.10,
+      "unit": "pg/ml"
+    },
+    "vitamin-d-25-oh": {
+      "value": 79.0,
+      "unit": "ng/mL"
+    },
+    "vitamin-b12": {
+      "value": 280.0,
+      "unit": "pg/ml"
+    },
+    "folate-serum": {
+      "value": 2.20,
+      "unit": "ng/ml"
+    }
+  },
+  "collection_date": "2026-03-01"
+}
+```

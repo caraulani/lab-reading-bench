@@ -1,0 +1,32 @@
+{
+ "requested": "google/gemma-4-26b-a4b-it",
+ "promptSha256": "4c8fc5a563e0829ec1f1c1e24d8cf48eacd76d6c72fd459da688f288f93ef6e3",
+ "id": "gen-1796799624-ZsPU3DMkJfesJhmaW6Mq",
+ "model": "google/gemma-4-26b-a4b-it",
+ "provider": "CoreWeave",
+ "created": 1796799624,
+ "usage": {
+  "prompt_tokens": 808,
+  "completion_tokens": 329,
+  "total_tokens": 1137,
+  "cost": 0.0001587,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 416,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0001587,
+   "upstream_inference_prompt_cost": 0.00006,
+   "upstream_inference_completions_cost": 0.0000987
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "saved": "2026-12-09T07:00:26.146Z"
+}

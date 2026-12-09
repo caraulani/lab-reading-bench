@@ -1,0 +1,1 @@
+{"unsure": true, "reason": "total cholesterol value is redacted/blank on the report"}

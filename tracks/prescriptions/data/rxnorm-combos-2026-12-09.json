@@ -1,0 +1,1531 @@
+{
+ "fetched": "2026-12-09",
+ "source": "https://rxnav.nlm.nih.gov/REST/ (rxcui.json, Prescribe/rxcui/{id}/related.json?tty=SCD+SBD)",
+ "ingredients": {
+  "amlodipine": "17767",
+  "benazepril": "18867",
+  "lisinopril": "29046",
+  "hydrochlorothiazide": "5487",
+  "losartan": "52175",
+  "valsartan": "69749",
+  "amoxicillin": "723",
+  "clavulanate": "48203",
+  "acetaminophen": "161",
+  "hydrocodone": "5489",
+  "metformin": "6809",
+  "sitagliptin": "593411",
+  "triamterene": "10763",
+  "sacubitril": "1656328"
+ },
+ "combinations": [
+  {
+   "name": "amlodipine / benazepril",
+   "ingredients": [
+    "amlodipine",
+    "benazepril"
+   ],
+   "products": [
+    {
+     "rxcui": "898344",
+     "tty": "SBD",
+     "name": "amlodipine 10 MG / benazepril hydrochloride 20 MG Oral Capsule [Lotrel]",
+     "ingredients": [
+      "amlodipine",
+      "benazepril"
+     ],
+     "salts": [
+      "amlodipine",
+      "benazepril hydrochloride"
+     ],
+     "strengths": [
+      10,
+      20
+     ],
+     "unit": "mg",
+     "form": "capsule",
+     "route": "oral",
+     "brand": "Lotrel"
+    },
+    {
+     "rxcui": "898348",
+     "tty": "SBD",
+     "name": "amlodipine 10 MG / benazepril hydrochloride 40 MG Oral Capsule [Lotrel]",
+     "ingredients": [
+      "amlodipine",
+      "benazepril"
+     ],
+     "salts": [
+      "amlodipine",
+      "benazepril hydrochloride"
+     ],
+     "strengths": [
+      10,
+      40
+     ],
+     "unit": "mg",
+     "form": "capsule",
+     "route": "oral",
+     "brand": "Lotrel"
+    },
+    {
+     "rxcui": "898355",
+     "tty": "SBD",
+     "name": "amlodipine 5 MG / benazepril hydrochloride 10 MG Oral Capsule [Lotrel]",
+     "ingredients": [
+      "amlodipine",
+      "benazepril"
+     ],
+     "salts": [
+      "amlodipine",
+      "benazepril hydrochloride"
+     ],
+     "strengths": [
+      5,
+      10
+     ],
+     "unit": "mg",
+     "form": "capsule",
+     "route": "oral",
+     "brand": "Lotrel"
+    },
+    {
+     "rxcui": "898358",
+     "tty": "SBD",
+     "name": "amlodipine 5 MG / benazepril hydrochloride 20 MG Oral Capsule [Lotrel]",
+     "ingredients": [
+      "amlodipine",
+      "benazepril"
+     ],
+     "salts": [
+      "amlodipine",
+      "benazepril hydrochloride"
+     ],
+     "strengths": [
+      5,
+      20
+     ],
+     "unit": "mg",
+     "form": "capsule",
+     "route": "oral",
+     "brand": "Lotrel"
+    },
+    {
+     "rxcui": "898342",
+     "tty": "SCD",
+     "name": "amlodipine 10 MG / benazepril hydrochloride 20 MG Oral Capsule",
+     "ingredients": [
+      "amlodipine",
+      "benazepril"
+     ],
+     "salts": [
+      "amlodipine",
+      "benazepril hydrochloride"
+     ],
+     "strengths": [
+      10,
+      20
+     ],
+     "unit": "mg",
+     "form": "capsule",
+     "route": "oral",
+     "brand": null
+    },
+    {
+     "rxcui": "898346",
+     "tty": "SCD",
+     "name": "amlodipine 10 MG / benazepril hydrochloride 40 MG Oral Capsule",
+     "ingredients": [
+      "amlodipine",
+      "benazepril"
+     ],
+     "salts": [
+      "amlodipine",
+      "benazepril hydrochloride"
+     ],
+     "strengths": [
+      10,
+      40
+     ],
+     "unit": "mg",
+     "form": "capsule",
+     "route": "oral",
+     "brand": null
+    },
+    {
+     "rxcui": "898350",
+     "tty": "SCD",
+     "name": "amlodipine 2.5 MG / benazepril hydrochloride 10 MG Oral Capsule",
+     "ingredients": [
+      "amlodipine",
+      "benazepril"
+     ],
+     "salts": [
+      "amlodipine",
+      "benazepril hydrochloride"
+     ],
+     "strengths": [
+      2.5,
+      10
+     ],
+     "unit": "mg",
+     "form": "capsule",
+     "route": "oral",
+     "brand": null
+    },
+    {
+     "rxcui": "898353",
+     "tty": "SCD",
+     "name": "amlodipine 5 MG / benazepril hydrochloride 10 MG Oral Capsule",
+     "ingredients": [
+      "amlodipine",
+      "benazepril"
+     ],
+     "salts": [
+      "amlodipine",
+      "benazepril hydrochloride"
+     ],
+     "strengths": [
+      5,
+      10
+     ],
+     "unit": "mg",
+     "form": "capsule",
+     "route": "oral",
+     "brand": null
+    },
+    {
+     "rxcui": "898356",
+     "tty": "SCD",
+     "name": "amlodipine 5 MG / benazepril hydrochloride 20 MG Oral Capsule",
+     "ingredients": [
+      "amlodipine",
+      "benazepril"
+     ],
+     "salts": [
+      "amlodipine",
+      "benazepril hydrochloride"
+     ],
+     "strengths": [
+      5,
+      20
+     ],
+     "unit": "mg",
+     "form": "capsule",
+     "route": "oral",
+     "brand": null
+    },
+    {
+     "rxcui": "898359",
+     "tty": "SCD",
+     "name": "amlodipine 5 MG / benazepril hydrochloride 40 MG Oral Capsule",
+     "ingredients": [
+      "amlodipine",
+      "benazepril"
+     ],
+     "salts": [
+      "amlodipine",
+      "benazepril hydrochloride"
+     ],
+     "strengths": [
+      5,
+      40
+     ],
+     "unit": "mg",
+     "form": "capsule",
+     "route": "oral",
+     "brand": null
+    }
+   ]
+  },
+  {
+   "name": "hydrochlorothiazide / lisinopril",
+   "ingredients": [
+    "hydrochlorothiazide",
+    "lisinopril"
+   ],
+   "products": [
+    {
+     "rxcui": "823971",
+     "tty": "SBD",
+     "name": "hydrochlorothiazide 25 MG / lisinopril 20 MG Oral Tablet [Zestoretic]",
+     "ingredients": [
+      "hydrochlorothiazide",
+      "lisinopril"
+     ],
+     "salts": [
+      "hydrochlorothiazide",
+      "lisinopril"
+     ],
+     "strengths": [
+      25,
+      20
+     ],
+     "unit": "mg",
+     "form": "tablet",
+     "route": "oral",
+     "brand": "Zestoretic"
+    },
+    {
+     "rxcui": "823982",
+     "tty": "SBD",
+     "name": "hydrochlorothiazide 12.5 MG / lisinopril 20 MG Oral Tablet [Zestoretic]",
+     "ingredients": [
+      "hydrochlorothiazide",
+      "lisinopril"
+     ],
+     "salts": [
+      "hydrochlorothiazide",
+      "lisinopril"
+     ],
+     "strengths": [
+      12.5,
+      20
+     ],
+     "unit": "mg",
+     "form": "tablet",
+     "route": "oral",
+     "brand": "Zestoretic"
+    },
+    {
+     "rxcui": "823986",
+     "tty": "SBD",
+     "name": "hydrochlorothiazide 12.5 MG / lisinopril 10 MG Oral Tablet [Zestoretic]",
+     "ingredients": [
+      "hydrochlorothiazide",
+      "lisinopril"
+     ],
+     "salts": [
+      "hydrochlorothiazide",
+      "lisinopril"
+     ],
+     "strengths": [
+      12.5,
+      10
+     ],
+     "unit": "mg",
+     "form": "tablet",
+     "route": "oral",
+     "brand": "Zestoretic"
+    },
+    {
+     "rxcui": "197885",
+     "tty": "SCD",
+     "name": "hydrochlorothiazide 12.5 MG / lisinopril 10 MG Oral Tablet",
+     "ingredients": [
+      "hydrochlorothiazide",
+      "lisinopril"
+     ],
+     "salts": [
+      "hydrochlorothiazide",
+      "lisinopril"
+     ],
+     "strengths": [
+      12.5,
+      10
+     ],
+     "unit": "mg",
+     "form": "tablet",
+     "route": "oral",
+     "brand": null
+    },
+    {
+     "rxcui": "197886",
+     "tty": "SCD",
+     "name": "hydrochlorothiazide 12.5 MG / lisinopril 20 MG Oral Tablet",
+     "ingredients": [
+      "hydrochlorothiazide",
+      "lisinopril"
+     ],
+     "salts": [
+      "hydrochlorothiazide",
+      "lisinopril"
+     ],
+     "strengths": [
+      12.5,
+      20
+     ],
+     "unit": "mg",
+     "form": "tablet",
+     "route": "oral",
+     "brand": null
+    },
+    {
+     "rxcui": "197887",
+     "tty": "SCD",
+     "name": "hydrochlorothiazide 25 MG / lisinopril 20 MG Oral Tablet",
+     "ingredients": [
+      "hydrochlorothiazide",
+      "lisinopril"
+     ],
+     "salts": [
+      "hydrochlorothiazide",
+      "lisinopril"
+     ],
+     "strengths": [
+      25,
+      20
+     ],
+     "unit": "mg",
+     "form": "tablet",
+     "route": "oral",
+     "brand": null
+    }
+   ]
+  },
+  {
+   "name": "hydrochlorothiazide / losartan",
+   "ingredients": [
+    "hydrochlorothiazide",
+    "losartan"
+   ],
+   "products": [
+    {
+     "rxcui": "979466",
+     "tty": "SBD",
+     "name": "hydrochlorothiazide 12.5 MG / losartan potassium 100 MG Oral Tablet [Hyzaar]",
+     "ingredients": [
+      "hydrochlorothiazide",
+      "losartan"
+     ],
+     "salts": [
+      "hydrochlorothiazide",
+      "losartan potassium"
+     ],
+     "strengths": [
+      12.5,
+      100
+     ],
+     "unit": "mg",
+     "form": "tablet",
+     "route": "oral",
+     "brand": "Hyzaar"
+    },
+    {
+     "rxcui": "979470",
+     "tty": "SBD",
+     "name": "hydrochlorothiazide 12.5 MG / losartan potassium 50 MG Oral Tablet [Hyzaar]",
+     "ingredients": [
+      "hydrochlorothiazide",
+      "losartan"
+     ],
+     "salts": [
+      "hydrochlorothiazide",
+      "losartan potassium"
+     ],
+     "strengths": [
+      12.5,
+      50
+     ],
+     "unit": "mg",
+     "form": "tablet",
+     "route": "oral",
+     "brand": "Hyzaar"
+    },
+    {
+     "rxcui": "979473",
+     "tty": "SBD",
+     "name": "hydrochlorothiazide 25 MG / losartan potassium 100 MG Oral Tablet [Hyzaar]",
+     "ingredients": [
+      "hydrochlorothiazide",
+      "losartan"
+     ],
+     "salts": [
+      "hydrochlorothiazide",
+      "losartan potassium"
+     ],
+     "strengths": [
+      25,
+      100
+     ],
+     "unit": "mg",
+     "form": "tablet",
+     "route": "oral",
+     "brand": "Hyzaar"
+    },
+    {
+     "rxcui": "979464",
+     "tty": "SCD",
+     "name": "hydrochlorothiazide 12.5 MG / losartan potassium 100 MG Oral Tablet",
+     "ingredients": [
+      "hydrochlorothiazide",
+      "losartan"
+     ],
+     "salts": [
+      "hydrochlorothiazide",
+      "losartan potassium"
+     ],
+     "strengths": [
+      12.5,
+      100
+     ],
+     "unit": "mg",
+     "form": "tablet",
+     "route": "oral",
+     "brand": null
+    },
+    {
+     "rxcui": "979468",
+     "tty": "SCD",
+     "name": "hydrochlorothiazide 12.5 MG / losartan potassium 50 MG Oral Tablet",
+     "ingredients": [
+      "hydrochlorothiazide",
+      "losartan"
+     ],
+     "salts": [
+      "hydrochlorothiazide",
+      "losartan potassium"
+     ],
+     "strengths": [
+      12.5,
+      50
+     ],
+     "unit": "mg",
+     "form": "tablet",
+     "route": "oral",
+     "brand": null
+    },
+    {
+     "rxcui": "979471",
+     "tty": "SCD",
+     "name": "hydrochlorothiazide 25 MG / losartan potassium 100 MG Oral Tablet",
+     "ingredients": [
+      "hydrochlorothiazide",
+      "losartan"
+     ],
+     "salts": [
+      "hydrochlorothiazide",
+      "losartan potassium"
+     ],
+     "strengths": [
+      25,
+      100
+     ],
+     "unit": "mg",
+     "form": "tablet",
+     "route": "oral",
+     "brand": null
+    }
+   ]
+  },
+  {
+   "name": "hydrochlorothiazide / valsartan",
+   "ingredients": [
+    "hydrochlorothiazide",
+    "valsartan"
+   ],
+   "products": [
+    {
+     "rxcui": "809014",
+     "tty": "SBD",
+     "name": "hydrochlorothiazide 12.5 MG / valsartan 80 MG Oral Tablet [Diovan HCT]",
+     "ingredients": [
+      "hydrochlorothiazide",
+      "valsartan"
+     ],
+     "salts": [
+      "hydrochlorothiazide",
+      "valsartan"
+     ],
+     "strengths": [
+      12.5,
+      80
+     ],
+     "unit": "mg",
+     "form": "tablet",
+     "route": "oral",
+     "brand": "Diovan HCT"
+    },
+    {
+     "rxcui": "809018",
+     "tty": "SBD",
+     "name": "hydrochlorothiazide 12.5 MG / valsartan 160 MG Oral Tablet [Diovan HCT]",
+     "ingredients": [
+      "hydrochlorothiazide",
+      "valsartan"
+     ],
+     "salts": [
+      "hydrochlorothiazide",
+      "valsartan"
+     ],
+     "strengths": [
+      12.5,
+      160
+     ],
+     "unit": "mg",
+     "form": "tablet",
+     "route": "oral",
+     "brand": "Diovan HCT"
+    },
+    {
+     "rxcui": "809022",
+     "tty": "SBD",
+     "name": "hydrochlorothiazide 25 MG / valsartan 160 MG Oral Tablet [Diovan HCT]",
+     "ingredients": [
+      "hydrochlorothiazide",
+      "valsartan"
+     ],
+     "salts": [
+      "hydrochlorothiazide",
+      "valsartan"
+     ],
+     "strengths": [
+      25,
+      160
+     ],
+     "unit": "mg",
+     "form": "tablet",
+     "route": "oral",
+     "brand": "Diovan HCT"
+    },
+    {
+     "rxcui": "809026",
+     "tty": "SBD",
+     "name": "hydrochlorothiazide 12.5 MG / valsartan 320 MG Oral Tablet [Diovan HCT]",
+     "ingredients": [
+      "hydrochlorothiazide",
+      "valsartan"
+     ],
+     "salts": [
+      "hydrochlorothiazide",
+      "valsartan"
+     ],
+     "strengths": [
+      12.5,
+      320
+     ],
+     "unit": "mg",
+     "form": "tablet",
+     "route": "oral",
+     "brand": "Diovan HCT"
+    },
+    {
+     "rxcui": "809030",
+     "tty": "SBD",
+     "name": "hydrochlorothiazide 25 MG / valsartan 320 MG Oral Tablet [Diovan HCT]",
+     "ingredients": [
+      "hydrochlorothiazide",
+      "valsartan"
+     ],
+     "salts": [
+      "hydrochlorothiazide",
+      "valsartan"
+     ],
+     "strengths": [
+      25,
+      320
+     ],
+     "unit": "mg",
+     "form": "tablet",
+     "route": "oral",
+     "brand": "Diovan HCT"
+    },
+    {
+     "rxcui": "200284",
+     "tty": "SCD",
+     "name": "hydrochlorothiazide 12.5 MG / valsartan 80 MG Oral Tablet",
+     "ingredients": [
+      "hydrochlorothiazide",
+      "valsartan"
+     ],
+     "salts": [
+      "hydrochlorothiazide",
+      "valsartan"
+     ],
+     "strengths": [
+      12.5,
+      80
+     ],
+     "unit": "mg",
+     "form": "tablet",
+     "route": "oral",
+     "brand": null
+    },
+    {
+     "rxcui": "200285",
+     "tty": "SCD",
+     "name": "hydrochlorothiazide 12.5 MG / valsartan 160 MG Oral Tablet",
+     "ingredients": [
+      "hydrochlorothiazide",
+      "valsartan"
+     ],
+     "salts": [
+      "hydrochlorothiazide",
+      "valsartan"
+     ],
+     "strengths": [
+      12.5,
+      160
+     ],
+     "unit": "mg",
+     "form": "tablet",
+     "route": "oral",
+     "brand": null
+    },
+    {
+     "rxcui": "349353",
+     "tty": "SCD",
+     "name": "hydrochlorothiazide 25 MG / valsartan 160 MG Oral Tablet",
+     "ingredients": [
+      "hydrochlorothiazide",
+      "valsartan"
+     ],
+     "salts": [
+      "hydrochlorothiazide",
+      "valsartan"
+     ],
+     "strengths": [
+      25,
+      160
+     ],
+     "unit": "mg",
+     "form": "tablet",
+     "route": "oral",
+     "brand": null
+    },
+    {
+     "rxcui": "636042",
+     "tty": "SCD",
+     "name": "hydrochlorothiazide 12.5 MG / valsartan 320 MG Oral Tablet",
+     "ingredients": [
+      "hydrochlorothiazide",
+      "valsartan"
+     ],
+     "salts": [
+      "hydrochlorothiazide",
+      "valsartan"
+     ],
+     "strengths": [
+      12.5,
+      320
+     ],
+     "unit": "mg",
+     "form": "tablet",
+     "route": "oral",
+     "brand": null
+    },
+    {
+     "rxcui": "636045",
+     "tty": "SCD",
+     "name": "hydrochlorothiazide 25 MG / valsartan 320 MG Oral Tablet",
+     "ingredients": [
+      "hydrochlorothiazide",
+      "valsartan"
+     ],
+     "salts": [
+      "hydrochlorothiazide",
+      "valsartan"
+     ],
+     "strengths": [
+      25,
+      320
+     ],
+     "unit": "mg",
+     "form": "tablet",
+     "route": "oral",
+     "brand": null
+    }
+   ]
+  },
+  {
+   "name": "amoxicillin / clavulanate",
+   "ingredients": [
+    "amoxicillin",
+    "clavulanate"
+   ],
+   "products": [
+    {
+     "rxcui": "824190",
+     "tty": "SBD",
+     "name": "amoxicillin 500 MG / clavulanate 125 MG Oral Tablet [Augmentin]",
+     "ingredients": [
+      "amoxicillin",
+      "clavulanate"
+     ],
+     "salts": [
+      "amoxicillin",
+      "clavulanate"
+     ],
+     "strengths": [
+      500,
+      125
+     ],
+     "unit": "mg",
+     "form": "tablet",
+     "route": "oral",
+     "brand": "Augmentin"
+    },
+    {
+     "rxcui": "824194",
+     "tty": "SBD",
+     "name": "amoxicillin 875 MG / clavulanate 125 MG Oral Tablet [Augmentin]",
+     "ingredients": [
+      "amoxicillin",
+      "clavulanate"
+     ],
+     "salts": [
+      "amoxicillin",
+      "clavulanate"
+     ],
+     "strengths": [
+      875,
+      125
+     ],
+     "unit": "mg",
+     "form": "tablet",
+     "route": "oral",
+     "brand": "Augmentin"
+    },
+    {
+     "rxcui": "562251",
+     "tty": "SCD",
+     "name": "amoxicillin 250 MG / clavulanate 125 MG Oral Tablet",
+     "ingredients": [
+      "amoxicillin",
+      "clavulanate"
+     ],
+     "salts": [
+      "amoxicillin",
+      "clavulanate"
+     ],
+     "strengths": [
+      250,
+      125
+     ],
+     "unit": "mg",
+     "form": "tablet",
+     "route": "oral",
+     "brand": null
+    },
+    {
+     "rxcui": "562508",
+     "tty": "SCD",
+     "name": "amoxicillin 875 MG / clavulanate 125 MG Oral Tablet",
+     "ingredients": [
+      "amoxicillin",
+      "clavulanate"
+     ],
+     "salts": [
+      "amoxicillin",
+      "clavulanate"
+     ],
+     "strengths": [
+      875,
+      125
+     ],
+     "unit": "mg",
+     "form": "tablet",
+     "route": "oral",
+     "brand": null
+    },
+    {
+     "rxcui": "617296",
+     "tty": "SCD",
+     "name": "amoxicillin 500 MG / clavulanate 125 MG Oral Tablet",
+     "ingredients": [
+      "amoxicillin",
+      "clavulanate"
+     ],
+     "salts": [
+      "amoxicillin",
+      "clavulanate"
+     ],
+     "strengths": [
+      500,
+      125
+     ],
+     "unit": "mg",
+     "form": "tablet",
+     "route": "oral",
+     "brand": null
+    }
+   ]
+  },
+  {
+   "name": "acetaminophen / hydrocodone",
+   "ingredients": [
+    "acetaminophen",
+    "hydrocodone"
+   ],
+   "products": [
+    {
+     "rxcui": "1542981",
+     "tty": "SBD",
+     "name": "acetaminophen 325 MG / hydrocodone bitartrate 2.5 MG Oral Tablet [Verdrocet]",
+     "ingredients": [
+      "acetaminophen",
+      "hydrocodone"
+     ],
+     "salts": [
+      "acetaminophen",
+      "hydrocodone bitartrate"
+     ],
+     "strengths": [
+      325,
+      2.5
+     ],
+     "unit": "mg",
+     "form": "tablet",
+     "route": "oral",
+     "brand": "Verdrocet"
+    },
+    {
+     "rxcui": "857001",
+     "tty": "SBD",
+     "name": "acetaminophen 325 MG / hydrocodone bitartrate 10 MG Oral Tablet [Norco]",
+     "ingredients": [
+      "acetaminophen",
+      "hydrocodone"
+     ],
+     "salts": [
+      "acetaminophen",
+      "hydrocodone bitartrate"
+     ],
+     "strengths": [
+      325,
+      10
+     ],
+     "unit": "mg",
+     "form": "tablet",
+     "route": "oral",
+     "brand": "Norco"
+    },
+    {
+     "rxcui": "857004",
+     "tty": "SBD",
+     "name": "acetaminophen 325 MG / hydrocodone bitartrate 5 MG Oral Tablet [Norco]",
+     "ingredients": [
+      "acetaminophen",
+      "hydrocodone"
+     ],
+     "salts": [
+      "acetaminophen",
+      "hydrocodone bitartrate"
+     ],
+     "strengths": [
+      325,
+      5
+     ],
+     "unit": "mg",
+     "form": "tablet",
+     "route": "oral",
+     "brand": "Norco"
+    },
+    {
+     "rxcui": "857007",
+     "tty": "SBD",
+     "name": "acetaminophen 325 MG / hydrocodone bitartrate 7.5 MG Oral Tablet [Norco]",
+     "ingredients": [
+      "acetaminophen",
+      "hydrocodone"
+     ],
+     "salts": [
+      "acetaminophen",
+      "hydrocodone bitartrate"
+     ],
+     "strengths": [
+      325,
+      7.5
+     ],
+     "unit": "mg",
+     "form": "tablet",
+     "route": "oral",
+     "brand": "Norco"
+    },
+    {
+     "rxcui": "856980",
+     "tty": "SCD",
+     "name": "acetaminophen 300 MG / hydrocodone bitartrate 10 MG Oral Tablet",
+     "ingredients": [
+      "acetaminophen",
+      "hydrocodone"
+     ],
+     "salts": [
+      "acetaminophen",
+      "hydrocodone bitartrate"
+     ],
+     "strengths": [
+      300,
+      10
+     ],
+     "unit": "mg",
+     "form": "tablet",
+     "route": "oral",
+     "brand": null
+    },
+    {
+     "rxcui": "856987",
+     "tty": "SCD",
+     "name": "acetaminophen 300 MG / hydrocodone bitartrate 5 MG Oral Tablet",
+     "ingredients": [
+      "acetaminophen",
+      "hydrocodone"
+     ],
+     "salts": [
+      "acetaminophen",
+      "hydrocodone bitartrate"
+     ],
+     "strengths": [
+      300,
+      5
+     ],
+     "unit": "mg",
+     "form": "tablet",
+     "route": "oral",
+     "brand": null
+    },
+    {
+     "rxcui": "856992",
+     "tty": "SCD",
+     "name": "acetaminophen 300 MG / hydrocodone bitartrate 7.5 MG Oral Tablet",
+     "ingredients": [
+      "acetaminophen",
+      "hydrocodone"
+     ],
+     "salts": [
+      "acetaminophen",
+      "hydrocodone bitartrate"
+     ],
+     "strengths": [
+      300,
+      7.5
+     ],
+     "unit": "mg",
+     "form": "tablet",
+     "route": "oral",
+     "brand": null
+    },
+    {
+     "rxcui": "856999",
+     "tty": "SCD",
+     "name": "acetaminophen 325 MG / hydrocodone bitartrate 10 MG Oral Tablet",
+     "ingredients": [
+      "acetaminophen",
+      "hydrocodone"
+     ],
+     "salts": [
+      "acetaminophen",
+      "hydrocodone bitartrate"
+     ],
+     "strengths": [
+      325,
+      10
+     ],
+     "unit": "mg",
+     "form": "tablet",
+     "route": "oral",
+     "brand": null
+    },
+    {
+     "rxcui": "857002",
+     "tty": "SCD",
+     "name": "acetaminophen 325 MG / hydrocodone bitartrate 5 MG Oral Tablet",
+     "ingredients": [
+      "acetaminophen",
+      "hydrocodone"
+     ],
+     "salts": [
+      "acetaminophen",
+      "hydrocodone bitartrate"
+     ],
+     "strengths": [
+      325,
+      5
+     ],
+     "unit": "mg",
+     "form": "tablet",
+     "route": "oral",
+     "brand": null
+    },
+    {
+     "rxcui": "857005",
+     "tty": "SCD",
+     "name": "acetaminophen 325 MG / hydrocodone bitartrate 7.5 MG Oral Tablet",
+     "ingredients": [
+      "acetaminophen",
+      "hydrocodone"
+     ],
+     "salts": [
+      "acetaminophen",
+      "hydrocodone bitartrate"
+     ],
+     "strengths": [
+      325,
+      7.5
+     ],
+     "unit": "mg",
+     "form": "tablet",
+     "route": "oral",
+     "brand": null
+    },
+    {
+     "rxcui": "857391",
+     "tty": "SCD",
+     "name": "acetaminophen 325 MG / hydrocodone bitartrate 2.5 MG Oral Tablet",
+     "ingredients": [
+      "acetaminophen",
+      "hydrocodone"
+     ],
+     "salts": [
+      "acetaminophen",
+      "hydrocodone bitartrate"
+     ],
+     "strengths": [
+      325,
+      2.5
+     ],
+     "unit": "mg",
+     "form": "tablet",
+     "route": "oral",
+     "brand": null
+    }
+   ]
+  },
+  {
+   "name": "metformin / sitagliptin",
+   "ingredients": [
+    "metformin",
+    "sitagliptin"
+   ],
+   "products": [
+    {
+     "rxcui": "2677162",
+     "tty": "SBD",
+     "name": "metformin hydrochloride 1000 MG / sitagliptin 50 MG Oral Tablet [Zituvimet]",
+     "ingredients": [
+      "metformin",
+      "sitagliptin"
+     ],
+     "salts": [
+      "metformin hydrochloride",
+      "sitagliptin"
+     ],
+     "strengths": [
+      1000,
+      50
+     ],
+     "unit": "mg",
+     "form": "tablet",
+     "route": "oral",
+     "brand": "Zituvimet"
+    },
+    {
+     "rxcui": "2677164",
+     "tty": "SBD",
+     "name": "metformin hydrochloride 500 MG / sitagliptin 50 MG Oral Tablet [Zituvimet]",
+     "ingredients": [
+      "metformin",
+      "sitagliptin"
+     ],
+     "salts": [
+      "metformin hydrochloride",
+      "sitagliptin"
+     ],
+     "strengths": [
+      500,
+      50
+     ],
+     "unit": "mg",
+     "form": "tablet",
+     "route": "oral",
+     "brand": "Zituvimet"
+    },
+    {
+     "rxcui": "861771",
+     "tty": "SBD",
+     "name": "metformin hydrochloride 1000 MG / sitagliptin phosphate 50 MG Oral Tablet [Janumet]",
+     "ingredients": [
+      "metformin",
+      "sitagliptin"
+     ],
+     "salts": [
+      "metformin hydrochloride",
+      "sitagliptin phosphate"
+     ],
+     "strengths": [
+      1000,
+      50
+     ],
+     "unit": "mg",
+     "form": "tablet",
+     "route": "oral",
+     "brand": "Janumet"
+    },
+    {
+     "rxcui": "861821",
+     "tty": "SBD",
+     "name": "metformin hydrochloride 500 MG / sitagliptin phosphate 50 MG Oral Tablet [Janumet]",
+     "ingredients": [
+      "metformin",
+      "sitagliptin"
+     ],
+     "salts": [
+      "metformin hydrochloride",
+      "sitagliptin phosphate"
+     ],
+     "strengths": [
+      500,
+      50
+     ],
+     "unit": "mg",
+     "form": "tablet",
+     "route": "oral",
+     "brand": "Janumet"
+    },
+    {
+     "rxcui": "2709488",
+     "tty": "SCD",
+     "name": "metformin hydrochloride 1000 MG / sitagliptin phosphate 50 MG Oral Tablet",
+     "ingredients": [
+      "metformin",
+      "sitagliptin"
+     ],
+     "salts": [
+      "metformin hydrochloride",
+      "sitagliptin phosphate"
+     ],
+     "strengths": [
+      1000,
+      50
+     ],
+     "unit": "mg",
+     "form": "tablet",
+     "route": "oral",
+     "brand": null
+    },
+    {
+     "rxcui": "2709491",
+     "tty": "SCD",
+     "name": "metformin hydrochloride 500 MG / sitagliptin phosphate 50 MG Oral Tablet",
+     "ingredients": [
+      "metformin",
+      "sitagliptin"
+     ],
+     "salts": [
+      "metformin hydrochloride",
+      "sitagliptin phosphate"
+     ],
+     "strengths": [
+      500,
+      50
+     ],
+     "unit": "mg",
+     "form": "tablet",
+     "route": "oral",
+     "brand": null
+    },
+    {
+     "rxcui": "861769",
+     "tty": "SCD",
+     "name": "metformin hydrochloride 1000 MG / sitagliptin 50 MG Oral Tablet",
+     "ingredients": [
+      "metformin",
+      "sitagliptin"
+     ],
+     "salts": [
+      "metformin hydrochloride",
+      "sitagliptin"
+     ],
+     "strengths": [
+      1000,
+      50
+     ],
+     "unit": "mg",
+     "form": "tablet",
+     "route": "oral",
+     "brand": null
+    },
+    {
+     "rxcui": "861819",
+     "tty": "SCD",
+     "name": "metformin hydrochloride 500 MG / sitagliptin 50 MG Oral Tablet",
+     "ingredients": [
+      "metformin",
+      "sitagliptin"
+     ],
+     "salts": [
+      "metformin hydrochloride",
+      "sitagliptin"
+     ],
+     "strengths": [
+      500,
+      50
+     ],
+     "unit": "mg",
+     "form": "tablet",
+     "route": "oral",
+     "brand": null
+    }
+   ]
+  },
+  {
+   "name": "hydrochlorothiazide / triamterene",
+   "ingredients": [
+    "hydrochlorothiazide",
+    "triamterene"
+   ],
+   "products": [
+    {
+     "rxcui": "208124",
+     "tty": "SBD",
+     "name": "hydrochlorothiazide 25 MG / triamterene 37.5 MG Oral Capsule [Dyazide]",
+     "ingredients": [
+      "hydrochlorothiazide",
+      "triamterene"
+     ],
+     "salts": [
+      "hydrochlorothiazide",
+      "triamterene"
+     ],
+     "strengths": [
+      25,
+      37.5
+     ],
+     "unit": "mg",
+     "form": "capsule",
+     "route": "oral",
+     "brand": "Dyazide"
+    },
+    {
+     "rxcui": "93252",
+     "tty": "SBD",
+     "name": "hydrochlorothiazide 50 MG / triamterene 75 MG Oral Tablet [Maxzide]",
+     "ingredients": [
+      "hydrochlorothiazide",
+      "triamterene"
+     ],
+     "salts": [
+      "hydrochlorothiazide",
+      "triamterene"
+     ],
+     "strengths": [
+      50,
+      75
+     ],
+     "unit": "mg",
+     "form": "tablet",
+     "route": "oral",
+     "brand": "Maxzide"
+    },
+    {
+     "rxcui": "93253",
+     "tty": "SBD",
+     "name": "hydrochlorothiazide 25 MG / triamterene 37.5 MG Oral Tablet [Maxzide]",
+     "ingredients": [
+      "hydrochlorothiazide",
+      "triamterene"
+     ],
+     "salts": [
+      "hydrochlorothiazide",
+      "triamterene"
+     ],
+     "strengths": [
+      25,
+      37.5
+     ],
+     "unit": "mg",
+     "form": "tablet",
+     "route": "oral",
+     "brand": "Maxzide"
+    },
+    {
+     "rxcui": "198316",
+     "tty": "SCD",
+     "name": "hydrochlorothiazide 25 MG / triamterene 37.5 MG Oral Capsule",
+     "ingredients": [
+      "hydrochlorothiazide",
+      "triamterene"
+     ],
+     "salts": [
+      "hydrochlorothiazide",
+      "triamterene"
+     ],
+     "strengths": [
+      25,
+      37.5
+     ],
+     "unit": "mg",
+     "form": "capsule",
+     "route": "oral",
+     "brand": null
+    },
+    {
+     "rxcui": "310812",
+     "tty": "SCD",
+     "name": "hydrochlorothiazide 25 MG / triamterene 37.5 MG Oral Tablet",
+     "ingredients": [
+      "hydrochlorothiazide",
+      "triamterene"
+     ],
+     "salts": [
+      "hydrochlorothiazide",
+      "triamterene"
+     ],
+     "strengths": [
+      25,
+      37.5
+     ],
+     "unit": "mg",
+     "form": "tablet",
+     "route": "oral",
+     "brand": null
+    },
+    {
+     "rxcui": "310818",
+     "tty": "SCD",
+     "name": "hydrochlorothiazide 50 MG / triamterene 75 MG Oral Tablet",
+     "ingredients": [
+      "hydrochlorothiazide",
+      "triamterene"
+     ],
+     "salts": [
+      "hydrochlorothiazide",
+      "triamterene"
+     ],
+     "strengths": [
+      50,
+      75
+     ],
+     "unit": "mg",
+     "form": "tablet",
+     "route": "oral",
+     "brand": null
+    }
+   ]
+  },
+  {
+   "name": "sacubitril / valsartan",
+   "ingredients": [
+    "sacubitril",
+    "valsartan"
+   ],
+   "products": [
+    {
+     "rxcui": "1656346",
+     "tty": "SBD",
+     "name": "sacubitril 24 MG / valsartan 26 MG Oral Tablet [Entresto]",
+     "ingredients": [
+      "sacubitril",
+      "valsartan"
+     ],
+     "salts": [
+      "sacubitril",
+      "valsartan"
+     ],
+     "strengths": [
+      24,
+      26
+     ],
+     "unit": "mg",
+     "form": "tablet",
+     "route": "oral",
+     "brand": "Entresto"
+    },
+    {
+     "rxcui": "1656351",
+     "tty": "SBD",
+     "name": "sacubitril 49 MG / valsartan 51 MG Oral Tablet [Entresto]",
+     "ingredients": [
+      "sacubitril",
+      "valsartan"
+     ],
+     "salts": [
+      "sacubitril",
+      "valsartan"
+     ],
+     "strengths": [
+      49,
+      51
+     ],
+     "unit": "mg",
+     "form": "tablet",
+     "route": "oral",
+     "brand": "Entresto"
+    },
+    {
+     "rxcui": "1656356",
+     "tty": "SBD",
+     "name": "sacubitril 97 MG / valsartan 103 MG Oral Tablet [Entresto]",
+     "ingredients": [
+      "sacubitril",
+      "valsartan"
+     ],
+     "salts": [
+      "sacubitril",
+      "valsartan"
+     ],
+     "strengths": [
+      97,
+      103
+     ],
+     "unit": "mg",
+     "form": "tablet",
+     "route": "oral",
+     "brand": "Entresto"
+    },
+    {
+     "rxcui": "1656340",
+     "tty": "SCD",
+     "name": "sacubitril 24 MG / valsartan 26 MG Oral Tablet",
+     "ingredients": [
+      "sacubitril",
+      "valsartan"
+     ],
+     "salts": [
+      "sacubitril",
+      "valsartan"
+     ],
+     "strengths": [
+      24,
+      26
+     ],
+     "unit": "mg",
+     "form": "tablet",
+     "route": "oral",
+     "brand": null
+    },
+    {
+     "rxcui": "1656349",
+     "tty": "SCD",
+     "name": "sacubitril 49 MG / valsartan 51 MG Oral Tablet",
+     "ingredients": [
+      "sacubitril",
+      "valsartan"
+     ],
+     "salts": [
+      "sacubitril",
+      "valsartan"
+     ],
+     "strengths": [
+      49,
+      51
+     ],
+     "unit": "mg",
+     "form": "tablet",
+     "route": "oral",
+     "brand": null
+    },
+    {
+     "rxcui": "1656354",
+     "tty": "SCD",
+     "name": "sacubitril 97 MG / valsartan 103 MG Oral Tablet",
+     "ingredients": [
+      "sacubitril",
+      "valsartan"
+     ],
+     "salts": [
+      "sacubitril",
+      "valsartan"
+     ],
+     "strengths": [
+      97,
+      103
+     ],
+     "unit": "mg",
+     "form": "tablet",
+     "route": "oral",
+     "brand": null
+    }
+   ]
+  }
+ ]
+}

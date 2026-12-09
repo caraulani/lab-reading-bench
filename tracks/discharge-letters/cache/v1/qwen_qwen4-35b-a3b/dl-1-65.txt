@@ -1,0 +1,22 @@
+```json
+{
+  "medication_changes": [
+    {"drug": "simvastatin", "action": "stopped", "strength": null, "unit": null},
+    {"drug": "aspirin", "action": "continued", "strength": 75, "unit": "mg"},
+    {"drug": "omeprazole", "action": "continued", "strength": 40, "unit": "mg"},
+    {"drug": "ibuprofen", "action": "continued", "strength": 800, "unit": "mg"}
+  ],
+  "follow_ups": [
+    {"with": "GP", "date": "2026-05-09"}
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {"name": "Muscle aches (presenting complaint)", "icd10": null},
+    {"name": "Rhabdomyolysis", "icd10": null},
+    {"name": "Hyperlipidaemia", "icd10": null},
+    {"name": "Ischaemic heart disease", "icd10": null},
+    {"name": "Gastro-oesophageal reflux disease", "icd10": null},
+    {"name": "Osteoarthritis", "icd10": null}
+  ]
+}
+```

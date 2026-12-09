@@ -1,0 +1,5 @@
+```jsonl
+{"drug": "methotrexate", "strength": 2.5, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "weekly", "duration": 30, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "hydralazine hydrochloride", "strength": 25, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "daily", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "prozac", "strength": 40, "unit": "mg", "form": "capsule", "route": "oral", "frequency": "daily", "duration": 60, "dose": 1, "dose_unit": "capsule", "max_per_day": null, "taper": null}
+```

@@ -1,0 +1,3 @@
+{"drug": "oxycodone", "strength": 5, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "tid", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "celecoxib", "strength": 400, "unit": "mg", "form": "capsule", "route": "oral", "frequency": "qhs", "duration": null, "dose": 1, "dose_unit": "capsule", "max_per_day": null, "taper": null}
+{"drug": "apixaban", "strength": 5, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "daily", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}

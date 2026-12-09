@@ -1,0 +1,37 @@
+```json
+{
+  "medication_changes": [
+    {"drug": "ramipril", "action": "held", "strength": 10, "unit": "mg"},
+    {"drug": "naproxen", "action": "stopped", "strength": 375, "unit": "mg"},
+    {"drug": "metformin", "action": "changed", "strength": 500, "unit": "mg"},
+    {"drug": "tramadol", "action": "continued", "strength": 100, "unit": "mg"},
+    {"drug": "trazodone", "action": "continued", "strength": 100, "unit": "mg"},
+    {"drug": "amlodipine", "action": "continued", "strength": 2.5, "unit": "mg"},
+    {"drug": "paracetamol", "action": "continued", "strength": 650, "unit": "mg"},
+    {"drug": "atorvastatin", "action": "continued", "strength": 20, "unit": "mg"},
+    {"drug": "glipizide", "action": "continued", "strength": 2.5, "unit": "mg"},
+    {"drug": "tamsulosin", "action": "continued", "strength": 0.4, "unit": "mg"},
+    {"drug": "omeprazole", "action": "continued", "strength": 10, "unit": "mg"},
+    {"drug": "apixaban", "action": "continued", "strength": 5, "unit": "mg"}
+  ],
+  "follow_ups": [
+    {"with": "Renal team (renal clinic)", "date": "2026-07-21"},
+    {"with": "GP", "date": "2026-08-01"}
+  ],
+  "pending_results": [
+    "Renal ultrasound report"
+  ],
+  "diagnoses": [
+    {"name": "Dehydration", "icd10": null},
+    {"name": "Acute kidney injury", "icd10": null},
+    {"name": "Hypertension", "icd10": null},
+    {"name": "Osteoarthritis", "icd10": null},
+    {"name": "Type 2 diabetes", "icd10": null},
+    {"name": "Depression", "icd10": null},
+    {"name": "Hyperlipidaemia", "icd10": null},
+    {"name": "Benign prostatic hyperplasia", "icd10": null},
+    {"name": "Gastro-oesophageal reflux disease", "icd10": null},
+    {"name": "Permanent atrial fibrillation", "icd10": null}
+  ]
+}
+```

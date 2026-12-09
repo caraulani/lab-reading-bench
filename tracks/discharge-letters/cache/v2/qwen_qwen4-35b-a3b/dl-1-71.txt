@@ -1,0 +1,31 @@
+```json
+{
+  "medication_changes": [
+    {"drug": "Doxycyclin", "action": "started", "strength": 100, "unit": "mg"},
+    {"drug": "Amoxicillin", "action": "started", "strength": 500, "unit": "mg"},
+    {"drug": "Glibenclamid", "action": "continued", "strength": 5, "unit": "mg"},
+    {"drug": "Metformin", "action": "continued", "strength": 1000, "unit": "mg"},
+    {"drug": "Kaliumchlorid", "action": "continued", "strength": 10, "unit": "mmol"},
+    {"drug": "Hydralazin", "action": "continued", "strength": 50, "unit": "mg"},
+    {"drug": "Losartan", "action": "stopped", "strength": 50, "unit": "mg"},
+    {"drug": "Clonidin", "action": "continued", "strength": 0.3, "unit": "mg"},
+    {"drug": "Clonazepam", "action": "continued", "strength": 1, "unit": "mg"}
+  ],
+  "follow_ups": [
+    {"with": "Hausarzt (general practitioner)", "date": "2026-09-21"}
+  ],
+  "pending_results": [
+    "Sputumkultur (sputum culture)",
+    "Legionellen-Antigen im Urin (urine legionella antigen)",
+    "Blutkulturen (blood cultures)"
+  ],
+  "diagnoses": [
+    {"name": "Fieber (admission reason)", "icd10": null},
+    {"name": "Ambulant erworbene Pneumonie", "icd10": null},
+    {"name": "Diabetes mellitus Typ 2", "icd10": null},
+    {"name": "Hypokaliämie", "icd10": null},
+    {"name": "Arterielle Hypertonie", "icd10": null},
+    {"name": "Panikstörung", "icd10": null}
+  ]
+}
+```

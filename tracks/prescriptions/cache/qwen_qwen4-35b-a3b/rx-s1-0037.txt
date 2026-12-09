@@ -1,0 +1,1 @@
+{"drug": "enoxaparin", "strength": 100, "unit": "mg/mL", "form": "prefilled syringe", "route": "subcutaneous", "frequency": "q12h", "duration": 30, "dose": 0.6, "dose_unit": "mL", "max_per_day": null, "taper": null}

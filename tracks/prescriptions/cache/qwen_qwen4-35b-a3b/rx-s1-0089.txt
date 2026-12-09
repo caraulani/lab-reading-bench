@@ -1,0 +1,2 @@
+{"drug": "metformin", "strength": 1000, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "daily", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "testosterone", "strength": 100, "unit": "mg/mL", "form": "injection", "route": "intramuscular", "frequency": "weekly", "duration": 14, "dose": 1, "dose_unit": "mL", "max_per_day": null, "taper": null}

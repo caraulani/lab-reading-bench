@@ -1,0 +1,43 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "sertraline",
+      "action": "held",
+      "strength": 150,
+      "unit": "mg"
+    },
+    {
+      "drug": "glipizide",
+      "action": "continued",
+      "strength": 2.5,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "GP",
+      "date": "2026-12-13"
+    }
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {
+      "name": "Confusion",
+      "icd10": null
+    },
+    {
+      "name": "Hyponatraemia",
+      "icd10": null
+    },
+    {
+      "name": "Depression",
+      "icd10": null
+    },
+    {
+      "name": "Type 2 diabetes",
+      "icd10": null
+    }
+  ]
+}
+```

@@ -1,0 +1,568 @@
+{
+ "fetched": "2026-12-09",
+ "sources": {
+  "ISMP": {
+   "title": "ISMP List of Error-Prone Abbreviations, Symbols, and Dose Designations (2024)",
+   "url": "https://online.ecri.org/hubfs/ISMP/Resources/ISMP_ErrorProneAbbreviation_List.pdf",
+   "sha256": "e8866f79d66a110ddafa8f5b1919f4c8b71eeb867c7029d366f5b3de46f1d07a",
+   "bytes": 330358
+  },
+  "LASA": {
+   "title": "ISMP List of Confused Drug Names (updated through June 2024)",
+   "url": "https://online.ecri.org/hubfs/ISMP/Resources/ISMP_ConfusedDrugNames.pdf",
+   "sha256": "e3c4f0d685259d7f0fb4c864f380c5f11e4ca4ce04e981fc6f7a29167b36a2eb",
+   "bytes": 661766
+  },
+  "MN": {
+   "title": "Minnesota Board of Pharmacy, Partial list of prescription abbreviations",
+   "url": "https://www.mn.gov/boards/assets/prescription%20abbreviations_tcm21-26882.pdf",
+   "sha256": "2f86f795e71d7848401d70c8bc41c8d2ef831354e65bf984702b65bbf84b2d60",
+   "bytes": 246963
+  },
+  "WA": {
+   "title": "Government of Western Australia, Department of Health: Acceptable Prescribing Terms and Abbreviations (poster, Jan 2017)",
+   "url": "https://fhhs.health.wa.gov.au/~/media/Files/Corporate/general-documents/WATAG/WAMSG/Acceptable-Prescribing-Terms-and-Abbreviations-Poster.pdf",
+   "sha256": "fe98372e47c0eef65efbb7aef2e34177aefca341deb1cedaa37404f89aad1584",
+   "bytes": 894928
+  }
+ },
+ "abbreviations": [
+  {
+   "token": "bid",
+   "field": "frequency",
+   "value": "bid",
+   "source": "MN",
+   "ismp": false,
+   "evidence": [
+    "b.d./b.i.d. bis in die twice daily"
+   ]
+  },
+  {
+   "token": "BID",
+   "field": "frequency",
+   "value": "bid",
+   "source": "MN",
+   "ismp": false,
+   "evidence": [
+    "b.d./b.i.d. bis in die twice daily"
+   ]
+  },
+  {
+   "token": "b.i.d.",
+   "field": "frequency",
+   "value": "bid",
+   "source": "MN",
+   "ismp": false,
+   "evidence": [
+    "b.d./b.i.d. bis in die twice daily"
+   ]
+  },
+  {
+   "token": "BD",
+   "field": "frequency",
+   "value": "bid",
+   "source": "MN",
+   "ismp": false,
+   "evidence": [
+    "b.d./b.i.d. bis in die twice daily"
+   ]
+  },
+  {
+   "token": "b.d.",
+   "field": "frequency",
+   "value": "bid",
+   "source": "MN",
+   "ismp": false,
+   "evidence": [
+    "b.d./b.i.d. bis in die twice daily"
+   ]
+  },
+  {
+   "token": "tid",
+   "field": "frequency",
+   "value": "tid",
+   "source": "MN",
+   "ismp": false,
+   "evidence": [
+    "t.i.d. ter in die three times a day"
+   ]
+  },
+  {
+   "token": "TID",
+   "field": "frequency",
+   "value": "tid",
+   "source": "MN",
+   "ismp": false,
+   "evidence": [
+    "t.i.d. ter in die three times a day"
+   ]
+  },
+  {
+   "token": "t.i.d.",
+   "field": "frequency",
+   "value": "tid",
+   "source": "MN",
+   "ismp": false,
+   "evidence": [
+    "t.i.d. ter in die three times a day"
+   ]
+  },
+  {
+   "token": "TDS",
+   "field": "frequency",
+   "value": "tid",
+   "source": "MN",
+   "ismp": false,
+   "evidence": [
+    "t.d.s. ter die sumendum three times a day"
+   ]
+  },
+  {
+   "token": "t.d.s.",
+   "field": "frequency",
+   "value": "tid",
+   "source": "MN",
+   "ismp": false,
+   "evidence": [
+    "t.d.s. ter die sumendum three times a day"
+   ]
+  },
+  {
+   "token": "qid",
+   "field": "frequency",
+   "value": "qid",
+   "source": "MN",
+   "ismp": false,
+   "evidence": [
+    "q.i.d. quater in die four times a day"
+   ]
+  },
+  {
+   "token": "QID",
+   "field": "frequency",
+   "value": "qid",
+   "source": "MN",
+   "ismp": false,
+   "evidence": [
+    "q.i.d. quater in die four times a day"
+   ]
+  },
+  {
+   "token": "q.i.d.",
+   "field": "frequency",
+   "value": "qid",
+   "source": "MN",
+   "ismp": false,
+   "evidence": [
+    "q.i.d. quater in die four times a day"
+   ]
+  },
+  {
+   "token": "QDS",
+   "field": "frequency",
+   "value": "qid",
+   "source": "MN",
+   "ismp": false,
+   "evidence": [
+    "q.d.s. quater die sumendus four times a day"
+   ]
+  },
+  {
+   "token": "q.d.s.",
+   "field": "frequency",
+   "value": "qid",
+   "source": "MN",
+   "ismp": false,
+   "evidence": [
+    "q.d.s. quater die sumendus four times a day"
+   ]
+  },
+  {
+   "token": "qhs",
+   "field": "frequency",
+   "value": "qhs",
+   "source": "MN",
+   "ismp": false,
+   "evidence": [
+    "q.h.s. quaque hora somni every night at bedtime"
+   ]
+  },
+  {
+   "token": "QHS",
+   "field": "frequency",
+   "value": "qhs",
+   "source": "MN",
+   "ismp": false,
+   "evidence": [
+    "q.h.s. quaque hora somni every night at bedtime"
+   ]
+  },
+  {
+   "token": "q.h.s.",
+   "field": "frequency",
+   "value": "qhs",
+   "source": "MN",
+   "ismp": false,
+   "evidence": [
+    "q.h.s. quaque hora somni every night at bedtime"
+   ]
+  },
+  {
+   "token": "hs",
+   "field": "frequency",
+   "value": "qhs",
+   "source": "MN",
+   "ismp": false,
+   "evidence": [
+    "h.s. hora somni at bedtime"
+   ]
+  },
+  {
+   "token": "h.s.",
+   "field": "frequency",
+   "value": "qhs",
+   "source": "MN",
+   "ismp": false,
+   "evidence": [
+    "h.s. hora somni at bedtime"
+   ]
+  },
+  {
+   "token": "nocte",
+   "field": "frequency",
+   "value": "qhs",
+   "source": "MN",
+   "ismp": false,
+   "evidence": [
+    "noct. nocte at night"
+   ]
+  },
+  {
+   "token": "QWK",
+   "field": "frequency",
+   "value": "weekly",
+   "source": "MN",
+   "ismp": false,
+   "evidence": [
+    "QWK every week"
+   ]
+  },
+  {
+   "token": "q4h",
+   "field": "frequency",
+   "value": "q4h",
+   "source": "MN",
+   "ismp": false,
+   "evidence": [
+    "q.1h quaque 1 hora every 1 hour",
+    "can replace \"1\" with other numbers"
+   ]
+  },
+  {
+   "token": "q.4h",
+   "field": "frequency",
+   "value": "q4h",
+   "source": "MN",
+   "ismp": false,
+   "evidence": [
+    "q.1h quaque 1 hora every 1 hour",
+    "can replace \"1\" with other numbers"
+   ]
+  },
+  {
+   "token": "q6h",
+   "field": "frequency",
+   "value": "q6h",
+   "source": "MN",
+   "ismp": false,
+   "evidence": [
+    "q.1h quaque 1 hora every 1 hour",
+    "can replace \"1\" with other numbers"
+   ]
+  },
+  {
+   "token": "q.6h",
+   "field": "frequency",
+   "value": "q6h",
+   "source": "MN",
+   "ismp": false,
+   "evidence": [
+    "q.1h quaque 1 hora every 1 hour",
+    "can replace \"1\" with other numbers"
+   ]
+  },
+  {
+   "token": "q8h",
+   "field": "frequency",
+   "value": "q8h",
+   "source": "MN",
+   "ismp": false,
+   "evidence": [
+    "q.1h quaque 1 hora every 1 hour",
+    "can replace \"1\" with other numbers"
+   ]
+  },
+  {
+   "token": "q.8h",
+   "field": "frequency",
+   "value": "q8h",
+   "source": "MN",
+   "ismp": false,
+   "evidence": [
+    "q.1h quaque 1 hora every 1 hour",
+    "can replace \"1\" with other numbers"
+   ]
+  },
+  {
+   "token": "q12h",
+   "field": "frequency",
+   "value": "q12h",
+   "source": "MN",
+   "ismp": false,
+   "evidence": [
+    "q.1h quaque 1 hora every 1 hour",
+    "can replace \"1\" with other numbers"
+   ]
+  },
+  {
+   "token": "q.12h",
+   "field": "frequency",
+   "value": "q12h",
+   "source": "MN",
+   "ismp": false,
+   "evidence": [
+    "q.1h quaque 1 hora every 1 hour",
+    "can replace \"1\" with other numbers"
+   ]
+  },
+  {
+   "token": "prn",
+   "field": "frequency",
+   "value": "prn",
+   "source": "MN",
+   "ismp": false,
+   "evidence": [
+    "prn pro re nata as needed"
+   ]
+  },
+  {
+   "token": "PRN",
+   "field": "frequency",
+   "value": "prn",
+   "source": "MN",
+   "ismp": false,
+   "evidence": [
+    "prn pro re nata as needed"
+   ]
+  },
+  {
+   "token": "p.r.n.",
+   "field": "frequency",
+   "value": "prn",
+   "source": "MN",
+   "ismp": false,
+   "evidence": [
+    "prn pro re nata as needed"
+   ]
+  },
+  {
+   "token": "PO",
+   "field": "route",
+   "value": "oral",
+   "source": "MN",
+   "ismp": false,
+   "evidence": [
+    "p.o. per os by mouth or orally"
+   ]
+  },
+  {
+   "token": "po",
+   "field": "route",
+   "value": "oral",
+   "source": "MN",
+   "ismp": false,
+   "evidence": [
+    "p.o. per os by mouth or orally"
+   ]
+  },
+  {
+   "token": "p.o.",
+   "field": "route",
+   "value": "oral",
+   "source": "MN",
+   "ismp": false,
+   "evidence": [
+    "p.o. per os by mouth or orally"
+   ]
+  },
+  {
+   "token": "subcut",
+   "field": "route",
+   "value": "subcutaneous",
+   "source": "MN",
+   "ismp": false,
+   "evidence": [
+    "SC, subc, subcut,",
+    "subcutaneous"
+   ]
+  },
+  {
+   "token": "IM",
+   "field": "route",
+   "value": "intramuscular",
+   "source": "MN",
+   "ismp": false,
+   "evidence": [
+    "IM intramuscular"
+   ]
+  },
+  {
+   "token": "SL",
+   "field": "route",
+   "value": "sublingual",
+   "source": "MN",
+   "ismp": false,
+   "evidence": [
+    "SL sublingually, under the tongue"
+   ]
+  },
+  {
+   "token": "q.a.m.",
+   "field": "frequency",
+   "value": "daily",
+   "source": "MN",
+   "ismp": false,
+   "evidence": [
+    "q.a.m. quaque die ante meridiem every day before noon"
+   ]
+  },
+  {
+   "token": "mane",
+   "field": "frequency",
+   "value": "daily",
+   "source": "WA",
+   "ismp": false,
+   "evidence": [
+    "(in the) morning morning, mane"
+   ]
+  },
+  {
+   "token": "night",
+   "field": "frequency",
+   "value": "qhs",
+   "source": "WA",
+   "ismp": false,
+   "evidence": [
+    "(at) night night, nocte"
+   ]
+  },
+  {
+   "token": "4 hrly",
+   "field": "frequency",
+   "value": "q4h",
+   "source": "WA",
+   "ismp": false,
+   "evidence": [
+    "every 4 hours every 4 hrs, 4 hourly, 4 hrly"
+   ]
+  },
+  {
+   "token": "4 hourly",
+   "field": "frequency",
+   "value": "q4h",
+   "source": "WA",
+   "ismp": false,
+   "evidence": [
+    "every 4 hours every 4 hrs, 4 hourly, 4 hrly"
+   ]
+  },
+  {
+   "token": "6 hrly",
+   "field": "frequency",
+   "value": "q6h",
+   "source": "WA",
+   "ismp": false,
+   "evidence": [
+    "every 6 hours every 6 hrs, 6 hourly, 6 hrly"
+   ]
+  },
+  {
+   "token": "6 hourly",
+   "field": "frequency",
+   "value": "q6h",
+   "source": "WA",
+   "ismp": false,
+   "evidence": [
+    "every 6 hours every 6 hrs, 6 hourly, 6 hrly"
+   ]
+  },
+  {
+   "token": "8 hrly",
+   "field": "frequency",
+   "value": "q8h",
+   "source": "WA",
+   "ismp": false,
+   "evidence": [
+    "every 8 hours every 8 hrs, 8 hourly, 8 hrly"
+   ]
+  },
+  {
+   "token": "8 hourly",
+   "field": "frequency",
+   "value": "q8h",
+   "source": "WA",
+   "ismp": false,
+   "evidence": [
+    "every 8 hours every 8 hrs, 8 hourly, 8 hrly"
+   ]
+  },
+  {
+   "token": "subling",
+   "field": "route",
+   "value": "sublingual",
+   "source": "WA",
+   "ismp": false,
+   "evidence": [
+    "sublingual subling"
+   ]
+  },
+  {
+   "token": "microgram",
+   "field": "unit",
+   "value": "mcg",
+   "source": "WA",
+   "ismp": false,
+   "evidence": [
+    "microgram(s) microgram, microg"
+   ]
+  },
+  {
+   "token": "micrograms",
+   "field": "unit",
+   "value": "mcg",
+   "source": "WA",
+   "ismp": false,
+   "evidence": [
+    "microgram(s) microgram, microg"
+   ]
+  },
+  {
+   "token": "microg",
+   "field": "unit",
+   "value": "mcg",
+   "source": "WA",
+   "ismp": false,
+   "evidence": [
+    "microgram(s) microgram, microg"
+   ]
+  }
+ ],
+ "nte": {
+  "token": "N.T.E.",
+  "meaning": "not to exceed",
+  "source": "MN",
+  "evidence": [
+   "N.T.E. not to exceed"
+  ]
+ }
+}

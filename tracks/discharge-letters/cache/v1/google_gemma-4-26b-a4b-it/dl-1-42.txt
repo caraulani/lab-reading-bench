@@ -1,0 +1,47 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "digoxin",
+      "action": "started",
+      "strength": 0.25,
+      "unit": "mg"
+    },
+    {
+      "drug": "apixaban",
+      "action": "started",
+      "strength": 5,
+      "unit": "mg"
+    },
+    {
+      "drug": "pantoprazole",
+      "action": "continued",
+      "strength": 40,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "Cardiology",
+      "date": "2026-09-12"
+    }
+  ],
+  "pending_results": [
+    "TSH"
+  ],
+  "diagnoses": [
+    {
+      "name": "Palpitations",
+      "icd10": "R00.2"
+    },
+    {
+      "name": "Atrial fibrillation",
+      "icd10": "I48.91"
+    },
+    {
+      "name": "Gastroesophageal reflux disease",
+      "icd10": "K21.9"
+    }
+  ]
+}
+```

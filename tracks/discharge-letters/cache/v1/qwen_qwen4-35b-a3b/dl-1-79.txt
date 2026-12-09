@@ -1,0 +1,24 @@
+```json
+{
+  "medication_changes": [
+    {"drug": "omeprazole", "action": "started", "strength": 10, "unit": "mg"},
+    {"drug": "aspirin", "action": "continued", "strength": 75, "unit": "mg"},
+    {"drug": "metformin", "action": "continued", "strength": 1000, "unit": "mg"},
+    {"drug": "levothyroxine", "action": "continued", "strength": 125, "unit": "mcg"},
+    {"drug": "warfarin", "action": "held", "strength": null, "unit": null}
+  ],
+  "follow_ups": [
+    {"with": "gastroenterology team", "date": "2026-10-14"},
+    {"with": "GP", "date": "2026-10-23"}
+  ],
+  "pending_results": ["gastric biopsy histology"],
+  "diagnoses": [
+    {"name": "Melaena", "icd10": null},
+    {"name": "Bleeding gastric ulcer", "icd10": null},
+    {"name": "Permanent atrial fibrillation", "icd10": null},
+    {"name": "Ischaemic heart disease", "icd10": null},
+    {"name": "Type 2 diabetes", "icd10": null},
+    {"name": "Hypothyroidism", "icd10": null}
+  ]
+}
+```

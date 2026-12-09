@@ -1,0 +1,65 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "carvedilol",
+      "action": "held",
+      "strength": null,
+      "unit": null
+    },
+    {
+      "drug": "losartan",
+      "action": "stopped",
+      "strength": null,
+      "unit": null
+    },
+    {
+      "drug": "amlodipine",
+      "action": "continued",
+      "strength": null,
+      "unit": null
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "GP",
+      "date": "2026-10-06"
+    }
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {
+      "name": "Hypotension",
+      "icd10": null
+    },
+    {
+      "name": "Heart failure with reduced ejection fraction",
+      "icd10": "I50.9"
+    },
+    {
+      "name": "Hypertension",
+      "icd10": "I10"
+    },
+    {
+      "name": "Permanent atrial fibrillation",
+      "icd10": "R30"
+    },
+    {
+      "name": "Ischaemic heart disease",
+      "icd10": "I25.9"
+    },
+    {
+      "name": "Osteoarthritis",
+      "icd10": "M19.9"
+    },
+    {
+      "name": "Hyperlipidaemia",
+      "icd10": "E78.5"
+    },
+    {
+      "name": "Anxiety",
+      "icd10": "F41.9"
+    }
+  ]
+}
+```

@@ -1,0 +1,26 @@
+{
+  "medication_changes": [
+    {"drug": "amlodipine", "action": "held", "strength": 10, "unit": "mg"},
+    {"drug": "furosemide (Lasix)", "action": "held", "strength": 40, "unit": "mg"},
+    {"drug": "carvedilol (Coreg)", "action": "held", "strength": 12.5, "unit": "mg"},
+    {"drug": "hydralazine", "action": "continued", "strength": 50, "unit": "mg"},
+    {"drug": "Vistaril (hydroxyzine)", "action": "stopped", "strength": 10, "unit": "mg"},
+    {"drug": "clonidine", "action": "continued", "strength": 0.1, "unit": "mg"},
+    {"drug": "spironolactone", "action": "continued", "strength": 50, "unit": "mg"},
+    {"drug": "ibuprofen", "action": "continued", "strength": 800, "unit": "mg"},
+    {"drug": "trazodone", "action": "continued", "strength": 50, "unit": "mg"}
+  ],
+  "follow_ups": [
+    {"with": "Primary care provider", "date": "2026-04-27"}
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {"name": "Syncope", "icd10": null},
+    {"name": "Hypotension", "icd10": null},
+    {"name": "Hypertension", "icd10": null},
+    {"name": "Chronic systolic heart failure", "icd10": null},
+    {"name": "Anxiety disorder", "icd10": null},
+    {"name": "Osteoarthritis", "icd10": null},
+    {"name": "Depression", "icd10": null}
+  ]
+}

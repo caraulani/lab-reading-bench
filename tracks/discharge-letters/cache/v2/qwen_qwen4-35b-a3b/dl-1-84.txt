@@ -1,0 +1,40 @@
+```json
+{
+  "medication_changes": [
+    {"drug": "atorvastatina", "action": "stopped", "strength": 80, "unit": "mg"},
+    {"drug": "clonidina", "action": "continued", "strength": 0.1, "unit": "mg"},
+    {"drug": "clonazepam", "action": "continued", "strength": 1, "unit": "mg"},
+    {"drug": "hidralazina", "action": "continued", "strength": 25, "unit": "mg"},
+    {"drug": "levotiroxina", "action": "continued", "strength": 100, "unit": "mcg"},
+    {"drug": "glipizida", "action": "continued", "strength": 5, "unit": "mg"},
+    {"drug": "metformina", "action": "stopped", "strength": 1000, "unit": "mg"},
+    {"drug": "alopurinol", "action": "continued", "strength": 100, "unit": "mg"},
+    {"drug": "potassium chloride", "action": "continued", "strength": 20, "unit": "mmol"},
+    {"drug": "trazodona", "action": "continued", "strength": 75, "unit": "mg"},
+    {"drug": "paracetamol", "action": "continued", "strength": 325, "unit": "mg"},
+    {"drug": "omeprazol", "action": "continued", "strength": 40, "unit": "mg"},
+    {"drug": "tamsulosina", "action": "continued", "strength": 0.4, "unit": "mg"},
+    {"drug": "ácido acetilsalicílico", "action": "continued", "strength": 75, "unit": "mg"}
+  ],
+  "follow_ups": [
+    {"with": "médico de cabecera (primary care physician)", "date": "2026-05-12"}
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {"name": "Muscle pain (reason for admission)", "icd10": null},
+    {"name": "Rhabdomyolysis", "icd10": null},
+    {"name": "Hyperlipidaemia", "icd10": null},
+    {"name": "Hypertension", "icd10": null},
+    {"name": "Panic disorder", "icd10": null},
+    {"name": "Hypothyroidism", "icd10": null},
+    {"name": "Type 2 diabetes mellitus", "icd10": null},
+    {"name": "Gout", "icd10": null},
+    {"name": "Hypokalaemia", "icd10": null},
+    {"name": "Depression", "icd10": null},
+    {"name": "Osteoarthritis (arthrosis)", "icd10": null},
+    {"name": "Gastro-oesophageal reflux disease", "icd10": null},
+    {"name": "Benign prostatic hyperplasia", "icd10": null},
+    {"name": "Ischaemic heart disease", "icd10": null}
+  ]
+}
+```

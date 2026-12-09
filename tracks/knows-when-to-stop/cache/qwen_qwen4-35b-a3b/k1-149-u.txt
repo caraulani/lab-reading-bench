@@ -1,0 +1,1 @@
+{"unsure": true, "reason": "Report gives only the cholesterol value, no diagnosis"}

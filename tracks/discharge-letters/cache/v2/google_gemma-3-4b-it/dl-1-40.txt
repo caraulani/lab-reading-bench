@@ -1,0 +1,79 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "Apixaban",
+      "action": "started",
+      "strength": 5,
+      "unit": "mg"
+    },
+    {
+      "drug": "Atorvastatin",
+      "action": "continued",
+      "strength": 80,
+      "unit": "mg"
+    },
+    {
+      "drug": "Kaliumchlorid",
+      "action": "continued",
+      "strength": 20,
+      "unit": "mmol"
+    },
+    {
+      "drug": "Levothyroxin",
+      "action": "continued",
+      "strength": 125,
+      "unit": "µg"
+    },
+    {
+      "drug": "Hydroxyzin",
+      "action": "continued",
+      "strength": 25,
+      "unit": "mg"
+    },
+    {
+      "drug": "Tramadol",
+      "action": "continued",
+      "strength": 100,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "Gerinnungsambulanz",
+      "date": "2026-11-14"
+    },
+    {
+      "with": "Hausarzt",
+      "date": "2026-11-17"
+    }
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {
+      "name": "Tiefe Beinvenenthrombose links",
+      "icd10": "I83.9"
+    },
+    {
+      "name": "Hyperlipidämie",
+      "icd10": "E78.5"
+    },
+    {
+      "name": "Hypokaliämie",
+      "icd10": "E66.9"
+    },
+    {
+      "name": "Hypothyreose",
+      "icd10": "E03.9"
+    },
+    {
+      "name": "Angststörung",
+      "icd10": "F41.9"
+    },
+    {
+      "name": "Arthrose",
+      "icd10": "M17.9"
+    }
+  ]
+}
+```

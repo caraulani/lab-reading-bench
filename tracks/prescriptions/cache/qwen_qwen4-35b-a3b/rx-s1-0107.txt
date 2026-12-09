@@ -1,0 +1,7 @@
+{"drug": "quetiapine", "strength": 200, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "daily", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "pantoprazole", "strength": 40, "unit": "mg", "form": "delayed-release tablet", "route": "oral", "frequency": "bid", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "bupropion", "strength": 75, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "daily", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "alprazolam", "strength": 2, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "q4h prn", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "nitrofurantoin", "strength": 5, "unit": "mg/mL", "form": "oral suspension", "route": "oral", "frequency": "qid", "duration": 7, "dose": 7.5, "dose_unit": "mL", "max_per_day": null, "taper": null}
+{"drug": "pravastatin", "strength": 60, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "daily", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "escitalopram", "strength": 15, "unit": "mg", "form": "capsule", "route": "oral", "frequency": "qhs", "duration": null, "dose": 1, "dose_unit": "capsule", "max_per_day": null, "taper": null}

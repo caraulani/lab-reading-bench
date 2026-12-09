@@ -1,0 +1,93 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "Ciprofloxacin",
+      "action": "started",
+      "strength": 500,
+      "unit": "mg"
+    },
+    {
+      "drug": "Trazodon",
+      "action": "continued",
+      "strength": 50,
+      "unit": "mg"
+    },
+    {
+      "drug": "Pantoprazol",
+      "action": "continued",
+      "strength": 20,
+      "unit": "mg"
+    },
+    {
+      "drug": "Levothyroxin",
+      "action": "continued",
+      "strength": 112,
+      "unit": "µg"
+    },
+    {
+      "drug": "Hydroxyzin",
+      "action": "continued",
+      "strength": 50,
+      "unit": "mg"
+    },
+    {
+      "drug": "Ramipril",
+      "action": "continued",
+      "strength": 5,
+      "unit": "mg"
+    },
+    {
+      "drug": "Metoprolol",
+      "action": "stopped",
+      "strength": 37.5,
+      "unit": "mg"
+    },
+    {
+      "drug": "Spironolacton",
+      "action": "continued",
+      "strength": 50,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "Hausarzt (GP)",
+      "date": "2026-11-04"
+    }
+  ],
+  "pending_results": [
+    "Urinkultur"
+  ],
+  "diagnoses": [
+    {
+      "name": "Akute Pyelonephritis",
+      "icd10": null
+    },
+    {
+      "name": "Depression",
+      "icd10": null
+    },
+    {
+      "name": "Gastroösophageale Refluxkrankheit",
+      "icd10": null
+    },
+    {
+      "name": "Hypothyreose",
+      "icd10": null
+    },
+    {
+      "name": "Angststörung",
+      "icd10": null
+    },
+    {
+      "name": "Arterielle Hypertonie",
+      "icd10": null
+    },
+    {
+      "name": "Chronische Herzinsuffizienz mit reduzierter Ejektionsfraktion",
+      "icd10": null
+    }
+  ]
+}
+```

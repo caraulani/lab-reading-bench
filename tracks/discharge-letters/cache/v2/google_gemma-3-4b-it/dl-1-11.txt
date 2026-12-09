@@ -1,0 +1,73 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "metformin",
+      "action": "stopped",
+      "strength": null,
+      "unit": null
+    },
+    {
+      "drug": "losartan",
+      "action": "held",
+      "strength": null,
+      "unit": null
+    },
+    {
+      "drug": "ibuprofen",
+      "action": "stopped",
+      "strength": null,
+      "unit": null
+    },
+    {
+      "drug": "warfarin",
+      "action": "continued",
+      "strength": 3,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "Nephrology",
+      "date": "2026-10-07"
+    },
+    {
+      "with": "primary care provider",
+      "date": "2026-09-13"
+    }
+  ],
+  "pending_results": [
+    "renal ultrasound report"
+  ],
+  "diagnoses": [
+    {
+      "name": "Dehydration",
+      "icd10": "E86.0"
+    },
+    {
+      "name": "Acute kidney injury",
+      "icd10": "N17.9"
+    },
+    {
+      "name": "Osteoarthritis",
+      "icd10": "M19.90"
+    },
+    {
+      "name": "Hypertension",
+      "icd10": "I10"
+    },
+    {
+      "name": "Type 2 diabetes mellitus",
+      "icd10": "E11.9"
+    },
+    {
+      "name": "Panic disorder",
+      "icd10": "F41.0"
+    },
+    {
+      "name": "Chronic atrial fibrillation",
+      "icd10": "I48.20"
+    }
+  ]
+}
+```

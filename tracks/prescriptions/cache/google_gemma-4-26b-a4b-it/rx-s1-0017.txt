@@ -1,0 +1,5 @@
+{"drug": "naproxen", "strength": 375, "unit": "mg", "form": "delayed-release tablet", "route": "oral", "frequency": "q6h prn", "duration": 3, "dose": 1, "dose_unit": "tablet", "max_per_day": 4, "taper": null}
+{"drug": "lorazepam", "strength": 2, "unit": "mg/mL", "form": "oral solution", "route": "oral", "frequency": "q8h prn", "duration": null, "dose": 5, "dose_unit": "mL", "max_per_day": 7.5, "taper": null}
+{"drug": "methotrexate", "strength": 5, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "weekly", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "losartan / hydrochlorothiazide", "strength": [100, 12.5], "unit": "mg", "form": "tablet", "route": "oral", "frequency": "daily", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}
+{"drug": "clonazepam", "strength": 2, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "daily", "duration": null, "dose": 2, "dose_unit": "tablet", "max_per_day": null, "taper": null}

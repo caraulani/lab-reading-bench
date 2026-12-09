@@ -1,0 +1,57 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "ramipril",
+      "action": "stopped",
+      "strength": 5,
+      "unit": "mg"
+    },
+    {
+      "drug": "naproxeno",
+      "action": "stopped",
+      "strength": 500,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "Nefrología",
+      "date": "2026-03-06"
+    },
+    {
+      "with": "su médico de atención primaria",
+      "date": "2026-03-26"
+    }
+  ],
+  "pending_results": [
+    "informe de la ecografía renal"
+  ],
+  "diagnoses": [
+    {
+      "name": "Fracaso renal agudo",
+      "icd10": "N18.9"
+    },
+    {
+      "name": "Hipertensión arterial",
+      "icd10": "I10"
+    },
+    {
+      "name": "Artrosis",
+      "icd10": "M19.9"
+    },
+    {
+      "name": "Hiperlipidemia",
+      "icd10": "E78.5"
+    },
+    {
+      "name": "Diabetes mellitus tipo 2",
+      "icd10": "E11.9"
+    },
+    {
+      "name": "Cardiopatía isquémica",
+      "icd10": "I25.9"
+    }
+  ]
+}
+```

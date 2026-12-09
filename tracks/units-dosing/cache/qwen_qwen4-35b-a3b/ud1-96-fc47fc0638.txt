@@ -1,0 +1,1 @@
+{"value": 16.6, "unit": "mcg/kg/min"}

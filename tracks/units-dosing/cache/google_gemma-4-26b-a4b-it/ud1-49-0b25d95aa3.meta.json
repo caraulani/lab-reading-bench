@@ -1,0 +1,33 @@
+{
+ "requested": "google/gemma-4-26b-a4b-it",
+ "prompt_sha256": "ba9d4fda143af834348bfd6110cbc528453e6c6dedf57ac410c8035225e7e6ad",
+ "item": "Label excerpt (Acyclovir Sodium Injection 50 mg/mL (AuroMedics); DailyMed setid d3ab226c-677d-4cb7-85cb-1c2e5012f40d):\n\"HERPES SIMPLEX INFECTIONS MUCOSAL AND CUTANEOUS HERPES SIMPLEX (HSV-1 AND HSV-2) INFECTIONS IN IMMUNOCOMPROMISED PATIENTS Adults and Adolescents (12 years of age and older) 5 mg/kg infused at a constant rate over 1 hour, every 8 hours for 7 days. Pediatrics (Under 12 years of age) 10 mg/kg infused at a constant rate over 1 hour, every 8 hours for 7 days. SEVERE INITIAL CLINICAL EPISODES OF HERPES GENITALIS Adults and Adolescents (12 years of age and older) 5 mg/kg infused at a constant rate over 1 hour, every 8 hours for 5 days. HERPES SIMPLEX ENCEPHALITIS Adults and Adolescents (12 years of age and older) 10 mg/kg infused at a constant rate over 1 hour, every 8 hours for 10 days. Pediatrics (3 months to 12 years of age) 20 mg/kg infused at a constant rate over 1 hour, every 8 hours for 10 days. [...] Table 5: Dosage Adjustments for Patients with Renal Impairment Creatinine Clearance(mL/min/1.73 m2) Percent of Recommended Dose Dosing Interval (hours) >50 100% 8 25 to 50 100% 12 10 to 25 100% 24 0 to 10 50% 24\"\n\nPatient: adult, herpes simplex encephalitis, 56 kg, creatinine clearance 32 mL/min/1.73 m2.\nWhat is the total daily dose in mg?",
+ "id": "gen-1796800039-JqySygEMUQl1DgC6bNC5",
+ "model": "google/gemma-4-26b-a4b-it",
+ "provider": "CoreWeave",
+ "created": 1796800039,
+ "usage": {
+  "prompt_tokens": 634,
+  "completion_tokens": 20,
+  "total_tokens": 654,
+  "cost": 0.0000614,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 160,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0000614,
+   "upstream_inference_prompt_cost": 0.0000554,
+   "upstream_inference_completions_cost": 0.000006
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "saved": "2026-12-09T07:07:20.015Z"
+}

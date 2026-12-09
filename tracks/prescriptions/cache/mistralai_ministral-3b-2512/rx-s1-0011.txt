@@ -1,0 +1,3 @@
+```json
+{"drug": "prednisolone", "strength": 10, "unit": "mg/mL", "form": "eye drops", "route": "ophthalmic", "frequency": "bid", "duration": 10, "dose": 1, "dose_unit": "drop", "max_per_day": null, "taper": null}
+```

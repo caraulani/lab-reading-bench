@@ -1,0 +1,27 @@
+```json
+{
+  "medication_changes": [
+    {"drug": "Furosemid", "action": "held", "strength": 20, "unit": "mg"},
+    {"drug": "Levothyroxin", "action": "continued", "strength": 100, "unit": "µg"},
+    {"drug": "Kaliumchlorid", "action": "continued", "strength": 20, "unit": "mmol"},
+    {"drug": "Metformin", "action": "continued", "strength": 850, "unit": "mg"},
+    {"drug": "Glipizid", "action": "continued", "strength": 5, "unit": "mg"},
+    {"drug": "Sertralin", "action": "continued", "strength": 100, "unit": "mg"},
+    {"drug": "Carvedilol", "action": "continued", "strength": 6.25, "unit": "mg"},
+    {"drug": "Spironolacton", "action": "continued", "strength": 25, "unit": "mg"}
+  ],
+  "follow_ups": [
+    {"with": "Hausarzt", "date": "2026-03-06"}
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {"name": "Synkope", "icd10": null},
+    {"name": "Hypotonie", "icd10": null},
+    {"name": "Chronische Herzinsuffizienz mit reduzierter Ejektionsfraktion", "icd10": null},
+    {"name": "Hypothyreose", "icd10": null},
+    {"name": "Hypokaliämie", "icd10": null},
+    {"name": "Diabetes mellitus Typ 2", "icd10": null},
+    {"name": "Depression", "icd10": null}
+  ]
+}
+```

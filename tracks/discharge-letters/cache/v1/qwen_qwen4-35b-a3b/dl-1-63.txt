@@ -1,0 +1,39 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "ciprofloxacin",
+      "action": "started",
+      "strength": 500,
+      "unit": "mg"
+    },
+    {
+      "drug": "losartan",
+      "action": "continued",
+      "strength": 100,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "primary care provider",
+      "date": "2026-05-01"
+    }
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {
+      "name": "Fever",
+      "icd10": "R50.9"
+    },
+    {
+      "name": "Acute pyelonephritis",
+      "icd10": "N10"
+    },
+    {
+      "name": "Hypertension",
+      "icd10": "I10"
+    }
+  ]
+}
+```

@@ -1,0 +1,1 @@
+{"unsure": true, "reason": "The report lists two different values for MCHC (56,1 g/dl and 84,1 g/dl)."}

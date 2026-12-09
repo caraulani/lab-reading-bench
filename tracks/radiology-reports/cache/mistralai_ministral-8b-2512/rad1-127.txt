@@ -1,0 +1,20 @@
+```json
+{
+  "answers": {
+    "q1": "yes",
+    "q2": "left",
+    "q3": 0,  // The report mentions a "left apical pneumothorax" but does not provide a specific size measurement for it. Only the right apical pneumothorax size is given.
+    "q4": "yes",
+    "q5": "yes",
+    "q6": "left",
+    "q7": "no",
+    "q8": "no",
+    "q9": "no",
+    "q10": "yes",
+    "q11": "right",
+    "q12": "yes",
+    "q13": "left",
+    "q14": 1
+  }
+}
+```

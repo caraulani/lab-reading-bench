@@ -1,0 +1,1 @@
+{"drug": "azithromycin", "strength": 250, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "bid", "duration": 7, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}

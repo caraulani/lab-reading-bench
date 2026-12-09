@@ -1,0 +1,90 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "naproxen",
+      "action": "stopped",
+      "strength": null,
+      "unit": null,
+      "reason": "given AKI"
+    },
+    {
+      "drug": "metformin",
+      "action": "changed",
+      "strength": 500,
+      "unit": "mg",
+      "new_dose": 500,
+      "reason": "given AKI"
+    },
+    {
+      "drug": "losartan",
+      "action": "started",
+      "strength": 25,
+      "unit": "mg",
+      "reason": null
+    },
+    {
+      "drug": "simvastatin",
+      "action": "started",
+      "strength": 20,
+      "unit": "mg",
+      "reason": null
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "Nephrology",
+      "date": "2026-06-26"
+    },
+    {
+      "with": "your primary care provider",
+      "date": "2026-07-08"
+    }
+  ],
+  "pending_results": [
+    "renal ultrasound report"
+  ],
+  "diagnoses": [
+    {
+      "name": "Acute kidney injury",
+      "icd10": "N17.9"
+    },
+    {
+      "name": "Osteoarthritis",
+      "icd10": "M19.90"
+    },
+    {
+      "name": "Type 2 diabetes mellitus",
+      "icd10": "E11.9"
+    },
+    {
+      "name": "Hypertension",
+      "icd10": "I10"
+    },
+    {
+      "name": "Panic disorder",
+      "icd10": "F41.0"
+    },
+    {
+      "name": "Hypokalemia",
+      "icd10": "E87.6"
+    },
+    {
+      "name": "Hypothyroidism",
+      "icd10": "E03.9"
+    },
+    {
+      "name": "Coronary artery disease",
+      "icd10": "I25.10"
+    },
+    {
+      "name": "Hyperlipidemia",
+      "icd10": "E78.5"
+    },
+    {
+      "name": "Chronic atrial fibrillation",
+      "icd10": "I48.20"
+    }
+  ]
+}
+```

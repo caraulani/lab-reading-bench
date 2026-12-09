@@ -1,0 +1,34 @@
+```json
+{
+  "answers": {
+    "q1": "yes",
+    "q2": "bilateral",
+    "q3": 12,
+    "q4": 3,
+    "q5": "right",
+    "q6": "yes",
+    "q7": "right",
+    "q8": 19,
+    "q9": "stable",
+    "q10": "yes",
+    "q11": 14,
+    "q12": "stable",
+    "q13": "uncertain",
+    "q14": "right",
+    "q15": "yes",
+    "q16": "stable",
+    "q17": "yes",
+    "q18": "left",
+    "q19": "stable",
+    "q20": "no",
+    "q21": "yes",
+    "q22": "left",
+    "q23": "new",
+    "q24": "yes",
+    "q25": "right",
+    "q26": 7,
+    "q27": "increased",
+    "q28": ["e"]
+  }
+}
+```

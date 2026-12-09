@@ -1,0 +1,1 @@
+{"unsure": true, "reason": "report prints only the result value, no treatment or medicine"}

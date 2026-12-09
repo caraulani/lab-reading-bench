@@ -1,0 +1,26 @@
+{
+  "medication_changes": [
+    {"drug": "Simvastatin", "action": "stopped", "strength": 40, "unit": "mg"},
+    {"drug": "Levothyroxine", "action": "continued", "strength": 125, "unit": "µg"},
+    {"drug": "Hydralazine", "action": "continued", "strength": 100, "unit": "mg"},
+    {"drug": "Carvedilol", "action": "continued", "strength": 12.5, "unit": "mg"},
+    {"drug": "Spironolactone", "action": "continued", "strength": 50, "unit": "mg"},
+    {"drug": "Ibuprofen", "action": "continued", "strength": 600, "unit": "mg"},
+    {"drug": "Tramadol", "action": "continued", "strength": 50, "unit": "mg"},
+    {"drug": "Sertraline", "action": "stopped", "strength": 150, "unit": "mg"}
+  ],
+  "follow_ups": [
+    {"with": "General practitioner (hausärztliche Kontrolle)", "date": "2026-06-11"}
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {"name": "Myalgia (presenting complaint)", "icd10": null},
+    {"name": "Rhabdomyolysis", "icd10": null},
+    {"name": "Hyperlipidaemia", "icd10": null},
+    {"name": "Hypothyroidism", "icd10": null},
+    {"name": "Arterial hypertension", "icd10": null},
+    {"name": "Chronic heart failure with reduced ejection fraction", "icd10": null},
+    {"name": "Osteoarthritis", "icd10": null},
+    {"name": "Depression", "icd10": null}
+  ]
+}

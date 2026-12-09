@@ -1,0 +1,65 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "hydrochlorothiazide",
+      "action": "stopped",
+      "strength": 12.5,
+      "unit": "mg"
+    },
+    {
+      "drug": "sertraline",
+      "action": "held",
+      "strength": 100,
+      "unit": "mg"
+    },
+    {
+      "drug": "atorvastatin",
+      "action": "continued",
+      "strength": 80,
+      "unit": "mg"
+    },
+    {
+      "drug": "tamsulosin",
+      "action": "continued",
+      "strength": 0.4,
+      "unit": "mg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "GP",
+      "date": "2026-01-23"
+    }
+  ],
+  "pending_results": [
+    "thyroid function tests"
+  ],
+  "diagnoses": [
+    {
+      "name": "Confusion",
+      "icd10": null
+    },
+    {
+      "name": "Hyponatraemia",
+      "icd10": null
+    },
+    {
+      "name": "Hypertension",
+      "icd10": null
+    },
+    {
+      "name": "Depression",
+      "icd10": null
+    },
+    {
+      "name": "Hyperlipidaemia",
+      "icd10": null
+    },
+    {
+      "name": "Benign prostatic hyperplasia",
+      "icd10": null
+    }
+  ]
+}
+```

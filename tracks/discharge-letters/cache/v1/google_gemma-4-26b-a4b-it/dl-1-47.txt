@@ -1,0 +1,63 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "losartan",
+      "action": "held",
+      "strength": 50,
+      "unit": "mg"
+    },
+    {
+      "drug": "simvastatin",
+      "action": "stopped",
+      "strength": 20,
+      "unit": "mg"
+    },
+    {
+      "drug": "furosemide",
+      "action": "continued",
+      "strength": 80,
+      "unit": "mg"
+    },
+    {
+      "drug": "levothyroxine",
+      "action": "continued",
+      "strength": 125,
+      "unit": "mcg"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "GP",
+      "date": "2026-06-19"
+    }
+  ],
+  "pending_results": [],
+  "diagnoses": [
+    {
+      "name": "Weakness",
+      "icd10": null
+    },
+    {
+      "name": "Hyperkalaemia",
+      "icd10": null
+    },
+    {
+      "name": "Hypertension",
+      "icd10": null
+    },
+    {
+      "name": "Hyperlipidaemia",
+      "icd10": null
+    },
+    {
+      "name": "Heart failure with reduced ejection fraction",
+      "icd10": null
+    },
+    {
+      "name": "Hypothyroidism",
+      "icd10": null
+    }
+  ]
+}
+```

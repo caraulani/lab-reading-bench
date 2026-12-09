@@ -1,0 +1,2 @@
+{"drug": "prednisolone", "strength": 5, "unit": "mg", "form": "tablet", "route": "oral", "frequency": "daily", "duration": 28, "dose": 20, "dose_unit": "tablet", "max_per_day": null, "taper": {"first_mg": 20, "last_mg": 5}}
+{"drug": "hydrochlorothiazide / triamterene", "strength": [50, 75], "unit": "mg", "form": "tablet", "route": "oral", "frequency": "daily", "duration": null, "dose": 1, "dose_unit": "tablet", "max_per_day": null, "taper": null}

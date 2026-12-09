@@ -1,0 +1,55 @@
+```json
+{
+  "medication_changes": [
+    {
+      "drug": "glipizide",
+      "action": "stopped",
+      "strength": null,
+      "unit": null
+    },
+    {
+      "drug": "warfarin",
+      "action": "continued",
+      "strength": 3,
+      "unit": "mg"
+    },
+    {
+      "drug": "potassium chloride",
+      "action": "continued",
+      "strength": 20,
+      "unit": "mEq"
+    }
+  ],
+  "follow_ups": [
+    {
+      "with": "Endocrinology",
+      "date": "2026-11-16"
+    },
+    {
+      "with": "primary care provider",
+      "date": "2026-11-13"
+    }
+  ],
+  "pending_results": [
+    "Hemoglobin A1c"
+  ],
+  "diagnoses": [
+    {
+      "name": "Hypoglycemia due to type 2 diabetes",
+      "icd10": null
+    },
+    {
+      "name": "Type 2 diabetes mellitus",
+      "icd10": null
+    },
+    {
+      "name": "Chronic atrial fibrillation",
+      "icd10": null
+    },
+    {
+      "name": "Hypokalemia",
+      "icd10": null
+    }
+  ]
+}
+```
