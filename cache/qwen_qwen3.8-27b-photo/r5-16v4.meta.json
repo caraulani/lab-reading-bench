@@ -1,0 +1,32 @@
+{
+ "requested": "qwen/qwen3.8-27b",
+ "prompt": "preregistered",
+ "id": "gen-1796745296-Zczz6cWLnIlBES0xMj40",
+ "model": "qwen/qwen3.8-27b",
+ "provider": "Reka",
+ "created": 1796745296,
+ "usage": {
+  "prompt_tokens": 4113,
+  "completion_tokens": 3768,
+  "total_tokens": 7881,
+  "cost": 0.0064746,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0064746,
+   "upstream_inference_prompt_cost": 0.0008226,
+   "upstream_inference_completions_cost": 0.005652
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2126,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "saved": "2026-12-08T15:55:12.707Z"
+}

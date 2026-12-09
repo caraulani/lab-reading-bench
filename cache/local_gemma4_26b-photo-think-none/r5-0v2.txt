@@ -1,0 +1,8 @@
+```json
+{"takenISO": "2026-06-06", "rows": [{"slug": "total-bilirubin", "value": 0.43, "unit": "mg/dL", "low": 0.19, "high": 1.29, "flag": null}, {"slug": "alp", "value": 23, "unit": "U/L", "low": 44, "high": 147, "flag": null}, {"slug": "alt", "value": 47, "unit": "U/L", "low": 7, "high": 56, "flag": null}, {"slug": "ggt", "value": 25, "unit": "U/L", "low": 8, "high": 61, "flag": null}, {"slug": "serum-iron", "value": 1.38, "unit": "mg/dL", "low": 0.53, "high": 1.81, "flag": null}, {"slug": "transferrin-saturation", "value": 48, "unit": "%", "low": 20, "high": 50, "flag": null}, {"slug": "ferritin", "value": 260, "unit": "ng/mL", "low": 30, "high": 300, "flag": null}, {"slug": "tsh", "value": 0.22, "unit": "mIU/L", "low": 0.4, "high": 4.0, "flag": null}, {"slug": "free-t3", "value": 0.75, "unit": "ng/dL", "low": 0.55, "high": 1.07, "flag": null}]}
+```
+
+**Note on conversions used:**
+- Bilirubin: $7\ \mu\text{mol/L} \div 17.8 = 0.39\ \text{mg/dL}$ (Wait, standard conversion is $1\ \text{mg/dL} = 17.8\ \mu\text{mol/L}$. $7 / 17.8 \approx 0.39$. Let's re-check the range. $3\ \mu\text{mol/L} \approx 0.17\ \text{mg/dL}$, $21\ \mu\text{mol/L} \approx 1.18\ \text{mg/dL}$. Result $7\ \mu\text{mol/L} \approx 0.39\ \text{mg/dL}$).
+- Iron: $24.0\ \mu\text{mol/L} \times 0.056 = 1.344\ \text{mg/dL}$ (approx).
+- Free T3: $4.6\ \text{pmol/L} \div 6.1 = 0.75\ \text{ng/dL}$ (approx).

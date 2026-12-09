@@ -1,0 +1,103 @@
+```json
+{
+  "takenISO": "2026-05-23",
+  "rows": [
+    {
+      "slug": "wbc",
+      "value": 37.7,
+      "unit": "Thousand/uL",
+      "low": 4.0,
+      "high": 11.0,
+      "flag": "H"
+    },
+    {
+      "slug": "rbc",
+      "value": 5.58,
+      "unit": "Million/uL",
+      "low": 4.2,
+      "high": 5.9,
+      "flag": null
+    },
+    {
+      "slug": "hemoglobin",
+      "value": 170,
+      "unit": "g/dL",
+      "low": 120,
+      "high": 175,
+      "flag": null
+    },
+    {
+      "slug": "hematocrit",
+      "value": 0.41,
+      "unit": "%",
+      "low": 0.36,
+      "high": 0.5,
+      "flag": null
+    },
+    {
+      "slug": "mcv",
+      "value": 93.3,
+      "unit": "fL",
+      "low": 80.0,
+      "high": 100.0,
+      "flag": null
+    },
+    {
+      "slug": "mch",
+      "value": 27.3,
+      "unit": "pg",
+      "low": 27.0,
+      "high": 33.0,
+      "flag": null
+    },
+    {
+      "slug": "mchc",
+      "value": 346,
+      "unit": "g/dL",
+      "low": 320,
+      "high": 360,
+      "flag": null
+    },
+    {
+      "slug": "serum-iron",
+      "value": 4.8,
+      "unit": "mcg/dL",
+      "low": 9.0,
+      "high": 30.4,
+      "flag": "L"
+    },
+    {
+      "slug": "ferritin",
+      "value": 295,
+      "unit": "ng/mL",
+      "low": 30,
+      "high": 300,
+      "flag": "H"
+    },
+    {
+      "slug": "transferrin-saturation",
+      "value": 33,
+      "unit": "%",
+      "low": 20,
+      "high": 50,
+      "flag": null
+    },
+    {
+      "slug": "folate-serum",
+      "value": 39.9,
+      "unit": "ng/mL",
+      "low": 6.8,
+      "high": 45.3,
+      "flag": null
+    },
+    {
+      "slug": "testosterone-total",
+      "value": 10.0,
+      "unit": "ng/dL",
+      "low": 9.2,
+      "high": 31.8,
+      "flag": null
+    }
+  ]
+}
+```

@@ -1,0 +1,26 @@
+{
+  "takenISO": "2026-09-21",
+  "rows": [
+    {
+      "slug": "total-cholesterol",
+      "value": 154.0,
+      "unit": "mg/dL",
+      "low": null,
+      "high": 200.0,
+      "flag": null
+    },
+    {
+      "slug": "ldl-cholesterol",
+      "value": 63.0,
+      "unit": "mg/dL",
+      "low": null,
+      "high": 100.0,
+      "flag": null
+    },
+    {
+      "slug": "hdl-cholesterol",
+      "value": 54.0,
+      "unit": "mg/dL",
+      "low": null,
+      "high": 40.0,
+      "

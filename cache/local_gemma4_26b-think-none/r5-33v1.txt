@@ -1,0 +1,59 @@
+```json
+{
+  "takenISO": "2026-11-16",
+  "rows": [
+    {
+      "slug": "alt",
+      "value": 44,
+      "unit": "U/L",
+      "low": 7,
+      "high": 56,
+      "flag": null
+    },
+    {
+      "slug": "ast",
+      "value": 47,
+      "unit": "U/L",
+      "low": 10,
+      "high": 40,
+      "flag": "H"
+    },
+    {
+      "slug": "alp",
+      "value": 124,
+      "unit": "U/L",
+      "low": 44,
+      "high": 147,
+      "flag": null
+    },
+    {
+      "slug": "tsh",
+      "value": 2.25,
+      "unit": "mIU/L",
+      "low": 0.4,
+      "high": 4.0,
+      "flag": null
+    },
+    {
+      "slug": "free-t4",
+      "value": 0.54,
+      "unit": "ng/dL",
+      "low": 0.44,
+      "high": 1.0,
+      "flag": null
+    },
+    {
+      "slug": "free-t3",
+      "value": 0.31,
+      "unit": "pg/mL",
+      "low": 0.23,
+      "high": 0.42,
+      "flag": null
+    }
+  ]
+}
+```
+
+**Note on conversions applied:**
+*   **Free T4:** Converted 13.4 pmol/L to ng/dL (Factor: ~0.0403). $13.4 \times 0.0403 \approx 0.54$ ng/dL. Reference range converted: $[10.3 \times 0.0403, 23.2 \times 0.0403] \approx [0.41, 0.93]$.
+*   **Free T3:** Converted 4.8 pmol/L to pg/mL (Factor: ~0.065). $4.8 \times 0.065 \approx 0.31$ pg/mL. Reference range converted: $[3.5 \times 0.065, 6.5 \times 0.065] \approx [0.23, 0.42]$.

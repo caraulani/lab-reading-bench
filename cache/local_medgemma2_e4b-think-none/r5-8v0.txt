@@ -1,0 +1,127 @@
+```json
+{
+  "takenISO": "2026-11-05",
+  "rows": [
+    {
+      "slug": "total-cholesterol",
+      "value": 3.49,
+      "unit": "mmol/L",
+      "low": null,
+      "high": 5.2,
+      "flag": null
+    },
+    {
+      "slug": "ldl-cholesterol",
+      "value": 3.93,
+      "unit": "mmol/L",
+      "low": null,
+      "high": 2.6,
+      "flag": "H"
+    },
+    {
+      "slug": "hdl-cholesterol",
+      "value": 1.19,
+      "unit": "mmol/L",
+      "low": 1.03,
+      "high": null,
+      "flag": null
+    },
+    {
+      "slug": "triglycerides",
+      "value": 1.332,
+      "unit": "mmol/L",
+      "low": null,
+      "high": 1.69,
+      "flag": null
+    },
+    {
+      "slug": "wbc",
+      "value": 6.2,
+      "unit": "Thousand/uL",
+      "low": 4.0,
+      "high": 11.0,
+      "flag": null
+    },
+    {
+      "slug": "rbc",
+      "value": 4.21,
+      "unit": "Million/uL",
+      "low": 4.2,
+      "high": 5.9,
+      "flag": null
+    },
+    {
+      "slug": "hematocrit",
+      "value": 0.319,
+      "unit": "%",
+      "low": 0.36,
+      "high": 0.5,
+      "flag": "L"
+    },
+    {
+      "slug": "mcv",
+      "value": 80.2,
+      "unit": "fL",
+      "low": 80.0,
+      "high": 100.0,
+      "flag": null
+    },
+    {
+      "slug": "mch",
+      "value": 32.3,
+      "unit": "pg",
+      "low": 27.0,
+      "high": 33.0,
+      "flag": null
+    },
+    {
+      "slug": "mchc",
+      "value": 342.0,
+      "unit": "g/dL",
+      "low": 320.0,
+      "high": 360.0,
+      "flag": null
+    },
+    {
+      "slug": "platelet-count",
+      "value": 28.0,
+      "unit": "Thousand/uL",
+      "low": 150.0,
+      "high": 400.0,
+      "flag": "L"
+    },
+    {
+      "slug": "vitamin-d-25-oh",
+      "value": 102.3,
+      "unit": "ng/mL",
+      "low": 75.0,
+      "high": 250.0,
+      "flag": null
+    },
+    {
+      "slug": "vitamin-b12",
+      "value": 217.7,
+      "unit": "pg/mL",
+      "low": 148.0,
+      "high": 664.0,
+      "flag": null
+    },
+    {
+      "slug": "folate-serum",
+      "value": 21.98,
+      "unit": "ng/mL",
+      "low": 6.80,
+      "high": 45.30,
+      "flag": null
+    },
+    {
+      "slug": "testosterone-total",
+      "value": 12.84,
+      "unit": "ng/dL",
+      "low": 9.20,
+      "high": 31.80,
+      "flag": null
+    }
+  ]
+}
+```

@@ -1,0 +1,127 @@
+```json
+{
+  "takenISO": "2026-05-06",
+  "rows": [
+    {
+      "slug": "wbc",
+      "value": 10.5,
+      "unit": "Thousand/uL",
+      "low": null,
+      "high": null,
+      "flag": null
+    },
+    {
+      "slug": "rbc",
+      "value": 5.76,
+      "unit": "Million/uL",
+      "low": null,
+      "high": null,
+      "flag": null
+    },
+    {
+      "slug": "hemoglobin",
+      "value": 147,
+      "unit": "g/dL",
+      "low": null,
+      "high": null,
+      "flag": null
+    },
+    {
+      "slug": "hematocrit",
+      "value": 0.46,
+      "unit": "%",
+      "low": true,
+      "high": null,
+      "flag": "L"
+    },
+    {
+      "slug": "mcv",
+      "value": 111.5,
+      "unit": "fL",
+      "low": null,
+      "high": true,
+      "flag": "H"
+    },
+    {
+      "slug": "mch",
+      "value": 30.2,
+      "unit": "pg",
+      "low": null,
+      "high": null,
+      "flag": null
+    },
+    {
+      "slug": "mchc",
+      "value": 327,
+      "unit": "g/dL",
+      "low": null,
+      "high": null,
+      "flag": null
+    },
+    {
+      "slug": "ferritin",
+      "value": 289,
+      "unit": "ng/mL",
+      "low": null,
+      "high": true,
+      "flag": null
+    },
+    {
+      "slug": "transferrin-saturation",
+      "value": 42,
+      "unit": "%",
+      "low": null,
+      "high": null,
+      "flag": null
+    },
+    {
+      "slug": "tsh",
+      "value": 0.74,
+      "unit": "mIU/L",
+      "low": null,
+      "high": null,
+      "flag": null
+    },
+    {
+      "slug": "free-t3",
+      "value": 8.0,
+      "unit": "pg/mL",
+      "low": true,
+      "high": null,
+      "flag": "H"
+    },
+    {
+      "slug": "vitamin-d-25-oh",
+      "value": 115,
+      "unit": "ng/mL",
+      "low": null,
+      "high": null,
+      "flag": null
+    },
+    {
+      "slug": "vitamin-b12",
+      "value": 110,
+      "unit": "pg/mL",
+      "low": true,
+      "high": null,
+      "flag": "L"
+    },
+    {
+      "slug": "folate-serum",
+      "value": 14.7,
+      "unit": "ng/mL",
+      "low": null,
+      "high": null,
+      "flag": null
+    },
+    {
+      "slug": "testosterone-total",
+      "value": 20.6,
+      "unit": "ng/dL",
+      "low": null,
+      "high": null,
+      "flag": null
+    }
+  ]
+}
+```

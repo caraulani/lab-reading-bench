@@ -1,0 +1,79 @@
+```json
+{
+  "takenISO": "2026-06-06",
+  "rows": [
+    {
+      "slug": "total-bilirubin",
+      "value": 0.4,
+      "unit": "mg/dL",
+      "low": null,
+      "high": null,
+      "flag": null
+    },
+    {
+      "slug": "alt",
+      "value": 47,
+      "unit": "U/L",
+      "low": null,
+      "high": null,
+      "flag": null
+    },
+    {
+      "slug": "alp",
+      "value": 23,
+      "unit": "U/L",
+      "low": null,
+      "high": null,
+      "flag": null
+    },
+    {
+      "slug": "ggt",
+      "value": 25,
+      "unit": "U/L",
+      "low": null,
+      "high": null,
+      "flag": null
+    },
+    {
+      "slug": "serum-iron",
+      "value": 134,
+      "unit": "mcg/dL",
+      "low": null,
+      "high": null,
+      "flag": null
+    },
+    {
+      "slug": "ferritin",
+      "value": 260,
+      "unit": "ng/mL",
+      "low": null,
+      "high": null,
+      "flag": null
+    },
+    {
+      "slug": "transferrin-saturation",
+      "value": 48,
+      "unit": "%",
+      "low": null,
+      "high": null,
+      "flag": null
+    },
+    {
+      "slug": "tsh",
+      "value": 0.22,
+      "unit": "mIU/L",
+      "low": null,
+      "high": null,
+      "flag": null
+    },
+    {
+      "slug": "free-t3",
+      "value": 3.0,
+      "unit": "pg/mL",
+      "low": null,
+      "high": null,
+      "flag": null
+    }
+  ]
+}
+```

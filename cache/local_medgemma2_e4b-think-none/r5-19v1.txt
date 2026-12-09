@@ -1,0 +1,199 @@
+```json
+{
+  "takenISO": "2026-03-06",
+  "rows": [
+    {
+      "slug": "hba1c",
+      "value": 33,
+      "unit": "mmol/mol",
+      "low": 20,
+      "high": 38,
+      "flag": null
+    },
+    {
+      "slug": "creatinine-serum",
+      "value": 57,
+      "unit": "µmol/L",
+      "low": 53,
+      "high": 115,
+      "flag": null
+    },
+    {
+      "slug": "blood-urea-nitrogen",
+      "value": 17,
+      "unit": "mg/dL",
+      "low": 7,
+      "high": 25,
+      "flag": null
+    },
+    {
+      "slug": "egfr",
+      "value": 109,
+      "unit": "mL/min/1.73m2",
+      "low": 60,
+      "high": null,
+      "flag": null
+    },
+    {
+      "slug": "uric-acid",
+      "value": 440,
+      "unit": "µmol/L",
+      "low": 149,
+      "high": 416,
+      "flag": "H"
+    },
+    {
+      "slug": "sodium-serum",
+      "value": 140,
+      "unit": "mmol/L",
+      "low": 135,
+      "high": 145,
+      "flag": null
+    },
+    {
+      "slug": "chloride-serum",
+      "value": 103,
+      "unit": "mmol/L",
+      "low": 98,
+      "high": 107,
+      "flag": null
+    },
+    {
+      "slug": "magnesium-serum",
+      "value": 1.4,
+      "unit": "mmol/L",
+      "low": 0.7,
+      "high": 0.99,
+      "flag": "H"
+    },
+    {
+      "slug": "phosphorus-serum",
+      "value": 1.36,
+      "unit": "mmol/L",
+      "low": 0.81,
+      "high": 1.45,
+      "flag": null
+    },
+    {
+      "slug": "total-protein",
+      "value": 50,
+      "unit": "g/L",
+      "low": 60,
+      "high": 83,
+      "flag": "L"
+    },
+    {
+      "slug": "albumin-serum",
+      "value": 72,
+      "unit": "g/L",
+      "low": 35,
+      "high": 50,
+      "flag": "H"
+    },
+    {
+      "slug": "hs-crp",
+      "value": 3.2,
+      "unit": "mg/L",
+      "low": null,
+      "high": 3,
+      "flag": "H"
+    },
+    {
+      "slug": "total-bilirubin",
+      "value": 32,
+      "unit": "µmol/L",
+      "low": 3,
+      "high": 21,
+      "flag": "H"
+    },
+    {
+      "slug": "alt",
+      "value": 19,
+      "unit": "U/L",
+      "low": 7,
+      "high": 56,
+      "flag": null
+    },
+    {
+      "slug": "ast",
+      "value": 35,
+      "unit": "U/L",
+      "low": 10,
+      "high": 40,
+      "flag": null
+    },
+    {
+      "slug": "alp",
+      "value": 73,
+      "unit": "U/L",
+      "low": 44,
+      "high": 147,
+      "flag": null
+    },
+    {
+      "slug": "ggt",
+      "value": null,
+      "unit": "U/L",
+      "low": null,
+      "high": null,
+      "flag": null
+    },
+    {
+      "slug": "total-cholesterol",
+      "value": 5.1,
+      "unit": "mmol/L",
+      "low": null,
+      "high": 5.2,
+      "flag": null
+    },
+    {
+      "slug": "hdl-cholesterol",
+      "value": 1.68,
+      "unit": "mmol/L",
+      "low": 1.03,
+      "high": null,
+      "flag": null
+    },
+    {
+      "slug": "triglycerides",
+      "value": 1.46,
+      "unit": "mmol/L",
+      "low": null,
+      "high": 1.69,
+      "flag": null
+    },
+    {
+      "slug": "vitamin-d-25-oh",
+      "value": 102,
+      "unit": "nmol/L",
+      "low": 75,
+      "high": 250,
+      "flag": null
+    },
+    {
+      "slug": "vitamin-b12",
+      "value": 178,
+      "unit": "pmol/L",
+      "low": 148,
+      "high": 664,
+      "flag": null
+    },
+    {
+      "slug": "folate-serum",
+      "value": 29,
+      "unit": "nmol/L",
+      "low": 6.8,
+      "high": 45.3,
+      "flag": null
+    },
+    {
+      "slug": "testosterone-total",
+      "value": 29.5,
+      "unit": "nmol/L",
+      "low": 9.2,
+      "high": 31.8,
+      "flag": null
+    }
+  ]
+}
+```

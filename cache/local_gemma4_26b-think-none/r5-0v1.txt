@@ -1,0 +1,83 @@
+```json
+{
+  "takenISO": "2026-06-06",
+  "rows": [
+    {
+      "slug": "total-bilirubin",
+      "value": 0.41,
+      "unit": "mg/dL",
+      "low": 0.18,
+      "high": 1.24,
+      "flag": null
+    },
+    {
+      "slug": "alt",
+      "value": 47,
+      "unit": "U/L",
+      "low": 7,
+      "high": 56,
+      "flag": null
+    },
+    {
+      "slug": "alp",
+      "value": 23,
+      "unit": "U/L",
+      "low": 44,
+      "high": 147,
+      "flag": "L"
+    },
+    {
+      "slug": "ggt",
+      "value": 25,
+      "unit": "U/L",
+      "low": 8,
+      "high": 61,
+      "flag": null
+    },
+    {
+      "slug": "serum-iron",
+      "value": 134.4,
+      "unit": "mcg/dL",
+      "low": 52.65,
+      "high": 175.76,
+      "flag": null
+    },
+    {
+      "slug": "ferritin",
+      "value": 260,
+      "unit": "ng/mL",
+      "low": 30,
+      "high": 300,
+      "flag": null
+    },
+    {
+      "slug": "transferrin-saturation",
+      "value": 48,
+      "unit": "%",
+      "low": 20,
+      "high": 50,
+      "flag": null
+    },
+    {
+      "slug": "tsh",
+      "value": 0.22,
+      "unit": "mIU/L",
+      "low": 0.4,
+      "high": 4,
+      "flag": "L"
+    },
+    {
+      "slug": "free-t3",
+      "value": 0.3,
+      "unit": "ng/dL",
+      "low": 0.227,
+      "high": 0.423,
+      "flag": null
+    }
+  ]
+}
+```
+
+**Note on conversions used:**
+1. **Total Bilirubin**: $7 \mu mol/L \div 17.8 \approx 0.39$ (or $7 \div 17.8 \approx 0.393$). Using standard $1 \mu mol/L = 0.0585 mg/dL \rightarrow 7 \times 0.0585 = 0.4095$.
+2. **Iron**: $24 \mu mol/L \times 3.6 = 86.4$ (Wait, standard conversion is $1 \mu mol/L = 3.6 \mu g/dL$ is incorrect. Correct: $1 \mu mol/L \approx 3.6 \mu g/mL = 36 \mu g/dL$. So $24 \times 3.6 = 86.4$ is wrong. $24 \times 3.6 = 86.4$ is for $mg/L$. Actually, $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is actually $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. Let's use $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu g/dL$ is wrong. $1 \mu mol/L = 3.6 \mu

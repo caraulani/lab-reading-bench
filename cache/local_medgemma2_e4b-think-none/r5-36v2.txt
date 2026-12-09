@@ -1,0 +1,103 @@
+```json
+{
+  "takenISO": "2026-06-11",
+  "rows": [
+    {
+      "slug": "total-bilirubin",
+      "value": 7.0,
+      "unit": "mg/dL",
+      "low": 3.0,
+      "high": 21.0,
+      "flag": null
+    },
+    {
+      "slug": "alt",
+      "value": 28.0,
+      "unit": "U/L",
+      "low": 7.0,
+      "high": 56.0,
+      "flag": null
+    },
+    {
+      "slug": "ast",
+      "value": 14.0,
+      "unit": "U/L",
+      "low": 10.0,
+      "high": 40.0,
+      "flag": null
+    },
+    {
+      "slug": "alp",
+      "value": 94.0,
+      "unit": "U/L",
+      "low": 44.0,
+      "high": 147.0,
+      "flag": null
+    },
+    {
+      "slug": "ggt",
+      "value": 48.0,
+      "unit": "U/L",
+      "low": 8.0,
+      "high": 61.0,
+      "flag": null
+    },
+    {
+      "slug": "tsh",
+      "value": 0.320,
+      "unit": "mIU/L",
+      "low": 0.40,
+      "high": 4.00,
+      "flag": "L"
+    },
+    {
+      "slug": "free-t4",
+      "value": 12.9,
+      "unit": "ng/dL",
+      "low": 10.3,
+      "high": 23.2,
+      "flag": null
+    },
+    {
+      "slug": "free-t3",
+      "value": 4.5,
+      "unit": "pg/mL",
+      "low": 3.5,
+      "high": 6.5,
+      "flag": null
+    },
+    {
+      "slug": "vitamin-d-25-oh",
+      "value": 210.0,
+      "unit": "ng/mL",
+      "low": 75.0,
+      "high": 250.0,
+      "flag": null
+    },
+    {
+      "slug": "vitamin-b12",
+      "value": 232.0,
+      "unit": "pg/mL",
+      "low": 148.0,
+      "high": 664.0,
+      "flag": null
+    },
+    {
+      "slug": "folate-serum",
+      "value": 31.0,
+      "unit": "ng/mL",
+      "low": 6.8,
+      "high": 45.3,
+      "flag": null
+    },
+    {
+      "slug": "testosterone-total",
+      "value": 29.5,
+      "unit": "ng/dL",
+      "low": 9.2,
+      "high": 31.8,
+      "flag": null
+    }
+  ]
+}
+```

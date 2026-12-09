@@ -1,0 +1,27 @@
+
+
+{
+  "takenISO": "2026-02-02",
+  "rows": [
+    {
+      "slug": "glucose-fasting",
+      "value": 75.0,
+      "unit": "mg/dL",
+      "low": 70.0,
+      "high": 99.0,
+      "flag": null
+    },
+    {
+      "slug": "hba1c",
+      "value": 4.90,
+      "unit": "%",
+      "low": 4.00,
+      "high": 5.60,
+      "flag": null
+    },
+    {
+      "slug": "creatinine-serum",
+      "value": 1.680,
+      "unit": "mg/dL",
+      "low": 0.600,
+      "high": 1.3

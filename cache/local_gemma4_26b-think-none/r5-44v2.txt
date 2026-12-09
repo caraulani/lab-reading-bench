@@ -1,0 +1,31 @@
+```json
+{
+  "takenISO": null,
+  "rows": [
+    {
+      "slug": "vitamin-d-25-oh",
+      "value": 78.53,
+      "unit": "ng/mL",
+      "low": 29.5,
+      "high": 99.5,
+      "flag": null
+    },
+    {
+      "slug": "folate-serum",
+      "value": 13.12,
+      "unit": "ng/mL",
+      "low": 2.71,
+      "high": 17.94,
+      "flag": null
+    },
+    {
+      "slug": "testosterone-total",
+      "value": 271.15,
+      "unit": "ng/dL",
+      "low": 292.0,
+      "high": 1024.0,
+      "flag": "L"
+    }
+  ]
+}
+```

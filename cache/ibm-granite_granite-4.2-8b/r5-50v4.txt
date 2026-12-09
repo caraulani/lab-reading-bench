@@ -1,0 +1,22 @@
+{
+  "takenISO": "2026-12-15",
+  "rows": [
+    {
+      "slug": "alt",
+      "value": 46.0,
+      "unit": "U/L",
+      "low": 7.0,
+      "high": 56.0,
+      "flag": null
+    },
+    {
+      "slug": "ast",
+      "value": 14.0,
+      "unit": "U/L",
+      "low": 10.0,
+      "high": 40.0,
+      "flag": null
+    },
+    {
+      "slug": "alp",
+      "value": 

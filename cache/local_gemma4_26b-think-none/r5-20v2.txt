@@ -1,0 +1,68 @@
+```json
+{
+  "takenISO": "2026-09-21",
+  "rows": [
+    {
+      "slug": "total-cholesterol",
+      "value": 154.4,
+      "unit": "mg/dL",
+      "low": null,
+      "high": 202.88,
+      "flag": null
+    },
+    {
+      "slug": "ldl-cholesterol",
+      "value": 62.08,
+      "unit": "mg/dL",
+      "low": null,
+      "high": 102.64,
+      "flag": null
+    },
+    {
+      "slug": "hdl-cholesterol",
+      "value": 54.16,
+      "unit": "mg/dL",
+      "low": 39.977,
+      "high": null,
+      "flag": null
+    },
+    {
+      "slug": "triglycerides",
+      "value": 137.856,
+      "unit": "mg/dL",
+      "low": null,
+      "high": 149.116,
+      "flag": null
+    },
+    {
+      "slug": "tsh",
+      "value": 1.85,
+      "unit": "mIU/L",
+      "low": 0.4,
+      "high": 4,
+      "flag": null
+    },
+    {
+      "slug": "free-t4",
+      "value": 3.54,
+      "unit": "ng/dL",
+      "low": 1.65,
+      "high": 3.75,
+      "flag": null
+    },
+    {
+      "slug": "free-t3",
+      "value": 0.48,
+      "unit": "ng/dL",
+      "low": 0.54,
+      "high": 1.04,
+      "flag": null
+    }
+  ]
+}
+```
+
+**Note on conversions used:**
+*   *Cholesterol (Total, LDL, HDL, Triglycerides): mmol/L to mg/dL (multiplied by 38.67 for cholesterol/LDL/HDL and 88.57 for Triglycerides).*
+*   *Free T4: pmol/L to ng/dL (divided by 1.28).*
+*   *Free T3: pmol/L to ng/dL (divided by 6.86).*

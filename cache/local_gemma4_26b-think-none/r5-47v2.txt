@@ -1,0 +1,36 @@
+```json
+{
+  "takenISO": "2026-10-13",
+  "rows": [
+    {
+      "slug": "total-cholesterol",
+      "value": 240.6,
+      "unit": "mg/dL",
+      "low": null,
+      "high": null,
+      "flag": null
+    },
+    {
+      "slug": "ldl-cholesterol",
+      "value": 155.0,
+      "unit": "mg/dL",
+      "low": null,
+      "high": null,
+      "flag": null
+    },
+    {
+      "slug": "hdl-cholesterol",
+      "value": 53.0,
+      "unit": "mg/dL",
+      "low": null,
+      "high": null,
+      "flag": null
+    }
+  ]
+}
+```
+
+**Note on conversions used:**
+*   Total Cholesterol: 6.2 mmol/L * 38.67 = 240.6 mg/dL
+*   LDL Cholesterol: 4.0 mmol/L * 38.67 = 155.0 mg/dL
+*   HDL Cholesterol: 1.37 mmol/L * 38.67 = 53.0 mg/dL

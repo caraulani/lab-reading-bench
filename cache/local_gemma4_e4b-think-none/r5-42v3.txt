@@ -1,0 +1,206 @@
+```json
+{
+  "takenISO": "2026-01-14",
+  "rows": [
+    {
+      "slug": "glucose-fasting",
+      "value": 60.0,
+      "unit": "mg/dL",
+      "low": null,
+      "high": 70.0,
+      "flag": "L"
+    },
+    {
+      "slug": "hba1c",
+      "value": 4.7,
+      "unit": "%",
+      "low": null,
+      "high": null,
+      "flag": null
+    },
+    {
+      "slug": "creatinine-serum",
+      "value": 0.75,
+      "unit": "mg/dL",
+      "low": null,
+      "high": null,
+      "flag": null
+    },
+    {
+      "slug": "sodium-serum",
+      "value": 137.0,
+      "unit": "mmol/L",
+      "low": null,
+      "high": null,
+      "flag": null
+    },
+    {
+      "slug": "potassium-serum",
+      "value": 7.6,
+      "unit": "mmol/L",
+      "low": null,
+      "high": null,
+      "flag": "H"
+    },
+    {
+      "slug": "chloride-serum",
+      "value": 87.0,
+      "unit": "mmol/L",
+      "low": null,
+      "high": null,
+      "flag": "L"
+    },
+    {
+      "slug": "calcium-total",
+      "value": 9.6,
+      "unit": "mg/dL",
+      "low": null,
+      "high": null,
+      "flag": null
+    },
+    {
+      "slug": "magnesium-serum",
+      "value": 1.9,
+      "unit": "mg/dL",
+      "low": null,
+      "high": null,
+      "flag": null
+    },
+    {
+      "slug": "phosphorus-serum",
+      "value": 1.9,
+      "unit": "mg/dL",
+      "low": null,
+      "high": "2.5"
+    },
+    {
+      "slug": "albumin-serum",
+      "value": 4.2,
+      "unit": "g/dL",
+      "low": null,
+      "high": null,
+      "flag": null
+    },
+    {
+      "slug": "hs-crp",
+      "value": 3.4,
+      "unit": "mg/L",
+      "low": null,
+      "high": 3.0,
+      "flag": "H"
+    },
+    {
+      "slug": "total-bilirubin",
+      "value": 1.1,
+      "unit": "mg/dL",
+      "low": null,
+      "high": null,
+      "flag": null
+    },
+    {
+      "slug": "alt",
+      "value": 6.0,
+      "unit": "U/L",
+      "low": null,
+      "high": null,
+      "flag": "L"
+    },
+    {
+      "slug": "ast",
+      "value": 33.0,
+      "unit": "U/L",
+      "low": null,
+      "high": null,
+      "flag": null
+    },
+    {
+      "slug": "alp",
+      "value": 228.0,
+      "unit": "U/L",
+      "low": null,
+      "high": null,
+      "flag": "H"
+    },
+    {
+      "slug": "ggt",
+      "value": 18.0,
+      "unit": "U/L",
+      "low": null,
+      "high": null,
+      "flag": null
+    },
+    {
+      "slug": "serum-iron",
+      "value": 90.0,
+      "unit": "mcg/dL",
+      "low": null,
+      "high": null,
+      "flag": null
+    },
+    {
+      "slug": "transferrin-saturation",
+      "value": 44.0,
+      "unit": "%",
+      "low": null,
+      "high": null,
+      "flag": null
+    },
+    {
+      "slug": "tsh",
+      "value": 3.56,
+      "unit": "mIU/L",
+      "low": null,
+      "high": null,
+      "flag": null
+    },
+    {
+      "slug": "free-t4",
+      "value": 1.41,
+      "unit": "ng/dL",
+      "low": null,
+      "high": null,
+      "flag": null
+    },
+    {
+      "slug": "free-t3",
+      "value": 2.9,
+      "unit": "pg/mL",
+      "low": null,
+      "high": null,
+      "flag": null
+    },
+    {
+      "slug": "vitamin-d-25-oh",
+      "value": 60.0,
+      "unit": "ng/mL",
+      "low": null,
+      "high": null,
+      "flag": null
+    },
+    {
+      "slug": "vitamin-b12",
+      "value": 161.0,
+      "unit": "pg/mL",
+      "low": null,
+      "high": null,
+      "flag": "L"
+    },
+    {
+      "slug": "folate-serum",
+      "value": 6.4,
+      "unit": "ng/mL",
+      "low": null,
+      "high": null,
+      "flag": null
+    },
+    {
+      "slug": "testosterone-total",
+      "value": 1417.0,
+      "unit": "ng/dL",
+      "low": null,
+      "high": null,
+      "flag": "H"
+    }
+  ]
+}
+```

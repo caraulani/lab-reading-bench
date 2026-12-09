@@ -1,0 +1,32 @@
+{
+ "requested": "ibm-granite/granite-4.2-8b",
+ "prompt": "preregistered",
+ "id": "gen-1796745116-g1xq15HdO4h3zk5ZrXnc",
+ "model": "ibm-granite/granite-4.2-8b",
+ "provider": "CoreWeave",
+ "created": 1796745116,
+ "usage": {
+  "prompt_tokens": 2945,
+  "completion_tokens": 6713,
+  "total_tokens": 9658,
+  "cost": 0.00113109,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1168,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00113109,
+   "upstream_inference_prompt_cost": 0.00012414,
+   "upstream_inference_completions_cost": 0.00100695
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6198,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "saved": "2026-12-08T15:53:03.324Z"
+}

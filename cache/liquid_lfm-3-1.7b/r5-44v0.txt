@@ -1,0 +1,29 @@
+{
+  "takenISO": "2026-06-19",
+  "rows": [
+    {
+      "slug": "vitamin-d-25-oh",
+      "value": 66.19,
+      "unit": "ng/mL",
+      "low": 75,
+      "high": 250,
+      "flag": null
+    },
+    {
+      "slug": "folate-serum",
+      "value": 19.63,
+      "unit": "ng/mL",
+      "low": 6.8,
+      "high": 45.3,
+      "flag": null
+    },
+    {
+      "slug": "testosterone-total",
+      "value": 15.49,
+      "unit": "ng/dL",
+      "low": 9.2,
+      "high": 31.8,
+      "flag": null
+    }
+  ]
+}

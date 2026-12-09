@@ -39,7 +39,11 @@ const MIN_BALANCE = Number(process.env.MIN_BALANCE_USD ?? "5");
 const IMAGE = process.env.INPUT === "image" ? process.env.IMAGE_STYLE ?? "clean" : null;
 const PRINTED = process.env.PROMPT === "printed";
 if (process.env.PROMPT && !PRINTED) throw new Error("PROMPT is unset (the preregistered prompt) or printed");
-const TAG = process.env.CACHE_TAG ?? "";
+// REASONING_EFFORT (8 Dec 2026): sent as the request's reasoning_effort, e.g. "none" to switch a local model's thinking
+// off (MedGemma 2 on Ollama otherwise spends 2,000+ tokens thinking per report and often returns no answer). Its replies
+// go to their own cache directory, ending in -think-<value>, so the two settings are never mixed.
+const EFFORT = process.env.REASONING_EFFORT ?? "";
+const TAG = (process.env.CACHE_TAG ?? "") + (EFFORT ? `${process.env.CACHE_TAG ? "-" : ""}think-${EFFORT}` : "");
 if (!KEY || !MODEL) throw new Error("set OPENROUTER_API_KEY and MODEL");
 let spent = 0, calls = 0, stopped = "";
 process.on("exit", () => console.error(`[${MODEL}${IMAGE ? ` ${IMAGE}` : ""}] ${calls} calls, $${spent.toFixed(3)}${stopped ? ` (stopped: ${stopped})` : ""}`));
@@ -108,7 +112,7 @@ async function call(r: Report & { files?: string[] }): Promise<{ text: string; m
   const res = await fetch(`${API_BASE}/chat/completions`, {
     method: "POST", signal: AbortSignal.timeout(Number(process.env.TIMEOUT_MS ?? (LOCAL ? 900_000 : 240_000))),
     headers: { Authorization: `Bearer ${KEY}`, "Content-Type": "application/json", "X-Title": "lab-reading-bench" },
-    body: JSON.stringify({ model: MODEL, temperature: 0, max_tokens: Number(process.env.MAX_TOKENS ?? 8000), usage: { include: true }, messages: [{ role: "system", content: PRINTED ? SYSTEM_PRINTED : SYSTEM }, { role: "user", content: user }] }),
+    body: JSON.stringify({ model: MODEL, temperature: 0, ...(EFFORT ? { reasoning_effort: EFFORT } : {}), max_tokens: Number(process.env.MAX_TOKENS ?? 8000), usage: { include: true }, messages: [{ role: "system", content: PRINTED ? SYSTEM_PRINTED : SYSTEM }, { role: "user", content: user }] }),
   });
   const j = (await res.json()) as Meta & { choices?: { message?: { content?: string } }[]; usage?: { cost?: number }; error?: { message?: string } };
   calls++;

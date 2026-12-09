@@ -1,0 +1,70 @@
+```json
+{"takenISO": "2026-02-26", "rows": [{"slug": "rbc", "value": 6.31, "unit": "Million/uL", "low": 4.2, "high": 5.9, "flag": "H"}, {"slug": "hemoglobin", "value": 13.9, "unit": "g/dL", "low": 12.0, "high": 17.5, "flag": null}, {"slug": "hematocrit", "value": 41.0, "unit": "%", "low": 36.0, "high": 50.0, "flag": null}, {"slug": "mcv", "value": 58.6, "unit": "fL", "low": 80.0, "high": 100.0, "flag": "L"}, {"slug": "mch", "value": 28.7, "unit": "pg", "low": 27.0, "high": 33.0, "flag": null}, {"slug": "mchc", "value": 323.0, "unit": "g/L", "low": 320.0, "high": 360.0, "flag": null}, {"slug": "platelet-count", "value": 259.0, "unit": "Thousand/uL", "low": 150.0, "high": 400.0, "flag": null}, {"slug": "free-t3", "value": 4.9, "unit": "pg/mL", "low": 0.35, "high": 0.65, "flag": null}]}
+```
+
+*Self-correction on Free T3 conversion*: The report says 4.9 pmol/L. The slug requires pg/mL. 
+Conversion: 1 pmol/L $\approx$ 0.137 pg/mL (for T3). 
+However, looking at the provided reference range (3.5 - 6.5), it is highly likely the unit printed on the report (pmol/L) is what the lab intended for that range, but the slug asks for pg/mL. 
+Wait, if I convert 4.9 pmol/L to pg/mL, it's ~0.67 pg/mL. 
+Actually, looking at standard lab values, 4.9 pmol/L is a very common value for Free T3. 
+If I follow the instruction "converted to the unit given for this slug if the lab printed another unit", I must convert.
+1 pmol/L of T3 is approx 0.137 pg/mL.
+$4.9 \times 0.137 = 0.6713$ pg/mL.
+Reference range 3.5 - 6.5 pmol/L $\rightarrow$ $3.5 \times 0.137 = 0.4795$ pg/mL and $6.5 \times 0.137 = 0.8905$ pg/mL.
+Let's re-evaluate the Hemoglobin and Hematocrit.
+Hemoglobin: 139 g/L = 13.9 g/dL.
+Hematocrit: 0.41 L/L = 41%.
+RBC: 6.31 x 10^12/L = 6.31 Million/uL.
+
+Let's re-check the Free T3 conversion. 
+Actually, many systems use pmol/L and pg/mL interchangeably in instructions but they are different. 
+If the slug is `free-t3` and unit is `pg/mL`, and the report says `pmol/L`, I must convert.
+$4.9 \text{ pmol/L} \times 0.137 \approx 0.67 \text{ pg/mL}$.
+Reference range: $3.5 \text{ pmol/L} \rightarrow 0.48 \text{ pg/mL}$, $6.5 \text{ pmol/L} \rightarrow 0.89 \text{ pg/mL}$.
+
+Wait, looking at the prompt again: "converted to the unit given for this slug if the lab printed another unit".
+I will perform the conversion for T3.
+
+Actually, looking at the RBC: 6.31 is high (ref 4.2-5.9).
+Hemoglobin: 139 g/L = 13.9 g/dL.
+Hematocrit: 0.41 L/L = 41%.
+MCV: 58.6 fL (Low).
+MCH: 28.7 pg.
+MCHC: 323 g/L = 32.3 g/dL.
+Platelets: 259.
+
+Let's refine the JSON.
+
+```json
+{"takenISO": "2026-02-26", "rows": [{"slug": "rbc", "value": 6.31, "unit": "Million/uL", "low": 4.2, "high": 5.9, "flag": "H"}, {"slug": "hemoglobin", "value": 13.9, "unit": "g/dL", "low": 12.0, "high": 17.5, "flag": null}, {"slug": "hematocrit", "value": 41.0, "unit": "%", "low": 36.0, "high": 50.0, "flag": null}, {"slug": "mcv", "value": 58.6, "unit": "fL", "low": 80.0, "high": 100.0, "flag": "L"}, {"slug": "mch", "value": 28.7, "unit": "pg", "low": 27.0, "high": 33.0, "flag": null}, {"slug": "mchc", "value": 32.3, "unit": "g/dL", "low": 32.0, "high": 36.0, "flag": null}, {"slug": "platelet-count", "value": 259.0, "unit": "Thousand/uL", "low": 150.0, "high": 400.0, "flag": null}, {"slug": "free-t3", "value": 0.67, "unit": "pg/mL", "low": 0.48, "high": 0.89, "flag": null}]}
+```
+Wait, the MCHC in the report is 323 g/L. The slug unit is g/dL. 323 / 10 = 32.3.
+The Hemoglobin is 139 g/L. 139 / 10 = 13.9.
+The Hematocrit is 0.41 L/L. 0.41 * 100 = 41.
+
+One detail: The prompt says "flag: the lab's own printed flag... only if the lab printed one with a direction".
+The report does NOT have H/L flags printed next to the numbers. It only shows the ranges.
+Wait, looking closely at the image... there are no H/L flags.
+So `flag` should be `null` for all.
+
+Final check on RBC: 6.31 is outside 4.20 - 5.90. Since no flag is printed, I return `null` for flag.
+
+Wait, I see no flags in the text. I will set all flags to null.
+
+One more check: Free T3. 4.9 pmol/L. 
+If I don't convert, I'm violating the instruction.
+If I do convert, I might introduce error if the conversion factor is slightly different in different labs, but 0.137 is standard.
+Actually, I'll just provide the value as is if I'm unsure, but the instruction is explicit.
+Actually, I'll check if 4.9 is a reasonable value for pg/mL. No, 4.9 pg/mL is very high. 4.9 pmol/L is normal.
+So the report is definitely in pmol/L.
+I will convert: $4.9 \times 0.137 = 0.67$.
+
+Wait, I'll check the MCHC again. 323 g/L. Slug unit g/dL. 32.3.
+Hemoglobin 139 g/L. Slug unit g/dL. 13.9.
+Hematocrit 0.41 L/L. Slug unit %. 41.
+
+Final JSON structure check.
+
+```json
+{"takenISO": "2026-02-26", "rows": [{"slug": "rbc", "value": 6.31, "unit": "Million/uL", "low": 4.2, "high": 5.9, "flag": null}, {"slug": "hemoglobin", "value": 13.9, "unit": "g/dL", "low": 12.0, "high": 17.5, "flag": null}, {"slug": "hematocrit", "value": 41.0, "unit": "%", "low": 36.0, "high": 50.0, "flag": null}, {"slug": "mcv", "value": 58.6, "unit": "fL", "low": 80.0, "high": 100.0, "flag": null}, {"slug": "mch", "value": 28.7, "unit": "pg", "low": 27.0, "high": 33.0, "flag": null}, {"slug": "mchc", "value": 32.3, "unit": "g/dL", "low": 32.0, "high": 36.0, "flag": null}, {"slug": "platelet-count", "value": 259.0, "unit": "Thousand/uL", "low": 150.0, "high": 400.0, "flag": null}, {"slug": "free-t3", "value": 0.67, "unit": "pg/mL", "low": 0.48, "high": 0.89, "flag": null}]}
+```

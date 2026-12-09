@@ -1,0 +1,79 @@
+```json
+{
+  "takenISO": "2026-06-06",
+  "rows": [
+    {
+      "slug": "total-bilirubin",
+      "value": 7.0,
+      "unit": "mg/dL",
+      "low": 3.0,
+      "high": 21.0,
+      "flag": null
+    },
+    {
+      "slug": "alt",
+      "value": 47.0,
+      "unit": "U/L",
+      "low": 7.0,
+      "high": 56.0,
+      "flag": null
+    },
+    {
+      "slug": "alp",
+      "value": 23.0,
+      "unit": "U/L",
+      "low": 44.0,
+      "high": 147.0,
+      "flag": "L"
+    },
+    {
+      "slug": "ggt",
+      "value": 25.0,
+      "unit": "U/L",
+      "low": 8.0,
+      "high": 61.0,
+      "flag": null
+    },
+    {
+      "slug": "serum-iron",
+      "value": 24.0,
+      "unit": "mcg/dL",
+      "low": 9.0,
+      "high": 30.4,
+      "flag": null
+    },
+    {
+      "slug": "ferritin",
+      "value": 260.0,
+      "unit": "ng/mL",
+      "low": 30.0,
+      "high": 300.0,
+      "flag": null
+    },
+    {
+      "slug": "transferrin-saturation",
+      "value": 48.0,
+      "unit": "%",
+      "low": 20.0,
+      "high": 50.0,
+      "flag": null
+    },
+    {
+      "slug": "tsh",
+      "value": 0.22,
+      "unit": "mIU/L",
+      "low": 0.40,
+      "high": 4.00,
+      "flag": "L"
+    },
+    {
+      "slug": "free-t3",
+      "value": 4.6,
+      "unit": "pg/mL",
+      "low": 3.5,
+      "high": 6.5,
+      "flag": null
+    }
+  ]
+}
+```

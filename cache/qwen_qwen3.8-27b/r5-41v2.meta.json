@@ -1,0 +1,32 @@
+{
+ "requested": "qwen/qwen3.8-27b",
+ "prompt": "preregistered",
+ "id": "gen-1796745014-8QtYEOLhKtKZNkQS5do2",
+ "model": "qwen/qwen3.8-27b",
+ "provider": "Near AI",
+ "created": 1796745014,
+ "usage": {
+  "prompt_tokens": 1230,
+  "completion_tokens": 2404,
+  "total_tokens": 3634,
+  "cost": 0.00327524,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 880,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00327524,
+   "upstream_inference_prompt_cost": 0.00002984,
+   "upstream_inference_completions_cost": 0.0032454
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2029,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "saved": "2026-12-08T15:50:25.628Z"
+}

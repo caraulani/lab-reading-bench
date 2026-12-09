@@ -1,0 +1,53 @@
+{
+  "takenISO": "2026-11-22",
+  "rows": [
+    {
+      "slug": "total-bilirubin",
+      "value": 1.0,
+      "unit": "mg/dL",
+      "low": 0.2,
+      "high": 1.2,
+      "flag": null
+    },
+    {
+      "slug": "alt",
+      "value": 25,
+      "unit": "U/L",
+      "low": 7,
+      "high": 56,
+      "flag": null
+    },
+    {
+      "slug": "ast",
+      "value": 8,
+      "unit": "U/L",
+      "low": 10,
+      "high": 40,
+      "flag": null
+    },
+    {
+      "slug": "ggt",
+      "value": 41,
+      "unit": "U/L",
+      "low": 8,
+      "high": 61,
+      "flag": null
+    },
+    {
+      "slug": "hemoglobin",
+      "value": 9.4,
+      "unit": "g/dL",
+      "low": 12.0,
+      "high": 17.5,
+      "flag": null
+    },
+    {
+      "slug": "hematocrit",
+      "value": 31.5,
+      "unit": "%",
+      "low": 36.0,
+      "high": 50.0,
+      "flag": null
+    }
+  ]
+}

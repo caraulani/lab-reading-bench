@@ -1,0 +1,63 @@
+```json
+{
+  "takenISO": "2026-04-21",
+  "rows": [
+    {
+      "slug": "alt",
+      "value": 4,
+      "unit": "U/L",
+      "low": null,
+      "high": 56,
+      "flag": "L"
+    },
+    {
+      "slug": "alp",
+      "value": 136,
+      "unit": "U/L",
+      "low": 44,
+      "high": 147,
+      "flag": null
+    },
+    {
+      "slug": "wbc",
+      "value": 2.4,
+      "unit": "Thousand/uL",
+      "low": 4.0,
+      "high": 11.0,
+      "flag": "L"
+    },
+    {
+      "slug": "rbc",
+      "value": 4.33,
+      "unit": "Million/uL",
+      "low": 4.20,
+      "high": 5.90,
+      "flag": null
+    },
+    {
+      "slug": "hematocrit",
+      "value": 0.24,
+      "unit": "%",
+      "low": 0.36,
+      "high": 0.50,
+      "flag": "L"
+    },
+    {
+      "slug": "tsh",
+      "value": 3.33,
+      "unit": "mIU/L",
+      "low": 0.40,
+      "high": 4.00,
+      "flag": null
+    },
+    {
+      "slug": "free-t4",
+      "value": 27.2,
+      "unit": "pmol/L",
+      "low": 10.3,
+      "high": 23.2,
+      "flag": "H"
+    }
+  ]
+}
+```

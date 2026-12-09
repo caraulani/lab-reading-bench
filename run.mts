@@ -29,7 +29,7 @@ const only = arg("only")?.split("=");
 const DIR = import.meta.dirname;
 const READER = arg("reader");
 if (!READER) { console.error("usage: npx tsx run.mts --reader readers/<name>.mts"); process.exit(2); }
-const NAME = basename(READER).replace(/\.[cm]?[tj]s$/, "") + (arg("corpus") ? `-corpus-${arg("split", "test")}-${arg("input", "text")}` : "") + (process.env.MODEL ? "-" + process.env.MODEL.replace(/\//g, "_") : "") + (process.env.INPUT === "image" ? `-${process.env.IMAGE_STYLE ?? "clean"}` : "") + (process.env.PROMPT ? `-${process.env.PROMPT}` : "") + (process.env.CACHE_TAG ? `-${process.env.CACHE_TAG}` : "") + (process.env.UNITS_FIX === "1" ? "-unitsfix" : "") + (arg("format") ? `-${arg("format")}` : "");
+const NAME = basename(READER).replace(/\.[cm]?[tj]s$/, "") + (arg("corpus") ? `-corpus-${arg("split", "test")}-${arg("input", "text")}` : "") + (process.env.MODEL ? "-" + process.env.MODEL.replace(/[\/:]/g, "_") : "") + (process.env.INPUT === "image" ? `-${process.env.IMAGE_STYLE ?? "clean"}` : "") + (process.env.PROMPT ? `-${process.env.PROMPT}` : "") + (process.env.CACHE_TAG ? `-${process.env.CACHE_TAG}` : "") + (process.env.REASONING_EFFORT ? `-think-${process.env.REASONING_EFFORT}` : "") + (process.env.UNITS_FIX === "1" ? "-unitsfix" : "") + (arg("format") ? `-${arg("format")}` : "");
 const reader = (await import(pathToFileURL(resolve(READER)).href)).default as (r: Report) => Parsed | Promise<Parsed>;
 
 const unitKey = (u: string) => u.toLowerCase().replace(/[µμ]/g, "u").replace(/mcg/g, "ug").replace(/×/g, "x").replace(/\s/g, "");

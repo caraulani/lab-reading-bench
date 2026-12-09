@@ -1,0 +1,3 @@
+```json
+{"takenISO": "2026-10-13", "rows": [{"slug": "total-cholesterol", "value": 241.1, "unit": "mg/dL", "low": null, "high": 260.0, "flag": "H"}, {"slug": "ldl-cholesterol", "value": 154.8, "unit": "mg/dL", "low": null, "high": 135.0, "flag": "H"}, {"slug": "hdl-cholesterol", "value": 53.0, "unit": "mg/dL", "low": 53.5, "high": null, "flag": "L"}]}
+```

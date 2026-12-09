@@ -1,0 +1,79 @@
+```json
+{
+  "takenISO": "2026-11-22",
+  "rows": [
+    {
+      "slug": "total-bilirubin",
+      "value": 17.1,
+      "unit": "µmol/l",
+      "low": 3.0,
+      "high": 21.0,
+      "flag": null
+    },
+    {
+      "slug": "alt",
+      "value": 25.0,
+      "unit": "U/l",
+      "low": 7.0,
+      "high": 56.0,
+      "flag": null
+    },
+    {
+      "slug": "ast",
+      "value": 8.0,
+      "unit": "U/l",
+      "low": 10.0,
+      "high": 40.0,
+      "flag": "L"
+    },
+    {
+      "slug": "alp",
+      "value": 87.0,
+      "unit": "U/l",
+      "low": 44.0,
+      "high": 147.0,
+      "flag": null
+    },
+    {
+      "slug": "ggt",
+      "value": 41.0,
+      "unit": "U/l",
+      "low": 8.0,
+      "high": 61.0,
+      "flag": null
+    },
+    {
+      "slug": "hemoglobin",
+      "value": 94.0,
+      "unit": "g/l",
+      "low": 120.0,
+      "high": 175.0,
+      "flag": "L"
+    },
+    {
+      "slug": "hematocrit",
+      "value": 0.315,
+      "unit": "L/l",
+      "low": 0.360,
+      "high": 0.500,
+      "flag": "L"
+    },
+    {
+      "slug": "mcv",
+      "value": 67.40,
+      "unit": "fL",
+      "low": 80.0,
+      "high": 100.0,
+      "flag": "L"
+    },
+    {
+      "slug": "mch",
+      "value": 31.50,
+      "unit": "pg",
+      "low": 27.0,
+      "high": 33.0,
+      "flag": null
+    }
+  ]
+}
+```

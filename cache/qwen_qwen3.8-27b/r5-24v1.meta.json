@@ -1,0 +1,32 @@
+{
+ "requested": "qwen/qwen3.8-27b",
+ "prompt": "preregistered",
+ "id": "gen-1796744797-vJyTOVzJ16fxSCGWMotu",
+ "model": "qwen/qwen3.8-27b",
+ "provider": "ModelRun",
+ "created": 1796744797,
+ "usage": {
+  "prompt_tokens": 1481,
+  "completion_tokens": 2605,
+  "total_tokens": 4086,
+  "cost": 0.00500281,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1024,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00500281,
+   "upstream_inference_prompt_cost": 0.00018356,
+   "upstream_inference_completions_cost": 0.00481925
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1817,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "saved": "2026-12-08T15:46:47.018Z"
+}

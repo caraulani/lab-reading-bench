@@ -1,0 +1,32 @@
+{
+ "requested": "qwen/qwen3.8-27b",
+ "prompt": "preregistered",
+ "id": "gen-1796745204-U08Qv1iyI1mNKYznubWK",
+ "model": "qwen/qwen3.8-27b",
+ "provider": "Nebius",
+ "created": 1796745204,
+ "usage": {
+  "prompt_tokens": 3034,
+  "completion_tokens": 3037,
+  "total_tokens": 6071,
+  "cost": 0.0104763,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0104763,
+   "upstream_inference_prompt_cost": 0.0013653,
+   "upstream_inference_completions_cost": 0.009111
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1802,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "saved": "2026-12-08T15:53:28.264Z"
+}

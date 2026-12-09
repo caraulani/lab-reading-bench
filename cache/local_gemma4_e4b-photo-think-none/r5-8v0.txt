@@ -1,0 +1,103 @@
+```json
+{
+  "takenISO": "2026-05-11",
+  "rows": [
+    {
+      "slug": "total-cholesterol",
+      "value": 3.49,
+      "unit": "mmol/L",
+      "low": null,
+      "high": 5.2,
+      "flag": null
+    },
+    {
+      "slug": "hdl-cholesterol",
+      "value": 1.190,
+      "unit": "mmol/L",
+      "low": 1.03,
+      "high": null,
+      "flag": null
+    },
+    {
+      "slug": "ldl-cholesterol",
+      "value": 3.93,
+      "unit": "mmol/L",
+      "low": null,
+      "high": 2.6,
+      "flag": "H"
+    },
+    {
+      "slug": "triglycerides",
+      "value": 1.332,
+      "unit": "mmol/L",
+      "low": null,
+      "high": 1.69,
+      "flag": null
+    },
+    {
+      "slug": "wbc",
+      "value": 6.2,
+      "unit": "x10^9/L",
+      "low": null,
+      "high": 11.0,
+      "flag": null
+    },
+    {
+      "slug": "red-cell-count",
+      "value": 4.210,
+      "unit": "x10^12/L",
+      "low": 4.2,
+      "high": 5.9,
+      "flag": null
+    },
+    {
+      "slug": "hematocrit",
+      "value": 0.319,
+      "unit": "L/L",
+      "low": 0.36,
+      "high": 0.5,
+      "flag": "L"
+    },
+    {
+      "slug": "mcv",
+      "value": 80.20,
+      "unit": "fL",
+      "low": 80.0,
+      "high": 100.0,
+      "flag": null
+    },
+    {
+      "slug": "mch",
+      "value": 32.30,
+      "unit": "pg",
+      "low": 27.0,
+      "high": 33.0,
+      "flag": null
+    },
+    {
+      "slug": "platelet-count",
+      "value": 28.0,
+      "unit": "x10^9/L",
+      "low": null,
+      "high": 150.0,
+      "flag": "L"
+    },
+    {
+      "slug": "vitamin-b12",
+      "value": 217.7,
+      "unit": "pmol/L",
+      "low": 148.0,
+      "high": 664.0,
+      "flag": null
+    },
+    {
+      "slug": "serum-folate",
+      "value": 12.84,
+      "unit": "nmol/L",
+      "low": 9.20,
+      "high": 31.80,
+      "flag": null
+    }
+  ]
+}
+```

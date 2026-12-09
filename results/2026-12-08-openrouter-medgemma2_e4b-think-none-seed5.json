@@ -1,0 +1,55 @@
+{
+ "invariance": {
+  "all": 416,
+  "some": 573,
+  "none": 1,
+  "pairs": 990,
+  "critSets": 12,
+  "critAll": 11,
+  "critSome": 1
+ },
+ "variants": 5,
+ "wrongConverted": 372,
+ "wrongN": 375,
+ "reports": 300,
+ "rows": 4950,
+ "seed": 5,
+ "outcomes": {
+  "ok": 4191,
+  "wrong": 375,
+  "unconverted": 328,
+  "miss": 46,
+  "unit": 10
+ },
+ "critical": {
+  "truth": 60,
+  "caught": 59,
+  "missedRow": 0,
+  "misread": 1,
+  "falseAlarm": 51
+ },
+ "phantom": 104,
+ "rowsRead": 5008,
+ "flags": {
+  "ok": 4097,
+  "invented": 407,
+  "missed": 24,
+  "wrong": 1
+ },
+ "ranges": {
+  "ok": 4434,
+  "missed": 38,
+  "wrong": 57
+ },
+ "dates": {
+  "ok": 272,
+  "wrong": 7
+ },
+ "crashed": 0,
+ "rates": {
+  "ok": 0.8466666666666667,
+  "wrong": 0.07575757575757576,
+  "miss": 0.009292929292929294,
+  "criticalRecall": 0.9833333333333333
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "requested": "qwen/qwen3.8-27b",
+ "prompt": "preregistered",
+ "id": "gen-1796744812-tZPPpqNFdmVH4Fp0qiIW",
+ "model": "qwen/qwen3.8-27b",
+ "provider": "Wafer",
+ "created": 1796744812,
+ "usage": {
+  "prompt_tokens": 1332,
+  "completion_tokens": 1815,
+  "total_tokens": 3147,
+  "cost": 0.003636296,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1024,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.003636296,
+   "upstream_inference_prompt_cost": 0.000078896,
+   "upstream_inference_completions_cost": 0.0035574
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1272,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "saved": "2026-12-08T15:46:55.151Z"
+}

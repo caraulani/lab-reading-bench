@@ -1,0 +1,16 @@
+```json
+{"takenISO": null, "rows": [
+  {"slug": "total-bilirubin", "value": 0.41, "unit": "mg/dL", "low": 0.18, "high": 1.24, "flag": null},
+  {"slug": "alt", "value": 43, "unit": "U/L", "low": 7, "high": 56, "flag": null},
+  {"slug": "ast", "value": 26, "unit": "U/L", "low": 10, "high": 40, "flag": null},
+  {"slug": "alp", "value": 68, "unit": "U/L", "low": 44, "high": 147, "flag": null},
+  {"slug": "ggt", "value": 5, "unit": "U/L", "low": 8, "high": 61, "flag": "L"},
+  {"slug": "total-cholesterol", "value": 96.6, "unit": "mg/dL", "low": null, "high": 200, "flag": null},
+  {"slug": "hdl-cholesterol", "value": 61.1, "unit": "mg/dL", "low": 40, "high": null, "flag": null},
+  {"slug": "triglycerides", "value": 37.1, "unit": "mg/dL", "low": null, "high": 65.5, "flag": null},
+  {"slug": "vitamin-d-25-oh", "value": 7.68, "unit": "ng/mL", "low": 30, "high": 100, "flag": null},
+  {"slug": "vitamin-b12", "value": 126.1, "unit": "pg/mL", "low": 61.5, "high": 276.7, "flag": null},
+  {"slug": "folate-serum", "value": 5.14, "unit": "ng/mL", "low": 2.72, "high": 18.12, "flag": null},
+  {"slug": "testosterone-total", "value": 101.3, "unit": "ng/dL", "low": 36.8, "high": 127.2, "flag": "H"}
+]}
+```

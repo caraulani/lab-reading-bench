@@ -1,0 +1,16 @@
+{
+ "requested": "medgemma2:26b",
+ "prompt": "preregistered",
+ "id": "chatcmpl-403",
+ "model": "medgemma2:26b",
+ "created": 1796757897,
+ "usage": {
+  "prompt_tokens": 1608,
+  "prompt_tokens_details": {
+   "cached_tokens": 1026
+  },
+  "completion_tokens": 937,
+  "total_tokens": 2545
+ },
+ "saved": "2026-12-08T19:24:57.756Z"
+}

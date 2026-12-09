@@ -1,0 +1,31 @@
+```json
+{
+  "takenISO": "2026-10-13",
+  "rows": [
+    {
+      "slug": "total-cholesterol",
+      "value": 6.206,
+      "unit": "mg/dL",
+      "low": null,
+      "high": 5.200,
+      "flag": "H"
+    },
+    {
+      "slug": "ldl-cholesterol",
+      "value": 4.008,
+      "unit": "mg/dL",
+      "low": null,
+      "high": 2.600,
+      "flag": "H"
+    },
+    {
+      "slug": "hdl-cholesterol",
+      "value": 1.3706,
+      "unit": "mg/dL",
+      "low": 1.0300,
+      "high": null,
+      "flag": null
+    }
+  ]
+}
+```

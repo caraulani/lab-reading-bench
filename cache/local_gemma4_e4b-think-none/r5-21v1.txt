@@ -1,0 +1,71 @@
+```json
+{
+  "takenISO": "2026-02-26",
+  "rows": [
+    {
+      "slug": "rbc",
+      "value": 6.31,
+      "unit": "Million/uL",
+      "low": 4.2,
+      "high": 5.9,
+      "flag": null
+    },
+    {
+      "slug": "hemoglobin",
+      "value": 139,
+      "unit": "g/dL",
+      "low": 120,
+      "high": 175,
+      "flag": null
+    },
+    {
+      "slug": "hematocrit",
+      "value": 0.41,
+      "unit": "%",
+      "low": 0.36,
+      "high": 0.5,
+      "flag": null
+    },
+    {
+      "slug": "mcv",
+      "value": 58.6,
+      "unit": "fL",
+      "low": 80.0,
+      "high": 100.0,
+      "flag": null
+    },
+    {
+      "slug": "mch",
+      "value": 28.7,
+      "unit": "pg",
+      "low": 27.0,
+      "high": 33.0,
+      "flag": null
+    },
+    {
+      "slug": "mchc",
+      "value": 323,
+      "unit": "g/dL",
+      "low": 320,
+      "high": 360,
+      "flag": null
+    },
+    {
+      "slug": "platelet-count",
+      "value": 259,
+      "unit": "Thousand/uL",
+      "low": 150,
+      "high": 400,
+      "flag": null
+    },
+    {
+      "slug": "free-t3",
+      "value": 4.9,
+      "unit": "pg/mL",
+      "low": 3.5,
+      "high": 6.5,
+      "flag": null
+    }
+  ]
+}
+```

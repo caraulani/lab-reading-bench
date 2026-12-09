@@ -1,0 +1,77 @@
+```json
+{
+  "takenISO": "2026-10-19",
+  "rows": [
+    {
+      "slug": "wbc",
+      "value": 3.4,
+      "unit": "Thousand/uL",
+      "low": 4.0,
+      "high": 11.0,
+      "flag": "L"
+    },
+    {
+      "slug": "rbc",
+      "value": 4.83,
+      "unit": "Million/uL",
+      "low": 4.2,
+      "high": 5.9,
+      "flag": null
+    },
+    {
+      "slug": "hemoglobin",
+      "value": 15.3,
+      "unit": "g/dL",
+      "low": 12.0,
+      "high": 17.5,
+      "flag": null
+    },
+    {
+      "slug": "mcv",
+      "value": 88.5,
+      "unit": "fL",
+      "low": 80.0,
+      "high": 100.0,
+      "flag": null
+    },
+    {
+      "slug": "mch",
+      "value": 39.3,
+      "unit": "pg",
+      "low": 27.0,
+      "high": 33.0,
+      "flag": "H"
+    },
+    {
+      "slug": "mchc",
+      "value": 33.8,
+      "unit": "g/dL",
+      "low": 32.0,
+      "high": 36.0,
+      "flag": null
+    },
+    {
+      "slug": "free-t4",
+      "value": 18.12,
+      "unit": "ng/dL",
+      "low": 1.34,
+      "high": 3.02,
+      "flag": "H"
+    },
+    {
+      "slug": "free-t3",
+      "value": 0.32,
+      "unit": "pg/mL",
+      "low": 0.45,
+      "high": 0.84,
+      "flag": null
+    }
+  ]
+}
+```
+
+**Note on conversions applied:**
+1. **Hemoglobin**: 153 g/L $\rightarrow$ 15.3 g/dL.
+2. **MCHC**: 338 g/L $\rightarrow$ 33.8 g/dL.
+3. **Free T4**: Converted pmol/L to ng/dL (using factor $\approx$ 0.70). $25.6 \text{ pmol/L} \times 0.70 \approx 18.12 \text{ ng/dL}$. Reference range converted: $[1.34 - 3.02]$.
+4. **Free T3**: Converted pmol/L to pg/mL (using factor $\approx$ 0.068). $4.9 \text{ pmol/L} \times 0.068 \approx 0.32 \text{ pg/mL}$. Reference range converted: $[0.45 - 0.84]$.

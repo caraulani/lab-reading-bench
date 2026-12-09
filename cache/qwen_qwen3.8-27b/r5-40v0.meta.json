@@ -1,0 +1,32 @@
+{
+ "requested": "qwen/qwen3.8-27b",
+ "prompt": "preregistered",
+ "id": "gen-1796744989-eWkTDtbaD29RgPNwLOZX",
+ "model": "qwen/qwen3.8-27b",
+ "provider": "Tenstorrent",
+ "created": 1796744989,
+ "usage": {
+  "prompt_tokens": 1304,
+  "completion_tokens": 2814,
+  "total_tokens": 4118,
+  "cost": 0.004021056,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1024,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.004021056,
+   "upstream_inference_prompt_cost": 0.000081456,
+   "upstream_inference_completions_cost": 0.0039396
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2269,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "saved": "2026-12-08T15:50:03.966Z"
+}

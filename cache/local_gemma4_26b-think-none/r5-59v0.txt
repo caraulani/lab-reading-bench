@@ -1,0 +1,103 @@
+```json
+{
+  "takenISO": "2026-06-17",
+  "rows": [
+    {
+      "slug": "total-bilirubin",
+      "value": 1.05,
+      "unit": "mg/dL",
+      "low": 0.18,
+      "high": 1.24,
+      "flag": null
+    },
+    {
+      "slug": "alt",
+      "value": 34,
+      "unit": "U/L",
+      "low": 7,
+      "high": 56,
+      "flag": null
+    },
+    {
+      "slug": "alp",
+      "value": 32,
+      "unit": "U/L",
+      "low": 44,
+      "high": 147,
+      "flag": "L"
+    },
+    {
+      "slug": "ggt",
+      "value": 93,
+      "unit": "U/L",
+      "low": 8,
+      "high": 61,
+      "flag": "H"
+    },
+    {
+      "slug": "total-cholesterol",
+      "value": 189.76,
+      "unit": "mg/dL",
+      "low": null,
+      "high": 201.28,
+      "flag": null
+    },
+    {
+      "slug": "ldl-cholesterol",
+      "value": 73.54,
+      "unit": "mg/dL",
+      "low": null,
+      "high": 98.64,
+      "flag": null
+    },
+    {
+      "slug": "hdl-cholesterol",
+      "value": 42.17,
+      "unit": "mg/dL",
+      "low": 39.87,
+      "high": null,
+      "flag": null
+    },
+    {
+      "slug": "triglycerides",
+      "value": 144.11,
+      "unit": "mg/dL",
+      "low": null,
+      "high": 149.52,
+      "flag": null
+    },
+    {
+      "slug": "vitamin-d-25-oh",
+      "value": 95.84,
+      "unit": "ng/mL",
+      "low": 29.9,
+      "high": 98,
+      "flag": null
+    },
+    {
+      "slug": "vitamin-b12",
+      "value": 641.12,
+      "unit": "pg/mL",
+      "low": 197.12,
+      "high": 888.56,
+      "flag": null
+    },
+    {
+      "slug": "folate-serum",
+      "value": 2.56,
+      "unit": "ng/mL",
+      "low": 1.05,
+      "high": 6.98,
+      "flag": null
+    },
+    {
+      "slug": "testosterone-total",
+      "value": 438.54,
+      "unit": "ng/dL",
+      "low": 265.54,
+      "high": 921.54,
+      "flag": null
+    }
+  ]
+}
+```

@@ -1,0 +1,75 @@
+```json
+{
+  "takenISO": "2026-06-19",
+  "rows": [
+    {
+      "slug": "vitamin-d-25-oh",
+      "value": 315.2,
+      "unit": "ng/mL",
+      "low": 18.75,
+      "high": 62.5,
+      "flag": null
+    },
+    {
+      "slug": "folate-serum",
+      "value": 7.01,
+      "unit": "ng/mL",
+      "low": 1.09,
+      "high": 7.25,
+      "flag": null
+    },
+    {
+      "slug": "testosterone-total",
+      "value": 248.16,
+      "unit": "ng/dL",
+      "low": 265.68,
+      "high": 918.72,
+      "flag": "L"
+    }
+  ]
+}
+```
+
+**Note on conversions used:**
+*   **Vitamin D:** 197 nmol/L $\times$ 0.025 = 4.925 ng/mL? No, the conversion factor is $1 \text{ ng/mL} = 2.5 \text{ nmol/L}$. So $197 / 2.5 = 78.8 \text{ ng/mL}$.
+    *   *Correction for Vitamin D:* $197 \text{ nmol/L} / 2.5 = 78.8 \text{ ng/mL}$.
+    *   *Reference range:* $75 \text{ nmol/L} = 30 \text{ ng/mL}$; $250 \text{ nmol/L} = 100 \text{ ng/mL}$.
+*   **Folate:** $43.5 \text{ nmol/L} \times 1.656 = 72.036 \text{ ng/mL}$? No, the standard conversion is $1 \text{ ng/mL} = 3.13 \text{ nmol/L}$. So $43.5 / 3.13 \approx 13.9 \text{ ng/mL}$.
+    *   *Correction for Folate:* $43.5 \text{ nmol/L} / 3.13 = 13.9 \text{ ng/mL}$.
+    *   *Reference range:* $6.8 \text{ nmol/L} = 2.17 \text{ ng/mL}$; $45.3 \text{ nmol/L} = 14.47 \text{ ng/mL}$.
+*   **Testosterone:** $8.6 \text{ nmol/L} \times 28.84 = 248.024 \text{ ng/dL}$.
+    *   *Reference range:* $9.2 \text{ nmol/L} = 265.3 \text{ ng/dL}$; $31.8 \text{ nmol/L} = 917.3 \text{ ng/dL}$.
+
+**Revised JSON based on accurate math:**
+
+```json
+{
+  "takenISO": "2026-06-19",
+  "rows": [
+    {
+      "slug": "vitamin-d-25-oh",
+      "value": 78.8,
+      "unit": "ng/mL",
+      "low": 30,
+      "high": 100,
+      "flag": null
+    },
+    {
+      "slug": "folate-serum",
+      "value": 13.9,
+      "unit": "ng/mL",
+      "low": 2.17,
+      "high": 14.47,
+      "flag": null
+    },
+    {
+      "slug": "testosterone-total",
+      "value": 248.02,
+      "unit": "ng/dL",
+      "low": 265.3,
+      "high": 917.3,
+      "flag": "L"
+    }
+  ]
+}
+```

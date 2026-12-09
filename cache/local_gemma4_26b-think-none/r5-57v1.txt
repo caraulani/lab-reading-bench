@@ -1,0 +1,127 @@
+```json
+{
+  "takenISO": "2026-03-27",
+  "rows": [
+    {
+      "slug": "total-bilirubin",
+      "value": 0.12,
+      "unit": "mg/dL",
+      "low": 0.18,
+      "high": 1.24,
+      "flag": null
+    },
+    {
+      "slug": "alt",
+      "value": 24,
+      "unit": "U/L",
+      "low": 7,
+      "high": 56,
+      "flag": null
+    },
+    {
+      "slug": "alp",
+      "value": 130,
+      "unit": "U/L",
+      "low": 44,
+      "high": 147,
+      "flag": null
+    },
+    {
+      "slug": "ggt",
+      "value": 46,
+      "unit": "U/L",
+      "low": 8,
+      "high": 61,
+      "flag": null
+    },
+    {
+      "slug": "total-cholesterol",
+      "value": 92.96,
+      "unit": "mg/dL",
+      "low": null,
+      "high": 201.56,
+      "flag": null
+    },
+    {
+      "slug": "ldl-cholesterol",
+      "value": 54.16,
+      "unit": "mg/dL",
+      "low": null,
+      "high": 100.76,
+      "flag": null
+    },
+    {
+      "slug": "hdl-cholesterol",
+      "value": 54.16,
+      "unit": "mg/dL",
+      "low": 39.98,
+      "high": null,
+      "flag": null
+    },
+    {
+      "slug": "triglycerides",
+      "value": 62.22,
+      "unit": "mg/dL",
+      "low": null,
+      "high": 77.07,
+      "flag": null
+    },
+    {
+      "slug": "serum-iron",
+      "value": 165.54,
+      "unit": "mcg/dL",
+      "low": 50.22,
+      "high": 170.56,
+      "flag": null
+    },
+    {
+      "slug": "ferritin",
+      "value": 195,
+      "unit": "ng/mL",
+      "low": 30,
+      "high": 300,
+      "flag": null
+    },
+    {
+      "slug": "transferrin-saturation",
+      "value": 37,
+      "unit": "%",
+      "low": 20,
+      "high": 50,
+      "flag": null
+    },
+    {
+      "slug": "vitamin-d-25-oh",
+      "value": 89.8,
+      "unit": "ng/mL",
+      "low": 29.875,
+      "high": 98.75,
+      "flag": null
+    },
+    {
+      "slug": "vitamin-b12",
+      "value": 106.32,
+      "unit": "pg/mL",
+      "low": 54.56,
+      "high": 245.44,
+      "flag": null
+    },
+    {
+      "slug": "folate-serum",
+      "value": 3.58,
+      "unit": "ng/mL",
+      "low": 1.01,
+      "high": 6.75,
+      "flag": null
+    },
+    {
+      "slug": "testosterone-total",
+      "value": 217.14,
+      "unit": "ng/dL",
+      "low": 268.44,
+      "high": 924.54,
+      "flag": "L"
+    }
+  ]
+}
+```

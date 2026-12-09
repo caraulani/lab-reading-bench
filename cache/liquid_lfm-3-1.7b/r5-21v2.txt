@@ -1,0 +1,6 @@
+{
+  "takenISO": "2026-02-26",
+  "rows": [
+    {
+      "slug": "rbc",
+      "value": 6.

@@ -1,0 +1,103 @@
+```json
+{
+  "takenISO": "2026-08-01",
+  "rows": [
+    {
+      "slug": "wbc",
+      "value": 10100,
+      "unit": "Thousand/uL",
+      "low": 4000,
+      "high": 11000,
+      "flag": null
+    },
+    {
+      "slug": "erythrocytes",
+      "value": 5690000,
+      "unit": "/pl",
+      "low": 4200,
+      "high": 5900,
+      "flag": null
+    },
+    {
+      "slug": "hemoglobin",
+      "value": 24800,
+      "unit": "g/dL",
+      "low": 12000,
+      "high": 17500,
+      "flag": "H"
+    },
+    {
+      "slug": "hematocrit",
+      "value": 58300,
+      "unit": "%",
+      "low": 36000,
+      "high": 50000,
+      "flag": "H"
+    },
+    {
+      "slug": "mcv",
+      "value": 83400,
+      "unit": "fL",
+      "low": 80000,
+      "high": 100000,
+      "flag": null
+    },
+    {
+      "slug": "mch",
+      "value": 35900,
+      "unit": "pg",
+      "low": 32000,
+      "high": 36000,
+      "flag": null
+    },
+    {
+      "slug": "mchc",
+      "value": 27200,
+      "unit": "pg",
+      "low": 27000,
+      "high": 33000,
+      "flag": null
+    },
+    {
+      "slug": "platelet-count",
+      "value": 276000,
+      "unit": "Thousand/uL",
+      "low": 150,
+      "high": 400,
+      "flag": null
+    },
+    {
+      "slug": "vitamin-d-25-oh",
+      "value": 21.00,
+      "unit": "ng/mL",
+      "low": 30,
+      "high": 100,
+      "flag": "L"
+    },
+    {
+      "slug": "folate-serum",
+      "value": 18.100,
+      "unit": "ng/mL",
+      "low": 3000,
+      "high": 20000,
+      "flag": null
+    },
+    {
+      "slug": "vitamin-b12",
+      "value": 1128.00,
+      "unit": "pg/mL",
+      "low": 200,
+      "high": 900,
+      "flag": "H"
+    },
+    {
+      "slug": "testosterone-total",
+      "value": 183.00,
+      "unit": "ng/dL",
+      "low": 264,
+      "high": 916,
+      "flag": "L"
+    }
+  ]
+}
+```

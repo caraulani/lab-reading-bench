@@ -1,0 +1,119 @@
+```json
+{
+  "takenISO": "2026-06-04",
+  "rows": [
+    {
+      "slug": "glucose-fasting",
+      "value": 5.0,
+      "unit": "mmol/L",
+      "low": 3.9,
+      "high": 5.5,
+      "flag": null
+    },
+    {
+      "slug": "creatinine-serum",
+      "value": 268.0,
+      "unit": "µmol/L",
+      "low": 53.0,
+      "high": 115.0,
+      "flag": "H"
+    },
+    {
+      "slug": "uric-acid",
+      "value": 107.0,
+      "unit": "µmol/L",
+      "low": 149.0,
+      "high": 416.0,
+      "flag": "L"
+    },
+    {
+      "slug": "sodium-serum",
+      "value": 143.0,
+      "unit": "mmol/L",
+      "low": 135.0,
+      "high": 145.0,
+      "flag": null
+    },
+    {
+      "slug": "potassium-serum",
+      "value": 2.7,
+      "unit": "mmol/L",
+      "low": 3.5,
+      "high": 5.1,
+      "flag": "L"
+    },
+    {
+      "slug": "chloride-serum",
+      "value": 121.0,
+      "unit": "mmol/L",
+      "low": 98.0,
+      "high": 107.0,
+      "flag": "H"
+    },
+    {
+      "slug": "calcium-total",
+      "value": 2.17,
+      "unit": "mmol/L",
+      "low": 2.15,
+      "high": 2.57,
+      "flag": null
+    },
+    {
+      "slug": "phosphorus-serum",
+      "value": 1.32,
+      "unit": "mmol/L",
+      "low": 0.81,
+      "high": 1.45,
+      "flag": null
+    },
+    {
+      "slug": "total-protein",
+      "value": 75.0,
+      "unit": "g/L",
+      "low": 60.0,
+      "high": 83.0,
+      "flag": null
+    },
+    {
+      "slug": "albumin-serum",
+      "value": 38.0,
+      "unit": "g/L",
+      "low": 35.0,
+      "high": 50.0,
+      "flag": null
+    },
+    {
+      "slug": "hs-crp",
+      "value": 4.1,
+      "unit": "mg/L",
+      "low": null,
+      "high": 3.0,
+      "flag": "H"
+    },
+    {
+      "slug": "serum-iron",
+      "value": 13.1,
+      "unit": "µmol/L",
+      "low": 9.0,
+      "high": 30.4,
+      "flag": null
+    },
+    {
+      "slug": "ferritin",
+      "value": 256.0,
+      "unit": "µg/L",
+      "low": 30.0,
+      "high": 300.0,
+      "flag": null
+    },
+    {
+      "slug": "transferrin-saturation",
+      "value": 46.0,
+      "unit": "%",
+      "low": 20.0,
+      "high": 50.0,
+      "flag": null
+    }
+  ]
+}
+```

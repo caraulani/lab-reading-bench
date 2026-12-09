@@ -1,0 +1,231 @@
+```json
+{
+  "takenISO": "2026-04-02",
+  "rows": [
+    {
+      "slug": "glucose-fasting",
+      "value": 5.16,
+      "unit": "mmol/L",
+      "low": 3.9,
+      "high": 5.5,
+      "flag": null
+    },
+    {
+      "slug": "hba1c",
+      "value": 25.7,
+      "unit": "%",
+      "low": 20.0,
+      "high": 38.0,
+      "flag": null
+    },
+    {
+      "slug": "creatinine-serum",
+      "value": 71.6,
+      "unit": "µmol/L",
+      "low": 53.0,
+      "high": 115.0,
+      "flag": null
+    },
+    {
+      "slug": "blood-urea-nitrogen",
+      "value": 23.0,
+      "unit": "mg/dL",
+      "low": 7.0,
+      "high": 25.0,
+      "flag": null
+    },
+    {
+      "slug": "egfr",
+      "value": 70.0,
+      "unit": "mL/min/1.73m2",
+      "low": 60.0,
+      "high": null,
+      "flag": null
+    },
+    {
+      "slug": "uric-acid",
+      "value": 237.9,
+      "unit": "µmol/L",
+      "low": 149.0,
+      "high": 416.0,
+      "flag": null
+    },
+    {
+      "slug": "sodium-serum",
+      "value": 137.0,
+      "unit": "mmol/L",
+      "low": 135.0,
+      "high": 145.0,
+      "flag": null
+    },
+    {
+      "slug": "potassium-serum",
+      "value": 4.5,
+      "unit": "mmol/L",
+      "low": 3.5,
+      "high": 5.1,
+      "flag": null
+    },
+    {
+      "slug": "calcium-total",
+      "value": 2.196,
+      "unit": "mmol/L",
+      "low": 2.15,
+      "high": 2.57,
+      "flag": null
+    },
+    {
+      "slug": "magnesium-serum",
+      "value": 0.741,
+      "unit": "mmol/L",
+      "low": 0.7,
+      "high": 0.99,
+      "flag": null
+    },
+    {
+      "slug": "phosphorus-serum",
+      "value": 0.646,
+      "unit": "mmol/L",
+      "low": 0.81,
+      "high": 1.45,
+      "flag": "L"
+    },
+    {
+      "slug": "albumin-serum",
+      "value": 45.0,
+      "unit": "g/L",
+      "low": 35.0,
+      "high": 50.0,
+      "flag": null
+    },
+    {
+      "slug": "hs-crp",
+      "value": 1.6,
+      "unit": "mg/L",
+      "low": null,
+      "high": 3.0,
+      "flag": null
+    },
+    {
+      "slug": "alt",
+      "value": 50.0,
+      "unit": "U/L",
+      "low": 7.0,
+      "high": 56.0,
+      "flag": null
+    },
+    {
+      "slug": "ast",
+      "value": 23.0,
+      "unit": "U/L",
+      "low": 10.0,
+      "high": 40.0,
+      "flag": null
+    },
+    {
+      "slug": "alp",
+      "value": 28.0,
+      "unit": "U/L",
+      "low": 44.0,
+      "high": 147.0,
+      "flag": "L"
+    },
+    {
+      "slug": "ggt",
+      "value": 4.0,
+      "unit": "U/L",
+      "low": 8.0,
+      "high": 61.0,
+      "flag": "L"
+    },
+    {
+      "slug": "hemoglobin",
+      "value": 166.0,
+      "unit": "g/L",
+      "low": 120.0,
+      "high": 175.0,
+      "flag": null
+    },
+    {
+      "slug": "mcv",
+      "value": 94.5,
+      "unit": "fL",
+      "low": 80.0,
+      "high": 100.0,
+      "flag": null
+    },
+    {
+      "slug": "mchc",
+      "value": 354.0,
+      "unit": "g/L",
+      "low": 320.0,
+      "high": 360.0,
+      "flag": null
+    },
+    {
+      "slug": "platelet-count",
+      "value": 368.0,
+      "unit": "Thousand/uL",
+      "low": 150.0,
+      "high": 400.0,
+      "flag": null
+    },
+    {
+      "slug": "tsh",
+      "value": 2.7,
+      "unit": "mIU/L",
+      "low": 0.4,
+      "high": 4.0,
+      "flag": null
+    },
+    {
+      "slug": "free-t4",
+      "value": 15.7,
+      "unit": "pmol/L",
+      "low": 10.3,
+      "high": 23.2,
+      "flag": null
+    },
+    {
+      "slug": "free-t3",
+      "value": 4.76,
+      "unit": "pmol/L",
+      "low": 3.5,
+      "high": 6.5,
+      "flag": null
+    },
+    {
+      "slug": "vitamin-d-25-oh",
+      "value": 54.9,
+      "unit": "nmol/L",
+      "low": 75.0,
+      "high": 250.0,
+      "flag": "L"
+    },
+    {
+      "slug": "vitamin-b12",
+      "value": 362.4,
+      "unit": "pmol/L",
+      "low": 148.0,
+      "high": 664.0,
+      "flag": null
+    },
+    {
+      "slug": "folate-serum",
+      "value": 10.2,
+      "unit": "nmol/L",
+      "low": 6.8,
+      "high": 45.3,
+      "flag": null
+    },
+    {
+      "slug": "testosterone-total",
+      "value": 19.29,
+      "unit": "nmol/L",
+      "low": 9.2,
+      "high": 31.8,
+      "flag": null
+    }
+  ]
+}
+```

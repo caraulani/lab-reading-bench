@@ -1,0 +1,32 @@
+{
+ "requested": "liquid/lfm-3-1.7b",
+ "prompt": "preregistered",
+ "id": "gen-1796744840-DALb7FVY7d1TNUAA6nzZ",
+ "model": "liquid/lfm-3-1.7b",
+ "provider": "Liquid",
+ "created": 1796744840,
+ "usage": {
+  "prompt_tokens": 1148,
+  "completion_tokens": 6279,
+  "total_tokens": 7427,
+  "cost": 0.00130156,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00130156,
+   "upstream_inference_prompt_cost": 0.00004576,
+   "upstream_inference_completions_cost": 0.0012558
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5906,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "saved": "2026-12-08T15:47:39.944Z"
+}

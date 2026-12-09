@@ -1,0 +1,71 @@
+```json
+{
+  "takenISO": "2026-07-11",
+  "rows": [
+    {
+      "slug": "total-cholesterol",
+      "value": 4.6,
+      "unit": "mg/dL",
+      "low": null,
+      "high": 5.2,
+      "flag": null
+    },
+    {
+      "slug": "ldl-cholesterol",
+      "value": 1.7,
+      "unit": "mg/dL",
+      "low": null,
+      "high": 2.6,
+      "flag": null
+    },
+    {
+      "slug": "hdl-cholesterol",
+      "value": 1.53,
+      "unit": "mg/dL",
+      "low": 1.03,
+      "high": null,
+      "flag": null
+    },
+    {
+      "slug": "wbc",
+      "value": 7.2,
+      "unit": "Thousand/uL",
+      "low": 4.0,
+      "high": 11.0,
+      "flag": null
+    },
+    {
+      "slug": "hemoglobin",
+      "value": 153,
+      "unit": "g/dL",
+      "low": 120,
+      "high": 175,
+      "flag": null
+    },
+    {
+      "slug": "hematocrit",
+      "value": 0.40,
+      "unit": "%",
+      "low": 0.36,
+      "high": 0.50,
+      "flag": null
+    },
+    {
+      "slug": "mcv",
+      "value": 87.7,
+      "unit": "fL",
+      "low": 80.0,
+      "high": 100.0,
+      "flag": null
+    },
+    {
+      "slug": "mchc",
+      "value": 322,
+      "unit": "g/dL",
+      "low": 320,
+      "high": 360,
+      "flag": null
+    }
+  ]
+}
+```

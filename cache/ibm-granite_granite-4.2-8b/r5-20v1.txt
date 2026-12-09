@@ -1,0 +1,4 @@
+{
+  "takenISO": "2026-09-21",
+  "rows": [
+    {"slug": "total-cholesterol", "value": 154, "unit": "mg/dL", "low": null, "high": 
